@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Novel-class N-way K-shot episodes (Joints, Shellings, Spallings); support/query from different near-duplicate groups (mean accuracy $\pm$ mean 95\% CI over folds)}
+\begin{tabular}{lcccccc}
+\hline
+Method & 1-shot acc. & 1-shot group fallback & 3-shot acc. & 3-shot group fallback & 5-shot acc. & 5-shot group fallback \\
+\hline
+ImageNet features + NC & 0.376 $\pm$ 0.009 & 0.000 & 0.397 $\pm$ 0.009 & 0.000 & 0.404 $\pm$ 0.008 & 0.000 \\
+ImageNet features + LogReg & 0.380 $\pm$ 0.009 & 0.000 & 0.398 $\pm$ 0.009 & 0.000 & 0.406 $\pm$ 0.009 & 0.000 \\
+CE on base classes + NC & 0.430 $\pm$ 0.009 & 0.000 & 0.435 $\pm$ 0.009 & 0.000 & 0.433 $\pm$ 0.009 & 0.000 \\
+ProtoNet ($\lambda$=0) & 0.437 $\pm$ 0.009 & 0.000 & 0.443 $\pm$ 0.009 & 0.000 & 0.442 $\pm$ 0.008 & 0.000 \\
+Ours: ProtoNet + SupCon & 0.397 $\pm$ 0.009 & 0.000 & 0.398 $\pm$ 0.008 & 0.000 & 0.405 $\pm$ 0.008 & 0.000 \\
+\hline
+\end{tabular}
+\end{table}

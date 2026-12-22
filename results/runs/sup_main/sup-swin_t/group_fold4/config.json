@@ -1,0 +1,18 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "swin_t",
+    "extras": [
+      "robustness"
+    ],
+    "ckpt_folds": [],
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 4,
+  "plan": "sup_main"
+}

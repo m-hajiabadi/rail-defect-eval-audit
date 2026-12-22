@@ -1,0 +1,16 @@
+
+===== 2026-10-18 04:22:44 /usr/bin/python3 -m railfsl aggregate --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu None) =====
+[04:22:45] railfsl 1.2.2 aggregate | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[04:23:24] Tables  -> /kaggle/working/rail_fsl_work/paper/tables
+[04:23:24] Figures -> /kaggle/working/rail_fsl_work/paper/figures
+[04:23:24] Summary -> /kaggle/working/rail_fsl_work/paper/RESULTS_SUMMARY.md
+[04:23:24] Bundle  -> /kaggle/working/rail_fsl_work/paper_bundle.zip   (send this file back for the manuscript revision)
+[04:23:24] done in 0m38s
+
+===== 2026-10-18 09:36:24 /usr/bin/python3 -m railfsl aggregate --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu None) =====
+[09:36:25] railfsl 1.2.2 aggregate | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:37:05] Tables  -> /kaggle/working/rail_fsl_work/paper/tables
+[09:37:05] Figures -> /kaggle/working/rail_fsl_work/paper/figures
+[09:37:05] Summary -> /kaggle/working/rail_fsl_work/paper/RESULTS_SUMMARY.md
+[09:37:05] Bundle  -> /kaggle/working/rail_fsl_work/paper_bundle.zip   (send this file back for the manuscript revision)
+[09:37:05] done in 0m40s

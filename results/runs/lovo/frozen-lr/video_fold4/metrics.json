@@ -1,0 +1,155 @@
+{
+  "config": {
+    "kind": "frozen",
+    "backbone": "resnet50",
+    "method": "lr",
+    "gfsl_K": [
+      1,
+      3,
+      5
+    ],
+    "draws": 10,
+    "ep_N": 3,
+    "ep_K": [
+      1,
+      3,
+      5
+    ],
+    "ep_Q": 5,
+    "n_episodes": 1000,
+    "seed": 0,
+    "fewshot": false,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "fold": 4,
+  "test": {
+    "n": 498,
+    "classes_present": [
+      "Flakings",
+      "Spallings",
+      "Squats"
+    ],
+    "accuracy": 0.7429718875502008,
+    "balanced_accuracy": 0.4151234567901234,
+    "macro_precision": 0.369162945429996,
+    "macro_recall": 0.4151234567901234,
+    "macro_f1": 0.3758031532422983,
+    "weighted_f1": 0.7690547664634394,
+    "mcc": 0.18739538197171485,
+    "per_class": {
+      "Cracks": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Flakings": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 18
+      },
+      "Grooves": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Joints": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Shellings": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Spallings": {
+        "precision": 0.19626168224299065,
+        "recall": 0.4375,
+        "f1": 0.2709677419354839,
+        "support": 48
+      },
+      "Squats": {
+        "precision": 0.9112271540469974,
+        "recall": 0.8078703703703703,
+        "f1": 0.8564417177914111,
+        "support": 432
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        9
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        21,
+        25
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        5,
+        77,
+        349
+      ]
+    ],
+    "macro_auprc": 0.3839846790516284,
+    "top2_accuracy": 0.9417670682730924
+  }
+}

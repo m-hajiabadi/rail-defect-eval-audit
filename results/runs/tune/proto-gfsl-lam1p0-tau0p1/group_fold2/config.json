@@ -1,0 +1,16 @@
+{
+  "cfg": {
+    "kind": "proto",
+    "mode": "gfsl",
+    "lam": 1.0,
+    "tau": 0.1,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 2,
+  "plan": "tune"
+}

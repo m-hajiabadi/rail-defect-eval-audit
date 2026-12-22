@@ -1,0 +1,16 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "vgg19",
+    "extras": [],
+    "ckpt_folds": [],
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 0,
+  "plan": "sup_main"
+}

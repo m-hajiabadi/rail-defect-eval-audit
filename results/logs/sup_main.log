@@ -1,0 +1,993 @@
+
+===== 2026-10-17 17:28:03 /usr/bin/python3 -m railfsl plan sup_main --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[17:28:04] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[17:28:04] Plan 'sup_main': 35 runs | SupCon lam=0.5 tau=0.1 [default (run `select` after the tune plan)]
+[17:28:05] [1/35] sup_main :: sup-resnet50 :: group fold 0
+[17:28:08]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[17:28:30]   ep   1/20 loss 1.5218 val-F1 0.3694
+[17:28:44]   ep   2/20 loss 0.8688 val-F1 0.5283
+[17:28:58]   ep   3/20 loss 0.5190 val-F1 0.6309
+[17:29:13]   ep   4/20 loss 0.3554 val-F1 0.6637
+[17:29:28]   ep   5/20 loss 0.3534 val-F1 0.4470
+[17:29:44]   ep   6/20 loss 0.2347 val-F1 0.4578
+[17:29:59]   ep   7/20 loss 0.1541 val-F1 0.5860
+[17:30:14]   ep   8/20 loss 0.1385 val-F1 0.5795
+[17:30:29]   ep   9/20 loss 0.1215 val-F1 0.4885
+[17:30:45]   ep  10/20 loss 0.1053 val-F1 0.6667
+[17:31:01]   ep  11/20 loss 0.0740 val-F1 0.7055
+[17:31:16]   ep  12/20 loss 0.0460 val-F1 0.7164
+[17:31:32]   ep  13/20 loss 0.0432 val-F1 0.6968
+[17:31:48]   ep  14/20 loss 0.0463 val-F1 0.4685
+[17:32:03]   ep  15/20 loss 0.0216 val-F1 0.4942
+[17:32:19]   ep  16/20 loss 0.0274 val-F1 0.4661
+[17:32:35]   ep  17/20 loss 0.0161 val-F1 0.4872
+[17:32:50]   ep  18/20 loss 0.0264 val-F1 0.5083
+[17:33:06]   ep  19/20 loss 0.0236 val-F1 0.5040
+[17:33:21]   ep  20/20 loss 0.0180 val-F1 0.5045
+[17:33:24]   TEST macro-F1 0.4929 | acc 0.8110 | bal-acc 0.4791
+[17:33:24]   extra: robustness / data-quality evaluation
+[17:34:09]   extra: mixed-defect composite test
+[17:34:14]   finished in 6m09s; ~3h29m11s left in this plan (34 runs)
+[17:34:14] [2/35] sup_main :: sup-resnet50 :: group fold 1
+[17:34:14]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[17:34:30]   ep   1/20 loss 1.4916 val-F1 0.1847
+[17:34:45]   ep   2/20 loss 0.9129 val-F1 0.1943
+[17:34:59]   ep   3/20 loss 0.5913 val-F1 0.3883
+[17:35:13]   ep   4/20 loss 0.3720 val-F1 0.3732
+[17:35:27]   ep   5/20 loss 0.2491 val-F1 0.4381
+[17:35:41]   ep   6/20 loss 0.1892 val-F1 0.4231
+[17:35:55]   ep   7/20 loss 0.1834 val-F1 0.4120
+[17:36:09]   ep   8/20 loss 0.1068 val-F1 0.4108
+[17:36:23]   ep   9/20 loss 0.1104 val-F1 0.4373
+[17:36:37]   ep  10/20 loss 0.0826 val-F1 0.3628
+[17:36:51]   ep  11/20 loss 0.0609 val-F1 0.3581
+[17:37:05]   ep  12/20 loss 0.0527 val-F1 0.3915
+[17:37:19]   ep  13/20 loss 0.0496 val-F1 0.4286
+[17:37:33]   ep  14/20 loss 0.0369 val-F1 0.3923
+[17:37:47]   ep  15/20 loss 0.0235 val-F1 0.4112
+[17:38:02]   ep  16/20 loss 0.0318 val-F1 0.4025
+[17:38:16]   ep  17/20 loss 0.0269 val-F1 0.4068
+[17:38:30]   ep  18/20 loss 0.0181 val-F1 0.4146
+[17:38:44]   ep  19/20 loss 0.0241 val-F1 0.4106
+[17:38:58]   ep  20/20 loss 0.0195 val-F1 0.4016
+[17:38:59]   TEST macro-F1 0.4230 | acc 0.7731 | bal-acc 0.4766
+[17:38:59]   extra: robustness / data-quality evaluation
+[17:40:11]   extra: mixed-defect composite test
+[17:40:14]   finished in 6m00s; ~3h20m29s left in this plan (33 runs)
+[17:40:14] [3/35] sup_main :: sup-resnet50 :: group fold 2
+[17:40:14]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[17:40:28]   ep   1/20 loss 1.5988 val-F1 0.4180
+[17:40:40]   ep   2/20 loss 0.8123 val-F1 0.4975
+[17:40:52]   ep   3/20 loss 0.5279 val-F1 0.4331
+[17:41:04]   ep   4/20 loss 0.3217 val-F1 0.5794
+[17:41:16]   ep   5/20 loss 0.2467 val-F1 0.5989
+[17:41:28]   ep   6/20 loss 0.1476 val-F1 0.4794
+[17:41:40]   ep   7/20 loss 0.1406 val-F1 0.5498
+[17:41:52]   ep   8/20 loss 0.1016 val-F1 0.5170
+[17:42:04]   ep   9/20 loss 0.1031 val-F1 0.5930
+[17:42:16]   ep  10/20 loss 0.0789 val-F1 0.5223
+[17:42:29]   ep  11/20 loss 0.0573 val-F1 0.6436
+[17:42:41]   ep  12/20 loss 0.0427 val-F1 0.5210
+[17:42:53]   ep  13/20 loss 0.0287 val-F1 0.5642
+[17:43:05]   ep  14/20 loss 0.0495 val-F1 0.5300
+[17:43:17]   ep  15/20 loss 0.0192 val-F1 0.5491
+[17:43:29]   ep  16/20 loss 0.0169 val-F1 0.5826
+[17:43:41]   ep  17/20 loss 0.0194 val-F1 0.6166
+[17:43:53]   ep  18/20 loss 0.0220 val-F1 0.5864
+[17:44:05]   ep  19/20 loss 0.0224 val-F1 0.6236
+[17:44:17]   ep  20/20 loss 0.0137 val-F1 0.6334
+[17:44:20]   TEST macro-F1 0.5324 | acc 0.8334 | bal-acc 0.6201
+[17:44:20]   extra: robustness / data-quality evaluation
+[17:45:58]   extra: mixed-defect composite test
+[17:46:02]   finished in 5m48s; ~3h11m32s left in this plan (32 runs)
+[17:46:02] [4/35] sup_main :: sup-resnet50 :: group fold 3
+[17:46:03]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[17:46:16]   ep   1/20 loss 1.4349 val-F1 0.3789
+[17:46:30]   ep   2/20 loss 0.7914 val-F1 0.3034
+[17:46:44]   ep   3/20 loss 0.4843 val-F1 0.3990
+[17:46:57]   ep   4/20 loss 0.3483 val-F1 0.2792
+[17:47:11]   ep   5/20 loss 0.2375 val-F1 0.3393
+[17:47:25]   ep   6/20 loss 0.2012 val-F1 0.3368
+[17:47:39]   ep   7/20 loss 0.1360 val-F1 0.3360
+[17:47:53]   ep   8/20 loss 0.1593 val-F1 0.3573
+[17:48:06]   ep   9/20 loss 0.1186 val-F1 0.3454
+[17:48:20]   ep  10/20 loss 0.0796 val-F1 0.3602
+[17:48:34]   ep  11/20 loss 0.0658 val-F1 0.3214
+[17:48:47]   ep  12/20 loss 0.0496 val-F1 0.3530
+[17:49:01]   ep  13/20 loss 0.0431 val-F1 0.3548
+[17:49:15]   ep  14/20 loss 0.0309 val-F1 0.3553
+[17:49:28]   ep  15/20 loss 0.0278 val-F1 0.3439
+[17:49:42]   ep  16/20 loss 0.0262 val-F1 0.3582
+[17:49:56]   ep  17/20 loss 0.0244 val-F1 0.3513
+[17:50:10]   ep  18/20 loss 0.0236 val-F1 0.3541
+[17:50:24]   ep  19/20 loss 0.0191 val-F1 0.3471
+[17:50:37]   ep  20/20 loss 0.0177 val-F1 0.3422
+[17:50:40]   TEST macro-F1 0.3660 | acc 0.4257 | bal-acc 0.5111
+[17:50:40]   extra: robustness / data-quality evaluation
+[17:52:00]   extra: mixed-defect composite test
+[17:52:04]   finished in 6m02s; ~3h05m53s left in this plan (31 runs)
+[17:52:04] [5/35] sup_main :: sup-resnet50 :: group fold 4
+[17:52:04]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[17:52:20]   ep   1/20 loss 1.5433 val-F1 0.4129
+[17:52:34]   ep   2/20 loss 0.7952 val-F1 0.4522
+[17:52:48]   ep   3/20 loss 0.3879 val-F1 0.3927
+[17:53:02]   ep   4/20 loss 0.2939 val-F1 0.1967
+[17:53:16]   ep   5/20 loss 0.2247 val-F1 0.4280
+[17:53:30]   ep   6/20 loss 0.2264 val-F1 0.3961
+[17:53:44]   ep   7/20 loss 0.1244 val-F1 0.3551
+[17:53:58]   ep   8/20 loss 0.0947 val-F1 0.4094
+[17:54:12]   ep   9/20 loss 0.1292 val-F1 0.3779
+[17:54:26]   ep  10/20 loss 0.0765 val-F1 0.3398
+[17:54:40]   ep  11/20 loss 0.0650 val-F1 0.4166
+[17:54:54]   ep  12/20 loss 0.0613 val-F1 0.3734
+[17:55:08]   ep  13/20 loss 0.0357 val-F1 0.3286
+[17:55:22]   ep  14/20 loss 0.0299 val-F1 0.3626
+[17:55:36]   ep  15/20 loss 0.0305 val-F1 0.3563
+[17:55:50]   ep  16/20 loss 0.0203 val-F1 0.3627
+[17:56:04]   ep  17/20 loss 0.0250 val-F1 0.3573
+[17:56:18]   ep  18/20 loss 0.0159 val-F1 0.3494
+[17:56:32]   ep  19/20 loss 0.0173 val-F1 0.3483
+[17:56:46]   ep  20/20 loss 0.0171 val-F1 0.3515
+[17:56:49]   TEST macro-F1 0.5040 | acc 0.7315 | bal-acc 0.5498
+[17:56:49]   extra: robustness / data-quality evaluation
+[17:57:41]   extra: mixed-defect composite test
+[17:57:44]   finished in 5m40s; ~2h57m54s left in this plan (30 runs)
+[17:57:44] [6/35] sup_main :: sup-densenet121 :: group fold 0
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth
+
+  0%|          | 0.00/30.8M [00:00<?, ?B/s]
+ 22%|██▏       | 6.88M/30.8M [00:00<00:00, 71.8MB/s]
+ 47%|████▋     | 14.5M/30.8M [00:00<00:00, 76.4MB/s]
+100%|██████████| 30.8M/30.8M [00:00<00:00, 111MB/s] 
+[17:57:44]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[17:58:10]   ep   1/20 loss 1.5854 val-F1 0.4190
+[17:58:30]   ep   2/20 loss 0.7461 val-F1 0.7155
+[17:58:49]   ep   3/20 loss 0.3647 val-F1 0.6485
+[17:59:08]   ep   4/20 loss 0.2210 val-F1 0.7674
+[17:59:27]   ep   5/20 loss 0.1787 val-F1 0.6043
+[17:59:46]   ep   6/20 loss 0.1306 val-F1 0.6564
+[18:00:05]   ep   7/20 loss 0.0907 val-F1 0.7310
+[18:00:24]   ep   8/20 loss 0.0914 val-F1 0.6152
+[18:00:43]   ep   9/20 loss 0.0646 val-F1 0.6327
+[18:01:02]   ep  10/20 loss 0.0667 val-F1 0.6126
+[18:01:21]   ep  11/20 loss 0.0519 val-F1 0.6187
+[18:01:40]   ep  12/20 loss 0.0332 val-F1 0.4073
+[18:01:59]   ep  13/20 loss 0.0323 val-F1 0.5881
+[18:02:18]   ep  14/20 loss 0.0384 val-F1 0.7016
+[18:02:37]   ep  15/20 loss 0.0203 val-F1 0.5571
+[18:02:56]   ep  16/20 loss 0.0171 val-F1 0.5567
+[18:03:15]   ep  17/20 loss 0.0145 val-F1 0.5765
+[18:03:34]   ep  18/20 loss 0.0166 val-F1 0.5505
+[18:03:53]   ep  19/20 loss 0.0132 val-F1 0.5589
+[18:04:12]   ep  20/20 loss 0.0130 val-F1 0.5605
+[18:04:15]   TEST macro-F1 0.5724 | acc 0.8229 | bal-acc 0.5768
+[18:04:15]   extra: robustness / data-quality evaluation
+[18:05:17]   extra: mixed-defect composite test
+[18:05:21]   finished in 7m37s; ~3h00m06s left in this plan (29 runs)
+[18:05:21] [7/35] sup_main :: sup-densenet121 :: group fold 1
+[18:05:21]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[18:05:39]   ep   1/20 loss 1.5773 val-F1 0.3450
+[18:05:57]   ep   2/20 loss 0.8389 val-F1 0.2441
+[18:06:14]   ep   3/20 loss 0.4112 val-F1 0.3919
+[18:06:31]   ep   4/20 loss 0.2165 val-F1 0.4185
+[18:06:48]   ep   5/20 loss 0.1436 val-F1 0.3745
+[18:07:05]   ep   6/20 loss 0.1294 val-F1 0.4126
+[18:07:23]   ep   7/20 loss 0.1339 val-F1 0.4176
+[18:07:40]   ep   8/20 loss 0.0719 val-F1 0.3812
+[18:07:57]   ep   9/20 loss 0.0679 val-F1 0.4262
+[18:08:14]   ep  10/20 loss 0.0717 val-F1 0.4144
+[18:08:32]   ep  11/20 loss 0.0414 val-F1 0.4467
+[18:08:49]   ep  12/20 loss 0.0292 val-F1 0.4463
+[18:09:06]   ep  13/20 loss 0.0345 val-F1 0.4772
+[18:09:23]   ep  14/20 loss 0.0252 val-F1 0.4543
+[18:09:41]   ep  15/20 loss 0.0177 val-F1 0.4377
+[18:09:58]   ep  16/20 loss 0.0181 val-F1 0.4444
+[18:10:15]   ep  17/20 loss 0.0145 val-F1 0.4375
+[18:10:32]   ep  18/20 loss 0.0139 val-F1 0.4393
+[18:10:49]   ep  19/20 loss 0.0151 val-F1 0.4377
+[18:11:07]   ep  20/20 loss 0.0139 val-F1 0.4447
+[18:11:09]   TEST macro-F1 0.5847 | acc 0.8799 | bal-acc 0.5570
+[18:11:09]   extra: robustness / data-quality evaluation
+[18:12:47]   extra: mixed-defect composite test
+[18:12:49]   finished in 7m28s; ~2h58m56s left in this plan (28 runs)
+[18:12:49] [8/35] sup_main :: sup-densenet121 :: group fold 2
+[18:12:49]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[18:13:05]   ep   1/20 loss 1.7099 val-F1 0.3839
+[18:13:20]   ep   2/20 loss 0.8066 val-F1 0.4433
+[18:13:34]   ep   3/20 loss 0.3853 val-F1 0.5265
+[18:13:49]   ep   4/20 loss 0.2224 val-F1 0.5813
+[18:14:04]   ep   5/20 loss 0.1853 val-F1 0.7300
+[18:14:19]   ep   6/20 loss 0.1081 val-F1 0.6308
+[18:14:34]   ep   7/20 loss 0.0937 val-F1 0.6530
+[18:14:48]   ep   8/20 loss 0.0563 val-F1 0.5471
+[18:15:03]   ep   9/20 loss 0.0454 val-F1 0.6192
+[18:15:17]   ep  10/20 loss 0.0358 val-F1 0.5466
+[18:15:32]   ep  11/20 loss 0.0306 val-F1 0.5817
+[18:15:47]   ep  12/20 loss 0.0337 val-F1 0.4995
+[18:16:01]   ep  13/20 loss 0.0254 val-F1 0.4478
+[18:16:16]   ep  14/20 loss 0.0272 val-F1 0.4935
+[18:16:30]   ep  15/20 loss 0.0193 val-F1 0.5956
+[18:16:45]   ep  16/20 loss 0.0139 val-F1 0.5535
+[18:17:00]   ep  17/20 loss 0.0164 val-F1 0.5309
+[18:17:15]   ep  18/20 loss 0.0144 val-F1 0.5160
+[18:17:29]   ep  19/20 loss 0.0177 val-F1 0.5383
+[18:17:44]   ep  20/20 loss 0.0137 val-F1 0.5431
+[18:17:48]   TEST macro-F1 0.4484 | acc 0.7609 | bal-acc 0.4703
+[18:17:48]   extra: robustness / data-quality evaluation
+[18:20:02]   extra: mixed-defect composite test
+[18:20:05]   finished in 7m16s; ~2h55m29s left in this plan (27 runs)
+[18:20:05] [9/35] sup_main :: sup-densenet121 :: group fold 3
+[18:20:05]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[18:20:21]   ep   1/20 loss 1.5361 val-F1 0.2573
+[18:20:38]   ep   2/20 loss 0.7562 val-F1 0.3051
+[18:20:55]   ep   3/20 loss 0.3904 val-F1 0.3908
+[18:21:12]   ep   4/20 loss 0.2609 val-F1 0.3368
+[18:21:29]   ep   5/20 loss 0.1723 val-F1 0.4287
+[18:21:45]   ep   6/20 loss 0.1467 val-F1 0.4354
+[18:22:02]   ep   7/20 loss 0.0806 val-F1 0.3803
+[18:22:19]   ep   8/20 loss 0.0829 val-F1 0.4198
+[18:22:35]   ep   9/20 loss 0.0765 val-F1 0.4248
+[18:22:52]   ep  10/20 loss 0.0572 val-F1 0.3784
+[18:23:08]   ep  11/20 loss 0.0484 val-F1 0.3597
+[18:23:25]   ep  12/20 loss 0.0432 val-F1 0.4116
+[18:23:42]   ep  13/20 loss 0.0342 val-F1 0.3640
+[18:23:59]   ep  14/20 loss 0.0242 val-F1 0.3666
+[18:24:15]   ep  15/20 loss 0.0292 val-F1 0.3289
+[18:24:32]   ep  16/20 loss 0.0214 val-F1 0.3499
+[18:24:49]   ep  17/20 loss 0.0284 val-F1 0.3619
+[18:25:06]   ep  18/20 loss 0.0223 val-F1 0.3710
+[18:25:22]   ep  19/20 loss 0.0162 val-F1 0.3732
+[18:25:39]   ep  20/20 loss 0.0159 val-F1 0.3748
+[18:25:42]   TEST macro-F1 0.5088 | acc 0.7681 | bal-acc 0.5595
+[18:25:42]   extra: robustness / data-quality evaluation
+[18:27:32]   extra: mixed-defect composite test
+[18:27:34]   finished in 7m30s; ~2h51m52s left in this plan (26 runs)
+[18:27:34] [10/35] sup_main :: sup-densenet121 :: group fold 4
+[18:27:35]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[18:27:53]   ep   1/20 loss 1.5857 val-F1 0.3218
+[18:28:10]   ep   2/20 loss 0.6701 val-F1 0.4148
+[18:28:27]   ep   3/20 loss 0.3430 val-F1 0.4415
+[18:28:44]   ep   4/20 loss 0.2068 val-F1 0.4068
+[18:29:02]   ep   5/20 loss 0.1668 val-F1 0.4428
+[18:29:19]   ep   6/20 loss 0.1186 val-F1 0.3808
+[18:29:36]   ep   7/20 loss 0.0979 val-F1 0.4729
+[18:29:53]   ep   8/20 loss 0.0668 val-F1 0.3970
+[18:30:10]   ep   9/20 loss 0.0649 val-F1 0.4154
+[18:30:28]   ep  10/20 loss 0.0625 val-F1 0.4266
+[18:30:45]   ep  11/20 loss 0.0532 val-F1 0.4370
+[18:31:02]   ep  12/20 loss 0.0453 val-F1 0.4359
+[18:31:19]   ep  13/20 loss 0.0274 val-F1 0.3221
+[18:31:36]   ep  14/20 loss 0.0241 val-F1 0.3360
+[18:31:53]   ep  15/20 loss 0.0287 val-F1 0.3656
+[18:32:10]   ep  16/20 loss 0.0247 val-F1 0.3553
+[18:32:27]   ep  17/20 loss 0.0204 val-F1 0.3586
+[18:32:44]   ep  18/20 loss 0.0172 val-F1 0.3496
+[18:33:01]   ep  19/20 loss 0.0172 val-F1 0.3612
+[18:33:18]   ep  20/20 loss 0.0169 val-F1 0.3576
+[18:33:22]   TEST macro-F1 0.5360 | acc 0.7619 | bal-acc 0.5121
+[18:33:22]   extra: robustness / data-quality evaluation
+[18:34:31]   extra: mixed-defect composite test
+[18:34:34]   finished in 6m59s; ~2h46m12s left in this plan (25 runs)
+[18:34:34] [11/35] sup_main :: sup-vgg19 :: group fold 0
+Downloading: "https://download.pytorch.org/models/vgg19-dcbb9e9d.pth" to /root/.cache/torch/hub/checkpoints/vgg19-dcbb9e9d.pth
+
+  0%|          | 0.00/548M [00:00<?, ?B/s]
+  4%|▍         | 20.6M/548M [00:00<00:02, 216MB/s]
+  8%|▊         | 41.4M/548M [00:00<00:02, 217MB/s]
+ 12%|█▏        | 64.6M/548M [00:00<00:02, 229MB/s]
+ 16%|█▌        | 88.2M/548M [00:00<00:02, 236MB/s]
+ 20%|██        | 112M/548M [00:00<00:01, 240MB/s] 
+ 25%|██▍       | 135M/548M [00:00<00:01, 240MB/s]
+ 29%|██▉       | 158M/548M [00:00<00:01, 240MB/s]
+ 33%|███▎      | 181M/548M [00:00<00:01, 238MB/s]
+ 37%|███▋      | 204M/548M [00:00<00:01, 241MB/s]
+ 41%|████▏     | 227M/548M [00:01<00:01, 240MB/s]
+ 46%|████▌     | 251M/548M [00:01<00:01, 242MB/s]
+ 50%|█████     | 274M/548M [00:01<00:01, 243MB/s]
+ 54%|█████▍    | 298M/548M [00:01<00:01, 245MB/s]
+ 59%|█████▊    | 322M/548M [00:01<00:00, 245MB/s]
+ 63%|██████▎   | 346M/548M [00:01<00:00, 247MB/s]
+ 67%|██████▋   | 369M/548M [00:01<00:00, 246MB/s]
+ 72%|███████▏  | 393M/548M [00:01<00:00, 246MB/s]
+ 76%|███████▌  | 416M/548M [00:01<00:00, 244MB/s]
+ 80%|████████  | 440M/548M [00:01<00:00, 243MB/s]
+ 84%|████████▍ | 463M/548M [00:02<00:00, 242MB/s]
+ 89%|████████▊ | 486M/548M [00:02<00:00, 240MB/s]
+ 93%|█████████▎| 509M/548M [00:02<00:00, 240MB/s]
+ 97%|█████████▋| 532M/548M [00:02<00:00, 242MB/s]
+100%|██████████| 548M/548M [00:02<00:00, 241MB/s]
+[18:34:38]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[18:35:38]   ep   1/20 loss 1.9038 val-F1 0.2615
+[18:36:16]   ep   2/20 loss 1.8221 val-F1 0.2526
+[18:36:55]   ep   3/20 loss 1.6588 val-F1 0.1262
+[18:37:33]   ep   4/20 loss 1.3549 val-F1 0.2120
+[18:38:11]   ep   5/20 loss 1.2477 val-F1 0.1805
+[18:38:50]   ep   6/20 loss 1.1756 val-F1 0.4030
+[18:39:28]   ep   7/20 loss 0.8929 val-F1 0.5312
+[18:40:07]   ep   8/20 loss 0.7651 val-F1 0.4556
+[18:40:46]   ep   9/20 loss 0.6348 val-F1 0.4558
+[18:41:24]   ep  10/20 loss 0.4024 val-F1 0.5153
+[18:42:02]   ep  11/20 loss 0.3966 val-F1 0.5899
+[18:42:40]   ep  12/20 loss 0.2831 val-F1 0.4633
+[18:43:19]   ep  13/20 loss 0.2631 val-F1 0.4301
+[18:43:57]   ep  14/20 loss 0.2262 val-F1 0.5069
+[18:44:35]   ep  15/20 loss 0.2100 val-F1 0.4655
+[18:45:13]   ep  16/20 loss 0.1189 val-F1 0.4506
+[18:45:52]   ep  17/20 loss 0.1368 val-F1 0.4567
+[18:46:30]   ep  18/20 loss 0.1042 val-F1 0.4580
+[18:47:08]   ep  19/20 loss 0.1336 val-F1 0.4583
+[18:47:46]   ep  20/20 loss 0.0908 val-F1 0.4581
+[18:47:53]   TEST macro-F1 0.5681 | acc 0.8259 | bal-acc 0.6101
+[18:47:53]   finished in 13m19s; ~2h54m07s left in this plan (24 runs)
+[18:47:53] [12/35] sup_main :: sup-vgg19 :: group fold 1
+[18:47:55]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[18:48:35]   ep   1/20 loss 1.7998 val-F1 0.0849
+[18:49:10]   ep   2/20 loss 1.8494 val-F1 0.0900
+[18:49:45]   ep   3/20 loss 1.6907 val-F1 0.0828
+[18:50:20]   ep   4/20 loss 1.4378 val-F1 0.1603
+[18:50:55]   ep   5/20 loss 1.3183 val-F1 0.3899
+[18:51:29]   ep   6/20 loss 1.1168 val-F1 0.1707
+[18:52:04]   ep   7/20 loss 0.9405 val-F1 0.3106
+[18:52:38]   ep   8/20 loss 0.8384 val-F1 0.3369
+[18:53:13]   ep   9/20 loss 0.7320 val-F1 0.3173
+[18:53:47]   ep  10/20 loss 0.5377 val-F1 0.3118
+[18:54:22]   ep  11/20 loss 0.4402 val-F1 0.4154
+[18:54:57]   ep  12/20 loss 0.3238 val-F1 0.4270
+[18:55:32]   ep  13/20 loss 0.2795 val-F1 0.4443
+[18:56:06]   ep  14/20 loss 0.2777 val-F1 0.3628
+[18:56:40]   ep  15/20 loss 0.1751 val-F1 0.3976
+[18:57:15]   ep  16/20 loss 0.1250 val-F1 0.4361
+[18:57:49]   ep  17/20 loss 0.1239 val-F1 0.4348
+[18:58:23]   ep  18/20 loss 0.1180 val-F1 0.4367
+[18:58:58]   ep  19/20 loss 0.0995 val-F1 0.4343
+[18:59:32]   ep  20/20 loss 0.0945 val-F1 0.4483
+[18:59:36]   TEST macro-F1 0.5075 | acc 0.8437 | bal-acc 0.5314
+[18:59:36]   finished in 11m43s; ~2h55m25s left in this plan (23 runs)
+[18:59:36] [13/35] sup_main :: sup-vgg19 :: group fold 2
+[18:59:38]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[19:00:14]   ep   1/20 loss 1.9558 val-F1 0.1393
+[19:00:43]   ep   2/20 loss 1.9385 val-F1 0.0828
+[19:01:13]   ep   3/20 loss 1.6183 val-F1 0.2507
+[19:01:42]   ep   4/20 loss 1.5277 val-F1 0.3376
+[19:02:11]   ep   5/20 loss 1.3855 val-F1 0.2805
+[19:02:41]   ep   6/20 loss 1.2669 val-F1 0.3444
+[19:03:10]   ep   7/20 loss 1.3458 val-F1 0.2333
+[19:03:40]   ep   8/20 loss 1.1479 val-F1 0.2844
+[19:04:09]   ep   9/20 loss 0.9315 val-F1 0.2944
+[19:04:39]   ep  10/20 loss 0.7842 val-F1 0.5145
+[19:05:08]   ep  11/20 loss 0.5618 val-F1 0.5843
+[19:05:37]   ep  12/20 loss 0.5406 val-F1 0.5248
+[19:06:06]   ep  13/20 loss 0.3634 val-F1 0.5310
+[19:06:35]   ep  14/20 loss 0.2728 val-F1 0.5268
+[19:07:05]   ep  15/20 loss 0.2065 val-F1 0.5345
+[19:07:34]   ep  16/20 loss 0.1709 val-F1 0.5201
+[19:08:03]   ep  17/20 loss 0.1602 val-F1 0.5404
+[19:08:32]   ep  18/20 loss 0.1632 val-F1 0.4802
+[19:09:01]   ep  19/20 loss 0.1291 val-F1 0.4953
+[19:09:30]   ep  20/20 loss 0.1384 val-F1 0.4961
+[19:09:39]   TEST macro-F1 0.4425 | acc 0.7519 | bal-acc 0.4619
+[19:09:39]   finished in 10m03s; ~2h51m54s left in this plan (22 runs)
+[19:09:39] [14/35] sup_main :: sup-vgg19 :: group fold 3
+[19:09:41]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[19:10:15]   ep   1/20 loss 1.6667 val-F1 0.2220
+[19:10:50]   ep   2/20 loss 1.5625 val-F1 0.2383
+[19:11:24]   ep   3/20 loss 1.4832 val-F1 0.2836
+[19:11:58]   ep   4/20 loss 1.1282 val-F1 0.2955
+[19:12:31]   ep   5/20 loss 0.8592 val-F1 0.4048
+[19:13:05]   ep   6/20 loss 0.7641 val-F1 0.2993
+[19:13:39]   ep   7/20 loss 0.6076 val-F1 0.4756
+[19:14:12]   ep   8/20 loss 0.5296 val-F1 0.3793
+[19:14:45]   ep   9/20 loss 0.4439 val-F1 0.3173
+[19:15:19]   ep  10/20 loss 0.4017 val-F1 0.4356
+[19:15:52]   ep  11/20 loss 0.3013 val-F1 0.4387
+[19:16:26]   ep  12/20 loss 0.2876 val-F1 0.3346
+[19:16:59]   ep  13/20 loss 0.2054 val-F1 0.4637
+[19:17:33]   ep  14/20 loss 0.1509 val-F1 0.3471
+[19:18:06]   ep  15/20 loss 0.1409 val-F1 0.4213
+[19:18:39]   ep  16/20 loss 0.0802 val-F1 0.3664
+[19:19:13]   ep  17/20 loss 0.0852 val-F1 0.3664
+[19:19:46]   ep  18/20 loss 0.0749 val-F1 0.3619
+[19:20:20]   ep  19/20 loss 0.0616 val-F1 0.3643
+[19:20:53]   ep  20/20 loss 0.0844 val-F1 0.3586
+[19:21:01]   TEST macro-F1 0.5052 | acc 0.7077 | bal-acc 0.6085
+[19:21:01]   finished in 11m22s; ~2h49m24s left in this plan (21 runs)
+[19:21:01] [15/35] sup_main :: sup-vgg19 :: group fold 4
+[19:21:03]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[19:21:43]   ep   1/20 loss 1.8490 val-F1 0.2078
+[19:22:17]   ep   2/20 loss 1.7173 val-F1 0.1494
+[19:22:51]   ep   3/20 loss 1.4796 val-F1 0.2116
+[19:23:25]   ep   4/20 loss 1.5166 val-F1 0.4054
+[19:24:00]   ep   5/20 loss 0.9460 val-F1 0.4251
+[19:24:33]   ep   6/20 loss 0.7663 val-F1 0.3494
+[19:25:08]   ep   7/20 loss 0.6222 val-F1 0.4519
+[19:25:41]   ep   8/20 loss 0.5430 val-F1 0.4416
+[19:26:15]   ep   9/20 loss 0.3545 val-F1 0.4401
+[19:26:49]   ep  10/20 loss 0.3123 val-F1 0.3514
+[19:27:23]   ep  11/20 loss 0.3138 val-F1 0.4107
+[19:27:57]   ep  12/20 loss 0.2586 val-F1 0.4484
+[19:28:31]   ep  13/20 loss 0.2326 val-F1 0.4393
+[19:29:05]   ep  14/20 loss 0.1689 val-F1 0.4249
+[19:29:38]   ep  15/20 loss 0.2038 val-F1 0.4094
+[19:30:12]   ep  16/20 loss 0.1106 val-F1 0.4183
+[19:30:46]   ep  17/20 loss 0.0961 val-F1 0.4302
+[19:31:20]   ep  18/20 loss 0.0903 val-F1 0.4314
+[19:31:53]   ep  19/20 loss 0.0792 val-F1 0.4292
+[19:32:27]   ep  20/20 loss 0.0830 val-F1 0.4306
+[19:32:37]   TEST macro-F1 0.4113 | acc 0.7434 | bal-acc 0.4133
+[19:32:37]   finished in 11m36s; ~2h46m03s left in this plan (20 runs)
+[19:32:37] [16/35] sup_main :: sup-efficientnet_b4 :: group fold 0
+Downloading: "https://download.pytorch.org/models/efficientnet_b4_rwightman-23ab8bcd.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b4_rwightman-23ab8bcd.pth
+
+  0%|          | 0.00/74.5M [00:00<?, ?B/s]
+  3%|▎         | 2.25M/74.5M [00:00<00:03, 23.1MB/s]
+ 21%|██        | 15.4M/74.5M [00:00<00:00, 89.6MB/s]
+ 42%|████▏     | 31.1M/74.5M [00:00<00:00, 123MB/s] 
+ 63%|██████▎   | 46.9M/74.5M [00:00<00:00, 140MB/s]
+ 84%|████████▍ | 62.9M/74.5M [00:00<00:00, 149MB/s]
+100%|██████████| 74.5M/74.5M [00:00<00:00, 135MB/s]
+[19:32:38]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[19:34:58]   ep   1/20 loss 1.8000 val-F1 0.1620
+[19:35:25]   ep   2/20 loss 1.4600 val-F1 0.3118
+[19:35:52]   ep   3/20 loss 1.1201 val-F1 0.2626
+[19:36:18]   ep   4/20 loss 0.8692 val-F1 0.4113
+[19:36:45]   ep   5/20 loss 0.6988 val-F1 0.4445
+[19:37:12]   ep   6/20 loss 0.6016 val-F1 0.5240
+[19:37:38]   ep   7/20 loss 0.4714 val-F1 0.5994
+[19:38:05]   ep   8/20 loss 0.4530 val-F1 0.5412
+[19:38:31]   ep   9/20 loss 0.4145 val-F1 0.5866
+[19:38:57]   ep  10/20 loss 0.3879 val-F1 0.6049
+[19:39:24]   ep  11/20 loss 0.3661 val-F1 0.6050
+[19:39:50]   ep  12/20 loss 0.3199 val-F1 0.5941
+[19:40:17]   ep  13/20 loss 0.3161 val-F1 0.6039
+[19:40:44]   ep  14/20 loss 0.2989 val-F1 0.6401
+[19:41:10]   ep  15/20 loss 0.2985 val-F1 0.6418
+[19:41:37]   ep  16/20 loss 0.2770 val-F1 0.5937
+[19:42:04]   ep  17/20 loss 0.2840 val-F1 0.6314
+[19:42:30]   ep  18/20 loss 0.2640 val-F1 0.6226
+[19:42:57]   ep  19/20 loss 0.2436 val-F1 0.6297
+[19:43:24]   ep  20/20 loss 0.3248 val-F1 0.6475
+[19:43:53]   TEST macro-F1 0.5128 | acc 0.7634 | bal-acc 0.5049
+[19:43:53]   extra: robustness / data-quality evaluation
+[19:44:58]   finished in 12m22s; ~2h42m34s left in this plan (19 runs)
+[19:44:58] [17/35] sup_main :: sup-efficientnet_b4 :: group fold 1
+[19:44:59]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[19:45:52]   ep   1/20 loss 1.7535 val-F1 0.2002
+[19:46:17]   ep   2/20 loss 1.3746 val-F1 0.1668
+[19:46:41]   ep   3/20 loss 1.1459 val-F1 0.2609
+[19:47:04]   ep   4/20 loss 0.8223 val-F1 0.2474
+[19:47:28]   ep   5/20 loss 0.6715 val-F1 0.3050
+[19:47:52]   ep   6/20 loss 0.5773 val-F1 0.3274
+[19:48:16]   ep   7/20 loss 0.5019 val-F1 0.3349
+[19:48:39]   ep   8/20 loss 0.4931 val-F1 0.3561
+[19:49:03]   ep   9/20 loss 0.4876 val-F1 0.3398
+[19:49:27]   ep  10/20 loss 0.3823 val-F1 0.3622
+[19:49:51]   ep  11/20 loss 0.3814 val-F1 0.3638
+[19:50:15]   ep  12/20 loss 0.3185 val-F1 0.3820
+[19:50:38]   ep  13/20 loss 0.3074 val-F1 0.3787
+[19:51:02]   ep  14/20 loss 0.2773 val-F1 0.3835
+[19:51:26]   ep  15/20 loss 0.2793 val-F1 0.3860
+[19:51:50]   ep  16/20 loss 0.2659 val-F1 0.4046
+[19:52:14]   ep  17/20 loss 0.2787 val-F1 0.3870
+[19:52:38]   ep  18/20 loss 0.3321 val-F1 0.3903
+[19:53:02]   ep  19/20 loss 0.2710 val-F1 0.3999
+[19:53:26]   ep  20/20 loss 0.2582 val-F1 0.4040
+[19:53:41]   TEST macro-F1 0.4418 | acc 0.7512 | bal-acc 0.4659
+[19:53:41]   extra: robustness / data-quality evaluation
+[19:55:24]   finished in 10m25s; ~2h35m59s left in this plan (18 runs)
+[19:55:24] [18/35] sup_main :: sup-efficientnet_b4 :: group fold 2
+[19:55:24]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[19:56:17]   ep   1/20 loss 1.8676 val-F1 0.3211
+[19:56:37]   ep   2/20 loss 1.5729 val-F1 0.3010
+[19:56:58]   ep   3/20 loss 1.2295 val-F1 0.3517
+[19:57:18]   ep   4/20 loss 0.9040 val-F1 0.4155
+[19:57:38]   ep   5/20 loss 0.6978 val-F1 0.4452
+[19:57:59]   ep   6/20 loss 0.6233 val-F1 0.4483
+[19:58:19]   ep   7/20 loss 0.5071 val-F1 0.4655
+[19:58:39]   ep   8/20 loss 0.5096 val-F1 0.4510
+[19:58:59]   ep   9/20 loss 0.4000 val-F1 0.4535
+[19:59:19]   ep  10/20 loss 0.3609 val-F1 0.4560
+[19:59:39]   ep  11/20 loss 0.3570 val-F1 0.4706
+[20:00:00]   ep  12/20 loss 0.3247 val-F1 0.4686
+[20:00:20]   ep  13/20 loss 0.3145 val-F1 0.4613
+[20:00:40]   ep  14/20 loss 0.2947 val-F1 0.4813
+[20:01:00]   ep  15/20 loss 0.2815 val-F1 0.4642
+[20:01:21]   ep  16/20 loss 0.2813 val-F1 0.4706
+[20:01:41]   ep  17/20 loss 0.2839 val-F1 0.4845
+[20:02:01]   ep  18/20 loss 0.2759 val-F1 0.4764
+[20:02:22]   ep  19/20 loss 0.2895 val-F1 0.4875
+[20:02:42]   ep  20/20 loss 0.2568 val-F1 0.4757
+[20:03:14]   TEST macro-F1 0.4713 | acc 0.7160 | bal-acc 0.5775
+[20:03:14]   extra: robustness / data-quality evaluation
+[20:05:35]   finished in 10m11s; ~2h28m45s left in this plan (17 runs)
+[20:05:35] [19/35] sup_main :: sup-efficientnet_b4 :: group fold 3
+[20:05:36]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[20:05:59]   ep   1/20 loss 1.7868 val-F1 0.1642
+[20:06:22]   ep   2/20 loss 1.3672 val-F1 0.2640
+[20:06:45]   ep   3/20 loss 1.1257 val-F1 0.3171
+[20:07:09]   ep   4/20 loss 0.8096 val-F1 0.3114
+[20:07:32]   ep   5/20 loss 0.6928 val-F1 0.3275
+[20:07:55]   ep   6/20 loss 0.5597 val-F1 0.3956
+[20:08:18]   ep   7/20 loss 0.4606 val-F1 0.3750
+[20:08:41]   ep   8/20 loss 0.4226 val-F1 0.3797
+[20:09:04]   ep   9/20 loss 0.3612 val-F1 0.3845
+[20:09:28]   ep  10/20 loss 0.3820 val-F1 0.3947
+[20:09:51]   ep  11/20 loss 0.3423 val-F1 0.3991
+[20:10:14]   ep  12/20 loss 0.3272 val-F1 0.3842
+[20:10:38]   ep  13/20 loss 0.3011 val-F1 0.3963
+[20:11:01]   ep  14/20 loss 0.2907 val-F1 0.3905
+[20:11:24]   ep  15/20 loss 0.3240 val-F1 0.3886
+[20:11:48]   ep  16/20 loss 0.2554 val-F1 0.3932
+[20:12:11]   ep  17/20 loss 0.3028 val-F1 0.3859
+[20:12:34]   ep  18/20 loss 0.2926 val-F1 0.4019
+[20:12:57]   ep  19/20 loss 0.2739 val-F1 0.3940
+[20:13:20]   ep  20/20 loss 0.2438 val-F1 0.3895
+[20:13:50]   TEST macro-F1 0.4482 | acc 0.6899 | bal-acc 0.4840
+[20:13:50]   extra: robustness / data-quality evaluation
+[20:15:45]   finished in 10m10s; ~2h21m12s left in this plan (16 runs)
+[20:15:45] [20/35] sup_main :: sup-efficientnet_b4 :: group fold 4
+[20:15:46]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[20:16:40]   ep   1/20 loss 1.8564 val-F1 0.2169
+[20:17:04]   ep   2/20 loss 1.4845 val-F1 0.2639
+[20:17:28]   ep   3/20 loss 1.1272 val-F1 0.3183
+[20:17:51]   ep   4/20 loss 0.8986 val-F1 0.3693
+[20:18:14]   ep   5/20 loss 0.7022 val-F1 0.3892
+[20:18:38]   ep   6/20 loss 0.5662 val-F1 0.4000
+[20:19:01]   ep   7/20 loss 0.5126 val-F1 0.4277
+[20:19:25]   ep   8/20 loss 0.4223 val-F1 0.4169
+[20:19:48]   ep   9/20 loss 0.4078 val-F1 0.4175
+[20:20:12]   ep  10/20 loss 0.3885 val-F1 0.4122
+[20:20:36]   ep  11/20 loss 0.3455 val-F1 0.4078
+[20:20:59]   ep  12/20 loss 0.3376 val-F1 0.4140
+[20:21:23]   ep  13/20 loss 0.3168 val-F1 0.4245
+[20:21:46]   ep  14/20 loss 0.3069 val-F1 0.4266
+[20:22:09]   ep  15/20 loss 0.2815 val-F1 0.4184
+[20:22:33]   ep  16/20 loss 0.2813 val-F1 0.4262
+[20:22:56]   ep  17/20 loss 0.2599 val-F1 0.4218
+[20:23:19]   ep  18/20 loss 0.2557 val-F1 0.4247
+[20:23:43]   ep  19/20 loss 0.2821 val-F1 0.4227
+[20:24:06]   ep  20/20 loss 0.2672 val-F1 0.4255
+[20:24:48]   TEST macro-F1 0.4604 | acc 0.6402 | bal-acc 0.4728
+[20:24:48]   extra: robustness / data-quality evaluation
+[20:26:01]   finished in 10m16s; ~2h13m27s left in this plan (15 runs)
+[20:26:01] [21/35] sup_main :: sup-convnext_tiny :: group fold 0
+Downloading: "https://download.pytorch.org/models/convnext_tiny-983f1562.pth" to /root/.cache/torch/hub/checkpoints/convnext_tiny-983f1562.pth
+
+  0%|          | 0.00/109M [00:00<?, ?B/s]
+ 17%|█▋        | 18.2M/109M [00:00<00:00, 191MB/s]
+ 37%|███▋      | 39.9M/109M [00:00<00:00, 211MB/s]
+ 56%|█████▋    | 61.5M/109M [00:00<00:00, 218MB/s]
+ 76%|███████▌  | 83.1M/109M [00:00<00:00, 221MB/s]
+ 96%|█████████▌| 105M/109M [00:00<00:00, 223MB/s] 
+100%|██████████| 109M/109M [00:00<00:00, 220MB/s]
+[20:26:02]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[20:27:22]   ep   1/20 loss 1.4967 val-F1 0.4908
+[20:27:44]   ep   2/20 loss 0.7334 val-F1 0.4649
+[20:28:07]   ep   3/20 loss 0.4216 val-F1 0.6413
+[20:28:30]   ep   4/20 loss 0.2880 val-F1 0.7015
+[20:28:53]   ep   5/20 loss 0.1754 val-F1 0.6491
+[20:29:15]   ep   6/20 loss 0.1564 val-F1 0.4884
+[20:29:38]   ep   7/20 loss 0.1070 val-F1 0.4671
+[20:30:00]   ep   8/20 loss 0.0893 val-F1 0.6035
+[20:30:23]   ep   9/20 loss 0.0676 val-F1 0.5752
+[20:30:45]   ep  10/20 loss 0.0761 val-F1 0.5218
+[20:31:08]   ep  11/20 loss 0.0521 val-F1 0.5412
+[20:31:30]   ep  12/20 loss 0.0699 val-F1 0.4826
+[20:31:52]   ep  13/20 loss 0.0244 val-F1 0.4966
+[20:32:14]   ep  14/20 loss 0.0235 val-F1 0.5149
+[20:32:36]   ep  15/20 loss 0.0124 val-F1 0.5101
+[20:32:58]   ep  16/20 loss 0.0132 val-F1 0.5059
+[20:33:20]   ep  17/20 loss 0.0157 val-F1 0.5015
+[20:33:42]   ep  18/20 loss 0.0245 val-F1 0.5124
+[20:34:04]   ep  19/20 loss 0.0165 val-F1 0.4992
+[20:34:26]   ep  20/20 loss 0.0171 val-F1 0.5015
+[20:34:43]   TEST macro-F1 0.5673 | acc 0.8214 | bal-acc 0.5491
+[20:34:43]   extra: robustness / data-quality evaluation
+[20:35:41]   extra: mixed-defect composite test
+[20:36:08]   finished in 10m06s; ~2h05m22s left in this plan (14 runs)
+[20:36:08] [22/35] sup_main :: sup-convnext_tiny :: group fold 1
+[20:36:08]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[20:36:45]   ep   1/20 loss 1.5035 val-F1 0.2770
+[20:37:06]   ep   2/20 loss 0.7075 val-F1 0.3454
+[20:37:26]   ep   3/20 loss 0.4154 val-F1 0.3247
+[20:37:47]   ep   4/20 loss 0.2142 val-F1 0.3927
+[20:38:07]   ep   5/20 loss 0.1354 val-F1 0.4484
+[20:38:27]   ep   6/20 loss 0.1026 val-F1 0.4129
+[20:38:48]   ep   7/20 loss 0.0679 val-F1 0.4109
+[20:39:08]   ep   8/20 loss 0.0866 val-F1 0.4188
+[20:39:28]   ep   9/20 loss 0.0485 val-F1 0.4306
+[20:39:49]   ep  10/20 loss 0.0538 val-F1 0.4005
+[20:40:09]   ep  11/20 loss 0.0220 val-F1 0.4444
+[20:40:29]   ep  12/20 loss 0.0279 val-F1 0.4308
+[20:40:49]   ep  13/20 loss 0.0222 val-F1 0.4238
+[20:41:09]   ep  14/20 loss 0.0152 val-F1 0.3970
+[20:41:29]   ep  15/20 loss 0.0133 val-F1 0.4247
+[20:41:49]   ep  16/20 loss 0.0154 val-F1 0.4158
+[20:42:09]   ep  17/20 loss 0.0133 val-F1 0.4255
+[20:42:29]   ep  18/20 loss 0.0108 val-F1 0.4196
+[20:42:49]   ep  19/20 loss 0.0097 val-F1 0.4241
+[20:43:09]   ep  20/20 loss 0.0103 val-F1 0.4229
+[20:43:18]   TEST macro-F1 0.5043 | acc 0.7950 | bal-acc 0.5144
+[20:43:18]   extra: robustness / data-quality evaluation
+[20:44:50]   extra: mixed-defect composite test
+[20:44:52]   finished in 8m44s; ~1h56m17s left in this plan (13 runs)
+[20:44:52] [23/35] sup_main :: sup-convnext_tiny :: group fold 2
+[20:44:52]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[20:45:27]   ep   1/20 loss 1.5174 val-F1 0.4170
+[20:45:45]   ep   2/20 loss 0.6159 val-F1 0.5144
+[20:46:02]   ep   3/20 loss 0.3128 val-F1 0.5476
+[20:46:19]   ep   4/20 loss 0.2410 val-F1 0.3937
+[20:46:37]   ep   5/20 loss 0.1412 val-F1 0.4448
+[20:46:54]   ep   6/20 loss 0.1029 val-F1 0.6840
+[20:47:11]   ep   7/20 loss 0.0867 val-F1 0.5878
+[20:47:28]   ep   8/20 loss 0.0507 val-F1 0.5827
+[20:47:45]   ep   9/20 loss 0.0572 val-F1 0.6158
+[20:48:02]   ep  10/20 loss 0.0251 val-F1 0.5563
+[20:48:19]   ep  11/20 loss 0.0456 val-F1 0.4553
+[20:48:36]   ep  12/20 loss 0.0391 val-F1 0.5874
+[20:48:54]   ep  13/20 loss 0.0231 val-F1 0.4970
+[20:49:11]   ep  14/20 loss 0.0166 val-F1 0.6028
+[20:49:28]   ep  15/20 loss 0.0072 val-F1 0.4448
+[20:49:45]   ep  16/20 loss 0.0064 val-F1 0.5062
+[20:50:02]   ep  17/20 loss 0.0080 val-F1 0.5433
+[20:50:19]   ep  18/20 loss 0.0087 val-F1 0.5008
+[20:50:35]   ep  19/20 loss 0.0080 val-F1 0.5101
+[20:50:52]   ep  20/20 loss 0.0055 val-F1 0.5031
+[20:51:11]   TEST macro-F1 0.6212 | acc 0.8397 | bal-acc 0.6434
+[20:51:11]   extra: robustness / data-quality evaluation
+[20:53:17]   extra: mixed-defect composite test
+[20:53:19]   finished in 8m27s; ~1h47m05s left in this plan (12 runs)
+[20:53:19] [24/35] sup_main :: sup-convnext_tiny :: group fold 3
+[20:53:19]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[20:53:39]   ep   1/20 loss 1.3491 val-F1 0.3043
+[20:53:59]   ep   2/20 loss 0.7037 val-F1 0.3050
+[20:54:19]   ep   3/20 loss 0.3557 val-F1 0.3235
+[20:54:39]   ep   4/20 loss 0.2470 val-F1 0.3096
+[20:54:59]   ep   5/20 loss 0.1603 val-F1 0.3434
+[20:55:19]   ep   6/20 loss 0.1199 val-F1 0.4630
+[20:55:38]   ep   7/20 loss 0.1108 val-F1 0.3755
+[20:55:58]   ep   8/20 loss 0.0856 val-F1 0.3746
+[20:56:18]   ep   9/20 loss 0.0577 val-F1 0.3746
+[20:56:37]   ep  10/20 loss 0.0337 val-F1 0.3860
+[20:56:57]   ep  11/20 loss 0.0438 val-F1 0.3591
+[20:57:17]   ep  12/20 loss 0.0281 val-F1 0.3642
+[20:57:36]   ep  13/20 loss 0.0247 val-F1 0.4084
+[20:57:56]   ep  14/20 loss 0.0281 val-F1 0.3600
+[20:58:16]   ep  15/20 loss 0.0230 val-F1 0.3714
+[20:58:35]   ep  16/20 loss 0.0183 val-F1 0.3746
+[20:58:55]   ep  17/20 loss 0.0121 val-F1 0.4084
+[20:59:14]   ep  18/20 loss 0.0129 val-F1 0.3955
+[20:59:34]   ep  19/20 loss 0.0091 val-F1 0.3649
+[20:59:53]   ep  20/20 loss 0.0069 val-F1 0.3637
+[21:00:11]   TEST macro-F1 0.5966 | acc 0.8505 | bal-acc 0.5731
+[21:00:11]   extra: robustness / data-quality evaluation
+[21:01:53]   extra: mixed-defect composite test
+[21:01:55]   finished in 8m36s; ~1h38m01s left in this plan (11 runs)
+[21:01:55] [25/35] sup_main :: sup-convnext_tiny :: group fold 4
+[21:01:56]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[21:02:33]   ep   1/20 loss 1.4822 val-F1 0.4025
+[21:02:53]   ep   2/20 loss 0.6140 val-F1 0.4249
+[21:03:13]   ep   3/20 loss 0.3023 val-F1 0.3782
+[21:03:34]   ep   4/20 loss 0.2247 val-F1 0.4435
+[21:03:54]   ep   5/20 loss 0.1365 val-F1 0.4096
+[21:04:14]   ep   6/20 loss 0.0982 val-F1 0.4171
+[21:04:34]   ep   7/20 loss 0.0758 val-F1 0.4293
+[21:04:54]   ep   8/20 loss 0.0570 val-F1 0.4516
+[21:05:14]   ep   9/20 loss 0.0624 val-F1 0.3633
+[21:05:33]   ep  10/20 loss 0.0352 val-F1 0.4363
+[21:05:53]   ep  11/20 loss 0.0381 val-F1 0.4397
+[21:06:13]   ep  12/20 loss 0.0167 val-F1 0.3938
+[21:06:33]   ep  13/20 loss 0.0229 val-F1 0.3886
+[21:06:52]   ep  14/20 loss 0.0161 val-F1 0.3243
+[21:07:12]   ep  15/20 loss 0.0139 val-F1 0.3635
+[21:07:32]   ep  16/20 loss 0.0189 val-F1 0.3995
+[21:07:51]   ep  17/20 loss 0.0135 val-F1 0.3956
+[21:08:11]   ep  18/20 loss 0.0134 val-F1 0.3995
+[21:08:31]   ep  19/20 loss 0.0120 val-F1 0.4047
+[21:08:51]   ep  20/20 loss 0.0097 val-F1 0.4000
+[21:09:13]   TEST macro-F1 0.4915 | acc 0.7421 | bal-acc 0.4698
+[21:09:13]   extra: robustness / data-quality evaluation
+[21:10:19]   extra: mixed-defect composite test
+[21:10:21]   finished in 8m26s; ~1h28m55s left in this plan (10 runs)
+[21:10:21] [26/35] sup_main :: sup-swin_t :: group fold 0
+Downloading: "https://download.pytorch.org/models/swin_t-704ceda3.pth" to /root/.cache/torch/hub/checkpoints/swin_t-704ceda3.pth
+
+  0%|          | 0.00/108M [00:00<?, ?B/s]
+  0%|          | 128k/108M [00:00<04:54, 385kB/s]
+  0%|          | 256k/108M [00:00<03:03, 617kB/s]
+  0%|          | 384k/108M [00:00<02:32, 740kB/s]
+  1%|          | 768k/108M [00:00<01:19, 1.41MB/s]
+  2%|▏         | 1.62M/108M [00:00<00:37, 2.99MB/s]
+  3%|▎         | 3.12M/108M [00:01<00:20, 5.45MB/s]
+  6%|▌         | 6.25M/108M [00:01<00:10, 10.7MB/s]
+  9%|▉         | 10.1M/108M [00:01<00:06, 15.6MB/s]
+ 13%|█▎        | 13.8M/108M [00:01<00:05, 18.5MB/s]
+ 15%|█▌        | 16.5M/108M [00:01<00:04, 20.3MB/s]
+ 19%|█▊        | 20.2M/108M [00:01<00:04, 20.4MB/s]
+ 22%|██▏       | 24.0M/108M [00:01<00:04, 22.0MB/s]
+ 26%|██▌       | 27.9M/108M [00:02<00:03, 23.3MB/s]
+ 29%|██▉       | 31.6M/108M [00:02<00:03, 24.0MB/s]
+ 33%|███▎      | 35.5M/108M [00:02<00:03, 24.8MB/s]
+ 36%|███▋      | 39.2M/108M [00:02<00:02, 25.0MB/s]
+ 40%|███▉      | 43.1M/108M [00:02<00:02, 25.4MB/s]
+ 43%|████▎     | 46.0M/108M [00:02<00:02, 23.9MB/s]
+ 46%|████▌     | 49.8M/108M [00:03<00:02, 24.5MB/s]
+ 49%|████▉     | 53.0M/108M [00:03<00:02, 23.9MB/s]
+ 52%|█████▏    | 56.8M/108M [00:03<00:02, 24.3MB/s]
+ 56%|█████▌    | 60.6M/108M [00:03<00:01, 25.0MB/s]
+ 60%|█████▉    | 64.4M/108M [00:03<00:01, 25.2MB/s]
+ 62%|██████▏   | 66.9M/108M [00:03<00:01, 23.6MB/s]
+ 64%|██████▍   | 69.4M/108M [00:03<00:01, 21.8MB/s]
+ 68%|██████▊   | 73.2M/108M [00:04<00:01, 23.3MB/s]
+ 70%|███████   | 76.0M/108M [00:04<00:01, 22.1MB/s]
+ 74%|███████▍  | 79.9M/108M [00:04<00:01, 23.5MB/s]
+ 76%|███████▌  | 82.1M/108M [00:04<00:01, 22.6MB/s]
+ 79%|███████▉  | 85.8M/108M [00:04<00:01, 23.2MB/s]
+ 83%|████████▎ | 89.6M/108M [00:04<00:00, 24.2MB/s]
+ 86%|████████▋ | 93.5M/108M [00:04<00:00, 25.0MB/s]
+ 90%|████████▉ | 97.2M/108M [00:05<00:00, 25.3MB/s]
+ 93%|█████████▎| 101M/108M [00:05<00:00, 25.6MB/s] 
+ 96%|█████████▌| 104M/108M [00:05<00:00, 25.8MB/s]
+ 99%|█████████▊| 107M/108M [00:05<00:00, 24.8MB/s]
+100%|██████████| 108M/108M [00:05<00:00, 20.5MB/s]
+[21:10:28]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[21:10:58]   ep   1/20 loss 1.5678 val-F1 0.4526
+[21:11:29]   ep   2/20 loss 1.0099 val-F1 0.6587
+[21:11:58]   ep   3/20 loss 0.6798 val-F1 0.5685
+[21:12:28]   ep   4/20 loss 0.4879 val-F1 0.6707
+[21:12:58]   ep   5/20 loss 0.3568 val-F1 0.7630
+[21:13:28]   ep   6/20 loss 0.3514 val-F1 0.6662
+[21:13:58]   ep   7/20 loss 0.2575 val-F1 0.6708
+[21:14:27]   ep   8/20 loss 0.1978 val-F1 0.7853
+[21:14:57]   ep   9/20 loss 0.1940 val-F1 0.7780
+[21:15:26]   ep  10/20 loss 0.1862 val-F1 0.7484
+[21:15:56]   ep  11/20 loss 0.1146 val-F1 0.6836
+[21:16:25]   ep  12/20 loss 0.1005 val-F1 0.7579
+[21:16:54]   ep  13/20 loss 0.0882 val-F1 0.7413
+[21:17:24]   ep  14/20 loss 0.0690 val-F1 0.7542
+[21:17:53]   ep  15/20 loss 0.0591 val-F1 0.7875
+[21:18:22]   ep  16/20 loss 0.0354 val-F1 0.7980
+[21:18:51]   ep  17/20 loss 0.0526 val-F1 0.7775
+[21:19:21]   ep  18/20 loss 0.0336 val-F1 0.8049
+[21:19:50]   ep  19/20 loss 0.0390 val-F1 0.7991
+[21:20:19]   ep  20/20 loss 0.0295 val-F1 0.7985
+[21:20:21]   TEST macro-F1 0.5911 | acc 0.8616 | bal-acc 0.5633
+[21:20:21]   extra: robustness / data-quality evaluation
+[21:21:43]   finished in 11m21s; ~1h20m52s left in this plan (9 runs)
+[21:21:43] [27/35] sup_main :: sup-swin_t :: group fold 1
+[21:21:43]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[21:22:11]   ep   1/20 loss 1.5596 val-F1 0.2369
+[21:22:38]   ep   2/20 loss 0.9392 val-F1 0.2231
+[21:23:05]   ep   3/20 loss 0.7264 val-F1 0.3433
+[21:23:31]   ep   4/20 loss 0.4762 val-F1 0.2940
+[21:23:58]   ep   5/20 loss 0.3339 val-F1 0.4240
+[21:24:25]   ep   6/20 loss 0.2861 val-F1 0.3555
+[21:24:51]   ep   7/20 loss 0.2349 val-F1 0.3882
+[21:25:18]   ep   8/20 loss 0.2031 val-F1 0.4251
+[21:25:44]   ep   9/20 loss 0.1756 val-F1 0.4062
+[21:26:11]   ep  10/20 loss 0.1322 val-F1 0.3911
+[21:26:37]   ep  11/20 loss 0.1109 val-F1 0.4435
+[21:27:04]   ep  12/20 loss 0.1047 val-F1 0.4193
+[21:27:30]   ep  13/20 loss 0.0648 val-F1 0.4077
+[21:27:57]   ep  14/20 loss 0.0588 val-F1 0.4405
+[21:28:23]   ep  15/20 loss 0.0376 val-F1 0.3995
+[21:28:50]   ep  16/20 loss 0.0377 val-F1 0.4216
+[21:29:16]   ep  17/20 loss 0.0400 val-F1 0.4112
+[21:29:43]   ep  18/20 loss 0.0462 val-F1 0.4119
+[21:30:09]   ep  19/20 loss 0.0443 val-F1 0.4253
+[21:30:36]   ep  20/20 loss 0.0370 val-F1 0.4253
+[21:30:38]   TEST macro-F1 0.5960 | acc 0.8770 | bal-acc 0.5578
+[21:30:38]   extra: robustness / data-quality evaluation
+[21:32:46]   finished in 11m03s; ~1h12m30s left in this plan (8 runs)
+[21:32:46] [28/35] sup_main :: sup-swin_t :: group fold 2
+[21:32:47]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[21:33:10]   ep   1/20 loss 1.5981 val-F1 0.4345
+[21:33:32]   ep   2/20 loss 0.9323 val-F1 0.4408
+[21:33:55]   ep   3/20 loss 0.7086 val-F1 0.5484
+[21:34:18]   ep   4/20 loss 0.4538 val-F1 0.4170
+[21:34:40]   ep   5/20 loss 0.3437 val-F1 0.5342
+[21:35:03]   ep   6/20 loss 0.3092 val-F1 0.4982
+[21:35:25]   ep   7/20 loss 0.2211 val-F1 0.5322
+[21:35:48]   ep   8/20 loss 0.1654 val-F1 0.5530
+[21:36:11]   ep   9/20 loss 0.1604 val-F1 0.5633
+[21:36:33]   ep  10/20 loss 0.1168 val-F1 0.4975
+[21:36:56]   ep  11/20 loss 0.0905 val-F1 0.6274
+[21:37:18]   ep  12/20 loss 0.0834 val-F1 0.6159
+[21:37:41]   ep  13/20 loss 0.0804 val-F1 0.5445
+[21:38:03]   ep  14/20 loss 0.0626 val-F1 0.5355
+[21:38:26]   ep  15/20 loss 0.0399 val-F1 0.5047
+[21:38:48]   ep  16/20 loss 0.0372 val-F1 0.6264
+[21:39:10]   ep  17/20 loss 0.0282 val-F1 0.5574
+[21:39:32]   ep  18/20 loss 0.0230 val-F1 0.5461
+[21:39:55]   ep  19/20 loss 0.0372 val-F1 0.5333
+[21:40:17]   ep  20/20 loss 0.0349 val-F1 0.5619
+[21:40:20]   TEST macro-F1 0.4946 | acc 0.8369 | bal-acc 0.5340
+[21:40:20]   extra: robustness / data-quality evaluation
+[21:43:16]   finished in 10m30s; ~1h03m48s left in this plan (7 runs)
+[21:43:16] [29/35] sup_main :: sup-swin_t :: group fold 3
+[21:43:17]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[21:43:43]   ep   1/20 loss 1.4819 val-F1 0.2451
+[21:44:09]   ep   2/20 loss 0.9386 val-F1 0.2810
+[21:44:35]   ep   3/20 loss 0.6795 val-F1 0.2966
+[21:45:01]   ep   4/20 loss 0.4402 val-F1 0.3221
+[21:45:27]   ep   5/20 loss 0.3244 val-F1 0.4482
+[21:45:53]   ep   6/20 loss 0.2693 val-F1 0.3720
+[21:46:19]   ep   7/20 loss 0.2327 val-F1 0.4012
+[21:46:45]   ep   8/20 loss 0.1997 val-F1 0.3381
+[21:47:11]   ep   9/20 loss 0.1602 val-F1 0.3496
+[21:47:37]   ep  10/20 loss 0.1547 val-F1 0.3603
+[21:48:03]   ep  11/20 loss 0.1257 val-F1 0.3546
+[21:48:29]   ep  12/20 loss 0.1053 val-F1 0.4172
+[21:48:54]   ep  13/20 loss 0.0846 val-F1 0.4116
+[21:49:20]   ep  14/20 loss 0.0759 val-F1 0.3491
+[21:49:45]   ep  15/20 loss 0.0538 val-F1 0.3457
+[21:50:11]   ep  16/20 loss 0.0905 val-F1 0.3633
+[21:50:36]   ep  17/20 loss 0.0466 val-F1 0.3688
+[21:51:02]   ep  18/20 loss 0.0437 val-F1 0.3617
+[21:51:27]   ep  19/20 loss 0.0344 val-F1 0.3588
+[21:51:53]   ep  20/20 loss 0.0392 val-F1 0.3601
+[21:51:56]   TEST macro-F1 0.5210 | acc 0.7604 | bal-acc 0.5467
+[21:51:56]   extra: robustness / data-quality evaluation
+[21:54:19]   finished in 11m03s; ~55m05s left in this plan (6 runs)
+[21:54:19] [30/35] sup_main :: sup-swin_t :: group fold 4
+[21:54:20]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[21:54:46]   ep   1/20 loss 1.5514 val-F1 0.3185
+[21:55:13]   ep   2/20 loss 0.8243 val-F1 0.4295
+[21:55:40]   ep   3/20 loss 0.5865 val-F1 0.3135
+[21:56:07]   ep   4/20 loss 0.4556 val-F1 0.4191
+[21:56:33]   ep   5/20 loss 0.3163 val-F1 0.3907
+[21:57:00]   ep   6/20 loss 0.2863 val-F1 0.4051
+[21:57:26]   ep   7/20 loss 0.2087 val-F1 0.3859
+[21:57:52]   ep   8/20 loss 0.1910 val-F1 0.4231
+[21:58:18]   ep   9/20 loss 0.1463 val-F1 0.3467
+[21:58:44]   ep  10/20 loss 0.1501 val-F1 0.3570
+[21:59:10]   ep  11/20 loss 0.0781 val-F1 0.4004
+[21:59:37]   ep  12/20 loss 0.0980 val-F1 0.2977
+[22:00:03]   ep  13/20 loss 0.0770 val-F1 0.3560
+[22:00:29]   ep  14/20 loss 0.0684 val-F1 0.3637
+[22:00:55]   ep  15/20 loss 0.0570 val-F1 0.3665
+[22:01:21]   ep  16/20 loss 0.0432 val-F1 0.4100
+[22:01:47]   ep  17/20 loss 0.0299 val-F1 0.3822
+[22:02:13]   ep  18/20 loss 0.0401 val-F1 0.3674
+[22:02:39]   ep  19/20 loss 0.0490 val-F1 0.3700
+[22:03:05]   ep  20/20 loss 0.0292 val-F1 0.3703
+[22:03:07]   TEST macro-F1 0.4740 | acc 0.6667 | bal-acc 0.4676
+[22:03:07]   extra: robustness / data-quality evaluation
+[22:04:40]   finished in 10m20s; ~46m06s left in this plan (5 runs)
+[22:04:40] [31/35] sup_main :: sup-mobilenet_v3_large :: group fold 0
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-8738ca79.pth" to /root/.cache/torch/hub/checkpoints/mobilenet_v3_large-8738ca79.pth
+
+  0%|          | 0.00/21.1M [00:00<?, ?B/s]
+ 74%|███████▍  | 15.6M/21.1M [00:00<00:00, 163MB/s]
+100%|██████████| 21.1M/21.1M [00:00<00:00, 171MB/s]
+[22:04:40]   train=4122 val=359 test=672 epochs=20 steps/epoch=128
+[22:05:58]   ep   1/20 loss 1.5597 val-F1 0.3106
+[22:06:05]   ep   2/20 loss 0.8071 val-F1 0.4879
+[22:06:11]   ep   3/20 loss 0.4443 val-F1 0.4044
+[22:06:17]   ep   4/20 loss 0.2932 val-F1 0.4974
+[22:06:24]   ep   5/20 loss 0.2073 val-F1 0.4526
+[22:06:30]   ep   6/20 loss 0.1502 val-F1 0.4648
+[22:06:36]   ep   7/20 loss 0.1244 val-F1 0.4773
+[22:06:43]   ep   8/20 loss 0.1398 val-F1 0.4557
+[22:06:49]   ep   9/20 loss 0.0739 val-F1 0.4710
+[22:06:55]   ep  10/20 loss 0.0901 val-F1 0.4164
+[22:07:02]   ep  11/20 loss 0.0767 val-F1 0.4816
+[22:07:08]   ep  12/20 loss 0.0555 val-F1 0.4335
+[22:07:14]   ep  13/20 loss 0.0538 val-F1 0.4474
+[22:07:21]   ep  14/20 loss 0.0479 val-F1 0.4603
+[22:07:27]   ep  15/20 loss 0.0407 val-F1 0.4539
+[22:07:33]   ep  16/20 loss 0.0497 val-F1 0.4694
+[22:07:40]   ep  17/20 loss 0.0415 val-F1 0.4698
+[22:07:46]   ep  18/20 loss 0.0338 val-F1 0.4698
+[22:07:53]   ep  19/20 loss 0.0388 val-F1 0.4678
+[22:07:59]   ep  20/20 loss 0.0449 val-F1 0.4687
+[22:08:12]   TEST macro-F1 0.4311 | acc 0.7426 | bal-acc 0.4856
+[22:08:12]   extra: robustness / data-quality evaluation
+[22:08:29]   finished in 3m49s; ~36m11s left in this plan (4 runs)
+[22:08:29] [32/35] sup_main :: sup-mobilenet_v3_large :: group fold 1
+[22:08:29]   train=3675 val=429 test=1049 epochs=20 steps/epoch=114
+[22:08:48]   ep   1/20 loss 1.5090 val-F1 0.2436
+[22:08:54]   ep   2/20 loss 0.8052 val-F1 0.2195
+[22:08:59]   ep   3/20 loss 0.4333 val-F1 0.3432
+[22:09:05]   ep   4/20 loss 0.2710 val-F1 0.3905
+[22:09:11]   ep   5/20 loss 0.1824 val-F1 0.3786
+[22:09:16]   ep   6/20 loss 0.1880 val-F1 0.3580
+[22:09:22]   ep   7/20 loss 0.1339 val-F1 0.3737
+[22:09:28]   ep   8/20 loss 0.1055 val-F1 0.2978
+[22:09:33]   ep   9/20 loss 0.0804 val-F1 0.3621
+[22:09:39]   ep  10/20 loss 0.0836 val-F1 0.3762
+[22:09:45]   ep  11/20 loss 0.0686 val-F1 0.3728
+[22:09:50]   ep  12/20 loss 0.0537 val-F1 0.3810
+[22:09:56]   ep  13/20 loss 0.0444 val-F1 0.4033
+[22:10:02]   ep  14/20 loss 0.0411 val-F1 0.3873
+[22:10:07]   ep  15/20 loss 0.0366 val-F1 0.3869
+[22:10:13]   ep  16/20 loss 0.0368 val-F1 0.3899
+[22:10:18]   ep  17/20 loss 0.0500 val-F1 0.3776
+[22:10:24]   ep  18/20 loss 0.0341 val-F1 0.3762
+[22:10:30]   ep  19/20 loss 0.0276 val-F1 0.3806
+[22:10:35]   ep  20/20 loss 0.0405 val-F1 0.3831
+[22:10:44]   TEST macro-F1 0.4392 | acc 0.7912 | bal-acc 0.4773
+[22:10:44]   extra: robustness / data-quality evaluation
+[22:11:11]   finished in 2m42s; ~26m32s left in this plan (3 runs)
+[22:11:11] [33/35] sup_main :: sup-mobilenet_v3_large :: group fold 2
+[22:11:11]   train=2999 val=707 test=1447 epochs=20 steps/epoch=93
+[22:11:30]   ep   1/20 loss 1.5920 val-F1 0.3558
+[22:11:35]   ep   2/20 loss 0.8370 val-F1 0.4403
+[22:11:40]   ep   3/20 loss 0.4004 val-F1 0.4216
+[22:11:45]   ep   4/20 loss 0.2824 val-F1 0.4172
+[22:11:49]   ep   5/20 loss 0.2144 val-F1 0.4793
+[22:11:54]   ep   6/20 loss 0.1494 val-F1 0.5116
+[22:11:59]   ep   7/20 loss 0.1342 val-F1 0.5198
+[22:12:04]   ep   8/20 loss 0.1073 val-F1 0.4743
+[22:12:08]   ep   9/20 loss 0.0938 val-F1 0.5995
+[22:12:13]   ep  10/20 loss 0.0612 val-F1 0.4598
+[22:12:18]   ep  11/20 loss 0.0604 val-F1 0.4754
+[22:12:23]   ep  12/20 loss 0.0493 val-F1 0.5151
+[22:12:28]   ep  13/20 loss 0.0450 val-F1 0.4700
+[22:12:32]   ep  14/20 loss 0.0712 val-F1 0.4859
+[22:12:37]   ep  15/20 loss 0.0383 val-F1 0.4923
+[22:12:42]   ep  16/20 loss 0.0368 val-F1 0.4910
+[22:12:47]   ep  17/20 loss 0.0505 val-F1 0.4758
+[22:12:52]   ep  18/20 loss 0.0301 val-F1 0.4855
+[22:12:57]   ep  19/20 loss 0.0460 val-F1 0.4857
+[22:13:01]   ep  20/20 loss 0.0373 val-F1 0.4844
+[22:13:15]   TEST macro-F1 0.4359 | acc 0.7740 | bal-acc 0.4574
+[22:13:15]   extra: robustness / data-quality evaluation
+[22:13:52]   finished in 2m41s; ~17m19s left in this plan (2 runs)
+[22:13:52] [34/35] sup_main :: sup-mobilenet_v3_large :: group fold 3
+[22:13:52]   train=3560 val=416 test=1177 epochs=20 steps/epoch=111
+[22:13:58]   ep   1/20 loss 1.5034 val-F1 0.1586
+[22:14:03]   ep   2/20 loss 0.7255 val-F1 0.3031
+[22:14:09]   ep   3/20 loss 0.4158 val-F1 0.3548
+[22:14:14]   ep   4/20 loss 0.2880 val-F1 0.3204
+[22:14:20]   ep   5/20 loss 0.1986 val-F1 0.3288
+[22:14:25]   ep   6/20 loss 0.1903 val-F1 0.3195
+[22:14:31]   ep   7/20 loss 0.1665 val-F1 0.3636
+[22:14:36]   ep   8/20 loss 0.1072 val-F1 0.3411
+[22:14:41]   ep   9/20 loss 0.0914 val-F1 0.3415
+[22:14:47]   ep  10/20 loss 0.0804 val-F1 0.3746
+[22:14:52]   ep  11/20 loss 0.0859 val-F1 0.3709
+[22:14:58]   ep  12/20 loss 0.0667 val-F1 0.3652
+[22:15:03]   ep  13/20 loss 0.0648 val-F1 0.3466
+[22:15:09]   ep  14/20 loss 0.0474 val-F1 0.3712
+[22:15:15]   ep  15/20 loss 0.0465 val-F1 0.3578
+[22:15:20]   ep  16/20 loss 0.0405 val-F1 0.3647
+[22:15:26]   ep  17/20 loss 0.0465 val-F1 0.3700
+[22:15:31]   ep  18/20 loss 0.0370 val-F1 0.3542
+[22:15:37]   ep  19/20 loss 0.0365 val-F1 0.3567
+[22:15:42]   ep  20/20 loss 0.0316 val-F1 0.3604
+[22:15:55]   TEST macro-F1 0.4525 | acc 0.6423 | bal-acc 0.5563
+[22:15:55]   extra: robustness / data-quality evaluation
+[22:16:25]   finished in 2m33s; ~8m29s left in this plan (1 runs)
+[22:16:25] [35/35] sup_main :: sup-mobilenet_v3_large :: group fold 4
+[22:16:25]   train=3445 val=952 test=756 epochs=20 steps/epoch=107
+[22:16:45]   ep   1/20 loss 1.5635 val-F1 0.3337
+[22:16:50]   ep   2/20 loss 0.6803 val-F1 0.3950
+[22:16:56]   ep   3/20 loss 0.3572 val-F1 0.3771
+[22:17:02]   ep   4/20 loss 0.2375 val-F1 0.3230
+[22:17:07]   ep   5/20 loss 0.2065 val-F1 0.3607
+[22:17:13]   ep   6/20 loss 0.1533 val-F1 0.3115
+[22:17:18]   ep   7/20 loss 0.1160 val-F1 0.3372
+[22:17:24]   ep   8/20 loss 0.0939 val-F1 0.3673
+[22:17:29]   ep   9/20 loss 0.0818 val-F1 0.3593
+[22:17:35]   ep  10/20 loss 0.0792 val-F1 0.3024
+[22:17:40]   ep  11/20 loss 0.0624 val-F1 0.3570
+[22:17:46]   ep  12/20 loss 0.0572 val-F1 0.3301
+[22:17:51]   ep  13/20 loss 0.0526 val-F1 0.3482
+[22:17:57]   ep  14/20 loss 0.0442 val-F1 0.3542
+[22:18:03]   ep  15/20 loss 0.0435 val-F1 0.3583
+[22:18:08]   ep  16/20 loss 0.0514 val-F1 0.3432
+[22:18:14]   ep  17/20 loss 0.0345 val-F1 0.3480
+[22:18:19]   ep  18/20 loss 0.0285 val-F1 0.3505
+[22:18:25]   ep  19/20 loss 0.0428 val-F1 0.3431
+[22:18:31]   ep  20/20 loss 0.0343 val-F1 0.3477
+[22:18:47]   TEST macro-F1 0.3790 | acc 0.5847 | bal-acc 0.3561
+[22:18:47]   extra: robustness / data-quality evaluation
+[22:19:06]   finished in 2m41s; ~0m00s left in this plan (0 runs)
+[22:19:06] Plan 'sup_main' finished: 35 run, 0 already done, 0 failed.
+[22:19:06] done in 4h51m02s
+
+===== 2026-10-18 09:20:00 /usr/bin/python3 -m railfsl plan sup_main --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[09:20:02] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:20:02] Plan 'sup_main': 35 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[09:20:02] Plan 'sup_main' finished: 0 run, 35 already done, 0 failed.
+[09:20:02] done in 0m00s

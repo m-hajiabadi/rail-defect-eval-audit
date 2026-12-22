@@ -1,0 +1,369 @@
+{
+  "clean": {
+    "macro_f1": 0.5001821009956788,
+    "accuracy": 0.8251554941257775,
+    "balanced_accuracy": 0.5192615998109182
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "param": "sigma",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 0.02,
+          "macro_f1": 0.3619359299864343,
+          "accuracy": 0.7138908085694541,
+          "balanced_accuracy": 0.4069221874096588
+        },
+        {
+          "severity": 2,
+          "value": 0.04,
+          "macro_f1": 0.25928769824582026,
+          "accuracy": 0.5044920525224602,
+          "balanced_accuracy": 0.33471237964272416
+        },
+        {
+          "severity": 3,
+          "value": 0.08,
+          "macro_f1": 0.13057826784427065,
+          "accuracy": 0.28265376641326884,
+          "balanced_accuracy": 0.261398869446312
+        },
+        {
+          "severity": 4,
+          "value": 0.12,
+          "macro_f1": 0.10679347826086956,
+          "accuracy": 0.27159640635798205,
+          "balanced_accuracy": 0.25
+        },
+        {
+          "severity": 5,
+          "value": 0.18,
+          "macro_f1": 0.10679347826086956,
+          "accuracy": 0.27159640635798205,
+          "balanced_accuracy": 0.25
+        }
+      ]
+    },
+    "gaussian_blur": {
+      "param": "sigma_px",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 0.5,
+          "macro_f1": 0.503381007556729,
+          "accuracy": 0.8369039391845197,
+          "balanced_accuracy": 0.5359387900073185
+        },
+        {
+          "severity": 2,
+          "value": 1.0,
+          "macro_f1": 0.4805450920115749,
+          "accuracy": 0.8410504492052523,
+          "balanced_accuracy": 0.4822408314255875
+        },
+        {
+          "severity": 3,
+          "value": 1.5,
+          "macro_f1": 0.5032329132717086,
+          "accuracy": 0.8265376641326884,
+          "balanced_accuracy": 0.4987805631599965
+        },
+        {
+          "severity": 4,
+          "value": 2.5,
+          "macro_f1": 0.4202623656711849,
+          "accuracy": 0.6883206634416034,
+          "balanced_accuracy": 0.46313420127389987
+        },
+        {
+          "severity": 5,
+          "value": 4.0,
+          "macro_f1": 0.29294439395985433,
+          "accuracy": 0.46855563234277814,
+          "balanced_accuracy": 0.35640848684213616
+        }
+      ]
+    },
+    "motion_blur_h": {
+      "param": "length_px",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 3,
+          "macro_f1": 0.5251718750000001,
+          "accuracy": 0.8389771941948859,
+          "balanced_accuracy": 0.5664631710642487
+        },
+        {
+          "severity": 2,
+          "value": 7,
+          "macro_f1": 0.42532999089825174,
+          "accuracy": 0.7387698686938493,
+          "balanced_accuracy": 0.3942172057337534
+        },
+        {
+          "severity": 3,
+          "value": 11,
+          "macro_f1": 0.31055715154345065,
+          "accuracy": 0.6323427781617139,
+          "balanced_accuracy": 0.28855042740209996
+        },
+        {
+          "severity": 4,
+          "value": 17,
+          "macro_f1": 0.22815495977260683,
+          "accuracy": 0.4160331720801659,
+          "balanced_accuracy": 0.2080380559483906
+        },
+        {
+          "severity": 5,
+          "value": 25,
+          "macro_f1": 0.15591396414926675,
+          "accuracy": 0.25777470628887356,
+          "balanced_accuracy": 0.20055342241256488
+        }
+      ]
+    },
+    "motion_blur_v": {
+      "param": "length_px",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 3,
+          "macro_f1": 0.5256914206116076,
+          "accuracy": 0.8375950241879752,
+          "balanced_accuracy": 0.5384761570836621
+        },
+        {
+          "severity": 2,
+          "value": 7,
+          "macro_f1": 0.41927580612477744,
+          "accuracy": 0.6579129232895646,
+          "balanced_accuracy": 0.5034062530834224
+        },
+        {
+          "severity": 3,
+          "value": 11,
+          "macro_f1": 0.2910343926781064,
+          "accuracy": 0.4229440221147201,
+          "balanced_accuracy": 0.4446025339951919
+        },
+        {
+          "severity": 4,
+          "value": 17,
+          "macro_f1": 0.19801378237017608,
+          "accuracy": 0.24948168624740844,
+          "balanced_accuracy": 0.3863590524701514
+        },
+        {
+          "severity": 5,
+          "value": 25,
+          "macro_f1": 0.20709222415691791,
+          "accuracy": 0.21423635107118175,
+          "balanced_accuracy": 0.41447145940496605
+        }
+      ]
+    },
+    "jpeg": {
+      "param": "quality",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 70,
+          "macro_f1": 0.5114480006295501,
+          "accuracy": 0.7961299239806496,
+          "balanced_accuracy": 0.6195604453466308
+        },
+        {
+          "severity": 2,
+          "value": 50,
+          "macro_f1": 0.4802338926344867,
+          "accuracy": 0.7705597788527989,
+          "balanced_accuracy": 0.6043889826199477
+        },
+        {
+          "severity": 3,
+          "value": 30,
+          "macro_f1": 0.4520740327551641,
+          "accuracy": 0.7477539737387698,
+          "balanced_accuracy": 0.5894405616716281
+        },
+        {
+          "severity": 4,
+          "value": 15,
+          "macro_f1": 0.42864696885095366,
+          "accuracy": 0.7228749136143746,
+          "balanced_accuracy": 0.5412050379113384
+        },
+        {
+          "severity": 5,
+          "value": 8,
+          "macro_f1": 0.38695326462985113,
+          "accuracy": 0.663441603317208,
+          "balanced_accuracy": 0.48577717064288595
+        }
+      ]
+    },
+    "low_resolution": {
+      "param": "pixels",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 112,
+          "macro_f1": 0.4785904433023965,
+          "accuracy": 0.8313752591568763,
+          "balanced_accuracy": 0.48136017077447374
+        },
+        {
+          "severity": 2,
+          "value": 80,
+          "macro_f1": 0.4740406786149267,
+          "accuracy": 0.7988942639944713,
+          "balanced_accuracy": 0.4913268946030679
+        },
+        {
+          "severity": 3,
+          "value": 56,
+          "macro_f1": 0.413443109403005,
+          "accuracy": 0.7111264685556323,
+          "balanced_accuracy": 0.4463613155767484
+        },
+        {
+          "severity": 4,
+          "value": 40,
+          "macro_f1": 0.34808505129766204,
+          "accuracy": 0.6212854181064271,
+          "balanced_accuracy": 0.35604251089196604
+        },
+        {
+          "severity": 5,
+          "value": 28,
+          "macro_f1": 0.2736504287988413,
+          "accuracy": 0.5224602626123013,
+          "balanced_accuracy": 0.28134619717397014
+        }
+      ]
+    },
+    "darkness": {
+      "param": "gain",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 0.8,
+          "macro_f1": 0.48345218367024506,
+          "accuracy": 0.8237733241188666,
+          "balanced_accuracy": 0.49261456900762757
+        },
+        {
+          "severity": 2,
+          "value": 0.6,
+          "macro_f1": 0.4229078711471771,
+          "accuracy": 0.7719419488597098,
+          "balanced_accuracy": 0.44496641919553737
+        },
+        {
+          "severity": 3,
+          "value": 0.45,
+          "macro_f1": 0.32915565124051593,
+          "accuracy": 0.608154803040774,
+          "balanced_accuracy": 0.37777816488448857
+        },
+        {
+          "severity": 4,
+          "value": 0.3,
+          "macro_f1": 0.2054178190190964,
+          "accuracy": 0.3206634416033172,
+          "balanced_accuracy": 0.343776419232469
+        },
+        {
+          "severity": 5,
+          "value": 0.2,
+          "macro_f1": 0.1284699602656955,
+          "accuracy": 0.15687629578438148,
+          "balanced_accuracy": 0.33714608181901673
+        }
+      ]
+    },
+    "low_contrast": {
+      "param": "factor",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 0.75,
+          "macro_f1": 0.4901989970780504,
+          "accuracy": 0.8417415342087077,
+          "balanced_accuracy": 0.5088929930383554
+        },
+        {
+          "severity": 2,
+          "value": 0.5,
+          "macro_f1": 0.44537756789578853,
+          "accuracy": 0.8203178991015895,
+          "balanced_accuracy": 0.46832108274017414
+        },
+        {
+          "severity": 3,
+          "value": 0.35,
+          "macro_f1": 0.3843598414021166,
+          "accuracy": 0.7325501036627505,
+          "balanced_accuracy": 0.41437057572253433
+        },
+        {
+          "severity": 4,
+          "value": 0.25,
+          "macro_f1": 0.297656478675089,
+          "accuracy": 0.585348997926745,
+          "balanced_accuracy": 0.3365126926953519
+        },
+        {
+          "severity": 5,
+          "value": 0.15,
+          "macro_f1": 0.20497715857752202,
+          "accuracy": 0.39875604699378026,
+          "balanced_accuracy": 0.25829771773695764
+        }
+      ]
+    },
+    "glare": {
+      "param": "amplitude",
+      "levels": [
+        {
+          "severity": 1,
+          "value": 0.2,
+          "macro_f1": 0.4969218792591258,
+          "accuracy": 0.8189357290946786,
+          "balanced_accuracy": 0.5169586315407033
+        },
+        {
+          "severity": 2,
+          "value": 0.4,
+          "macro_f1": 0.47126081446497814,
+          "accuracy": 0.7892190739460954,
+          "balanced_accuracy": 0.5059555609163431
+        },
+        {
+          "severity": 3,
+          "value": 0.6,
+          "macro_f1": 0.4578038600669809,
+          "accuracy": 0.7650310988251555,
+          "balanced_accuracy": 0.4985205610074982
+        },
+        {
+          "severity": 4,
+          "value": 0.8,
+          "macro_f1": 0.4257838372162796,
+          "accuracy": 0.7221838286109191,
+          "balanced_accuracy": 0.4699882882785953
+        },
+        {
+          "severity": 5,
+          "value": 1.0,
+          "macro_f1": 0.431004886393239,
+          "accuracy": 0.7069799585348998,
+          "balanced_accuracy": 0.4912545642656416
+        }
+      ]
+    }
+  }
+}

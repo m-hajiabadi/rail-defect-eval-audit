@@ -1,0 +1,8 @@
+class,images,share_%,videos,groups_image_comparison_only,groups (distinct locations),largest_group,role,images_in_multi_image_groups_%,width_range,height_range
+Cracks,40,0.78,1,39,1,40,train only,100.0,1280-1280,720-720
+Flakings,2829,54.9,6,926,58,353,base,100.0,1280-1280,720-720
+Grooves,8,0.16,1,7,1,8,train only,100.0,1280-1280,720-720
+Joints,11,0.21,2,3,2,7,novel,100.0,1280-1280,720-720
+Shellings,130,2.52,4,43,22,12,novel,100.0,1280-1280,720-720
+Spallings,291,5.65,6,78,26,47,novel,99.7,1280-1280,720-720
+Squats,1844,35.78,6,738,184,67,base,100.0,1280-1280,720-720

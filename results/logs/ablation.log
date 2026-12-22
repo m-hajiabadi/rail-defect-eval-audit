@@ -1,0 +1,396 @@
+
+===== 2026-10-18 00:09:00 /usr/bin/python3 -m railfsl plan ablation --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[00:09:02] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[00:09:02] Plan 'ablation': 27 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[00:09:03] [1/27] ablation :: abl-backbone-resnet18 :: group fold 0
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+
+  0%|          | 0.00/44.7M [00:00<?, ?B/s]
+ 30%|███       | 13.5M/44.7M [00:00<00:00, 140MB/s]
+ 61%|██████    | 27.1M/44.7M [00:00<00:00, 142MB/s]
+100%|██████████| 44.7M/44.7M [00:00<00:00, 160MB/s]
+[00:09:07]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:09:33]   ep   200/2000 loss 0.8537 (proto 0.5381, supcon 3.1564) train-acc 0.741 val-F1 0.8332
+[00:09:50]   ep   400/2000 loss 0.5923 (proto 0.3021, supcon 2.9025) train-acc 0.881 val-F1 0.9396
+[00:10:07]   ep   600/2000 loss 0.4418 (proto 0.1632, supcon 2.7861) train-acc 0.940 val-F1 0.9176
+[00:10:24]   ep   800/2000 loss 0.3731 (proto 0.1022, supcon 2.7088) train-acc 0.967 val-F1 0.9141
+[00:10:41]   ep  1000/2000 loss 0.3377 (proto 0.0709, supcon 2.6673) train-acc 0.976 val-F1 0.9726
+[00:10:57]   ep  1200/2000 loss 0.3100 (proto 0.0473, supcon 2.6273) train-acc 0.984 val-F1 0.9582
+[00:11:14]   ep  1400/2000 loss 0.2957 (proto 0.0351, supcon 2.6058) train-acc 0.989 val-F1 0.9375
+[00:11:30]   ep  1600/2000 loss 0.2875 (proto 0.0277, supcon 2.5985) train-acc 0.990 val-F1 0.9626
+[00:11:47]   ep  1800/2000 loss 0.2783 (proto 0.0197, supcon 2.5856) train-acc 0.994 val-F1 0.9465
+[00:12:04]   ep  2000/2000 loss 0.2828 (proto 0.0238, supcon 2.5904) train-acc 0.993 val-F1 0.9522
+[00:12:11]   GFSL K=5: macro-F1 0.3696 | novel recall 0.1340686274509804 | H 0.2246318893308077
+[00:12:11]   finished in 3m08s; ~1h21m29s left in this plan (26 runs)
+[00:12:11] [2/27] ablation :: abl-backbone-resnet18 :: group fold 1
+[00:12:11]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:12:29]   ep   200/2000 loss 0.8364 (proto 0.5242, supcon 3.1216) train-acc 0.766 val-F1 0.6536
+[00:12:45]   ep   400/2000 loss 0.5506 (proto 0.2622, supcon 2.8838) train-acc 0.900 val-F1 0.8290
+[00:13:02]   ep   600/2000 loss 0.4234 (proto 0.1473, supcon 2.7615) train-acc 0.951 val-F1 0.9282
+[00:13:19]   ep   800/2000 loss 0.3595 (proto 0.0894, supcon 2.7005) train-acc 0.972 val-F1 0.8141
+[00:13:35]   ep  1000/2000 loss 0.3250 (proto 0.0599, supcon 2.6510) train-acc 0.981 val-F1 0.9166
+[00:13:52]   ep  1200/2000 loss 0.3101 (proto 0.0469, supcon 2.6324) train-acc 0.986 val-F1 0.9193
+[00:14:09]   ep  1400/2000 loss 0.2955 (proto 0.0352, supcon 2.6026) train-acc 0.990 val-F1 0.8995
+[00:14:25]   ep  1600/2000 loss 0.2858 (proto 0.0270, supcon 2.5883) train-acc 0.991 val-F1 0.9198
+[00:14:42]   ep  1800/2000 loss 0.2796 (proto 0.0212, supcon 2.5835) train-acc 0.993 val-F1 0.9148
+[00:14:58]   ep  2000/2000 loss 0.2721 (proto 0.0149, supcon 2.5720) train-acc 0.995 val-F1 0.9075
+[00:15:05]   GFSL K=5: macro-F1 0.3278 | novel recall 0.2540368648673651 | H 0.350561133892053
+[00:15:05]   finished in 2m55s; ~1h15m32s left in this plan (25 runs)
+[00:15:05] [3/27] ablation :: abl-backbone-resnet18 :: group fold 2
+[00:15:06]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:15:23]   ep   200/2000 loss 0.8202 (proto 0.5067, supcon 3.1351) train-acc 0.789 val-F1 0.8289
+[00:15:40]   ep   400/2000 loss 0.5316 (proto 0.2459, supcon 2.8577) train-acc 0.922 val-F1 0.8967
+[00:15:57]   ep   600/2000 loss 0.3658 (proto 0.0947, supcon 2.7111) train-acc 0.972 val-F1 0.9011
+[00:16:13]   ep   800/2000 loss 0.3438 (proto 0.0773, supcon 2.6651) train-acc 0.978 val-F1 0.8844
+[00:16:29]   ep  1000/2000 loss 0.3023 (proto 0.0406, supcon 2.6175) train-acc 0.987 val-F1 0.8991
+[00:16:46]   ep  1200/2000 loss 0.2879 (proto 0.0284, supcon 2.5952) train-acc 0.992 val-F1 0.9138
+[00:17:02]   ep  1400/2000 loss 0.2818 (proto 0.0235, supcon 2.5833) train-acc 0.993 val-F1 0.9093
+[00:17:18]   ep  1600/2000 loss 0.2716 (proto 0.0143, supcon 2.5738) train-acc 0.996 val-F1 0.9038
+[00:17:35]   ep  1800/2000 loss 0.2704 (proto 0.0141, supcon 2.5635) train-acc 0.995 val-F1 0.9084
+[00:17:51]   ep  2000/2000 loss 0.2730 (proto 0.0163, supcon 2.5677) train-acc 0.995 val-F1 0.9112
+[00:17:58]   GFSL K=5: macro-F1 0.3980 | novel recall 0.16162909836065573 | H 0.2528595637976222
+[00:17:58]   finished in 2m53s; ~1h11m25s left in this plan (24 runs)
+[00:17:58] [4/27] ablation :: abl-backbone-densenet121 :: group fold 0
+[00:17:59]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:19:09]   ep   200/2000 loss 0.7810 (proto 0.4721, supcon 3.0894) train-acc 0.789 val-F1 0.9264
+[00:20:07]   ep   400/2000 loss 0.4698 (proto 0.1876, supcon 2.8223) train-acc 0.940 val-F1 0.9663
+[00:21:04]   ep   600/2000 loss 0.3975 (proto 0.1236, supcon 2.7392) train-acc 0.963 val-F1 0.9659
+[00:22:02]   ep   800/2000 loss 0.3394 (proto 0.0714, supcon 2.6804) train-acc 0.980 val-F1 0.9759
+[00:23:01]   ep  1000/2000 loss 0.3139 (proto 0.0501, supcon 2.6382) train-acc 0.985 val-F1 0.9813
+[00:23:59]   ep  1200/2000 loss 0.2963 (proto 0.0351, supcon 2.6124) train-acc 0.988 val-F1 0.9811
+[00:24:57]   ep  1400/2000 loss 0.2797 (proto 0.0209, supcon 2.5879) train-acc 0.994 val-F1 0.9813
+[00:25:56]   ep  1600/2000 loss 0.2804 (proto 0.0220, supcon 2.5839) train-acc 0.993 val-F1 0.9809
+[00:26:54]   ep  1800/2000 loss 0.2716 (proto 0.0146, supcon 2.5708) train-acc 0.996 val-F1 0.9857
+[00:27:53]   ep  2000/2000 loss 0.2718 (proto 0.0144, supcon 2.5736) train-acc 0.995 val-F1 0.9857
+[00:28:09]   GFSL K=5: macro-F1 0.3538 | novel recall 0.11168300653594772 | H 0.18216326739155536
+[00:28:09]   finished in 10m11s; ~1h49m51s left in this plan (23 runs)
+[00:28:09] [5/27] ablation :: abl-backbone-densenet121 :: group fold 1
+[00:28:09]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:29:10]   ep   200/2000 loss 0.7665 (proto 0.4594, supcon 3.0709) train-acc 0.799 val-F1 0.8366
+[00:30:07]   ep   400/2000 loss 0.4874 (proto 0.2046, supcon 2.8277) train-acc 0.944 val-F1 0.9264
+[00:31:04]   ep   600/2000 loss 0.3828 (proto 0.1111, supcon 2.7174) train-acc 0.968 val-F1 0.9253
+[00:32:01]   ep   800/2000 loss 0.3253 (proto 0.0601, supcon 2.6515) train-acc 0.980 val-F1 0.9427
+[00:32:59]   ep  1000/2000 loss 0.3064 (proto 0.0441, supcon 2.6231) train-acc 0.988 val-F1 0.9444
+[00:33:56]   ep  1200/2000 loss 0.2901 (proto 0.0295, supcon 2.6059) train-acc 0.990 val-F1 0.9465
+[00:34:54]   ep  1400/2000 loss 0.2810 (proto 0.0220, supcon 2.5893) train-acc 0.994 val-F1 0.9104
+[00:35:51]   ep  1600/2000 loss 0.2701 (proto 0.0135, supcon 2.5656) train-acc 0.996 val-F1 0.9166
+[00:36:48]   ep  1800/2000 loss 0.2656 (proto 0.0093, supcon 2.5635) train-acc 0.996 val-F1 0.9064
+[00:37:46]   ep  2000/2000 loss 0.2687 (proto 0.0123, supcon 2.5638) train-acc 0.997 val-F1 0.9166
+[00:37:59]   GFSL K=5: macro-F1 0.4058 | novel recall 0.2460510187562154 | H 0.3674209436920317
+[00:38:00]   finished in 9m51s; ~2h07m22s left in this plan (22 runs)
+[00:38:00] [6/27] ablation :: abl-backbone-densenet121 :: group fold 2
+[00:38:00]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:39:00]   ep   200/2000 loss 0.7414 (proto 0.4346, supcon 3.0679) train-acc 0.811 val-F1 0.8572
+[00:39:56]   ep   400/2000 loss 0.4426 (proto 0.1634, supcon 2.7924) train-acc 0.963 val-F1 0.9193
+[00:40:53]   ep   600/2000 loss 0.3580 (proto 0.0888, supcon 2.6922) train-acc 0.976 val-F1 0.9069
+[00:41:50]   ep   800/2000 loss 0.3153 (proto 0.0509, supcon 2.6435) train-acc 0.986 val-F1 0.9010
+[00:42:47]   ep  1000/2000 loss 0.2972 (proto 0.0356, supcon 2.6154) train-acc 0.989 val-F1 0.9227
+[00:43:42]   ep  1200/2000 loss 0.2828 (proto 0.0242, supcon 2.5856) train-acc 0.993 val-F1 0.9204
+[00:44:38]   ep  1400/2000 loss 0.2704 (proto 0.0136, supcon 2.5683) train-acc 0.997 val-F1 0.9173
+[00:45:35]   ep  1600/2000 loss 0.2637 (proto 0.0075, supcon 2.5618) train-acc 0.997 val-F1 0.9166
+[00:46:32]   ep  1800/2000 loss 0.2637 (proto 0.0082, supcon 2.5553) train-acc 0.997 val-F1 0.9202
+[00:47:29]   ep  2000/2000 loss 0.2663 (proto 0.0104, supcon 2.5598) train-acc 0.997 val-F1 0.9223
+[00:47:44]   GFSL K=5: macro-F1 0.3798 | novel recall 0.17996926229508198 | H 0.2738220985955766
+[00:47:44]   finished in 9m44s; ~2h15m25s left in this plan (21 runs)
+[00:47:44] [7/27] ablation :: abl-backbone-convnext_tiny :: group fold 0
+[00:47:45]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[00:50:26]   ep   200/2000 loss 0.7555 (proto 0.4472, supcon 3.0833) train-acc 0.814 val-F1 0.9242
+[00:51:29]   ep   400/2000 loss 0.4387 (proto 0.1604, supcon 2.7837) train-acc 0.950 val-F1 0.9675
+[00:52:32]   ep   600/2000 loss 0.3888 (proto 0.1174, supcon 2.7141) train-acc 0.970 val-F1 0.9716
+[00:53:35]   ep   800/2000 loss 0.3376 (proto 0.0713, supcon 2.6626) train-acc 0.980 val-F1 0.9723
+[00:54:37]   ep  1000/2000 loss 0.3173 (proto 0.0541, supcon 2.6321) train-acc 0.986 val-F1 0.9557
+[00:55:40]   ep  1200/2000 loss 0.2943 (proto 0.0342, supcon 2.6010) train-acc 0.989 val-F1 0.9359
+[00:56:42]   ep  1400/2000 loss 0.2823 (proto 0.0236, supcon 2.5873) train-acc 0.993 val-F1 0.9572
+[00:57:45]   ep  1600/2000 loss 0.2769 (proto 0.0195, supcon 2.5743) train-acc 0.995 val-F1 0.9562
+[00:58:47]   ep  1800/2000 loss 0.2699 (proto 0.0134, supcon 2.5646) train-acc 0.996 val-F1 0.9510
+[00:59:49]   ep  2000/2000 loss 0.2763 (proto 0.0192, supcon 2.5712) train-acc 0.996 val-F1 0.9458
+[01:00:14]   GFSL K=5: macro-F1 0.4035 | novel recall 0.1348856209150327 | H 0.22800353998276837
+[01:00:14]   finished in 12m30s; ~2h26m14s left in this plan (20 runs)
+[01:00:14] [8/27] ablation :: abl-backbone-convnext_tiny :: group fold 1
+[01:00:15]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:01:49]   ep   200/2000 loss 0.6867 (proto 0.3830, supcon 3.0370) train-acc 0.822 val-F1 0.9021
+[01:02:52]   ep   400/2000 loss 0.4399 (proto 0.1623, supcon 2.7753) train-acc 0.957 val-F1 0.8885
+[01:03:54]   ep   600/2000 loss 0.3883 (proto 0.1157, supcon 2.7256) train-acc 0.969 val-F1 0.8932
+[01:04:56]   ep   800/2000 loss 0.3348 (proto 0.0688, supcon 2.6601) train-acc 0.980 val-F1 0.9317
+[01:05:59]   ep  1000/2000 loss 0.3062 (proto 0.0437, supcon 2.6251) train-acc 0.986 val-F1 0.9235
+[01:07:01]   ep  1200/2000 loss 0.2855 (proto 0.0261, supcon 2.5940) train-acc 0.993 val-F1 0.8964
+[01:08:03]   ep  1400/2000 loss 0.2823 (proto 0.0241, supcon 2.5820) train-acc 0.993 val-F1 0.8932
+[01:09:05]   ep  1600/2000 loss 0.2709 (proto 0.0144, supcon 2.5654) train-acc 0.996 val-F1 0.9070
+[01:10:06]   ep  1800/2000 loss 0.2678 (proto 0.0118, supcon 2.5594) train-acc 0.996 val-F1 0.8938
+[01:11:08]   ep  2000/2000 loss 0.2688 (proto 0.0124, supcon 2.5640) train-acc 0.996 val-F1 0.9015
+[01:11:22]   GFSL K=5: macro-F1 0.4030 | novel recall 0.17199981498184508 | H 0.2782896394052927
+[01:11:23]   finished in 11m09s; ~2h28m02s left in this plan (19 runs)
+[01:11:23] [9/27] ablation :: abl-backbone-convnext_tiny :: group fold 2
+[01:11:24]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:13:01]   ep   200/2000 loss 0.7127 (proto 0.4072, supcon 3.0550) train-acc 0.835 val-F1 0.9214
+[01:14:03]   ep   400/2000 loss 0.3913 (proto 0.1180, supcon 2.7329) train-acc 0.971 val-F1 0.9252
+[01:15:04]   ep   600/2000 loss 0.3528 (proto 0.0841, supcon 2.6876) train-acc 0.980 val-F1 0.9169
+[01:16:05]   ep   800/2000 loss 0.3152 (proto 0.0517, supcon 2.6357) train-acc 0.986 val-F1 0.9312
+[01:17:07]   ep  1000/2000 loss 0.2968 (proto 0.0363, supcon 2.6051) train-acc 0.990 val-F1 0.9345
+[01:18:08]   ep  1200/2000 loss 0.2763 (proto 0.0181, supcon 2.5814) train-acc 0.995 val-F1 0.9327
+[01:19:09]   ep  1400/2000 loss 0.2728 (proto 0.0161, supcon 2.5670) train-acc 0.995 val-F1 0.9351
+[01:20:10]   ep  1600/2000 loss 0.2701 (proto 0.0138, supcon 2.5634) train-acc 0.996 val-F1 0.9237
+[01:21:10]   ep  1800/2000 loss 0.2642 (proto 0.0086, supcon 2.5559) train-acc 0.997 val-F1 0.9231
+[01:22:11]   ep  2000/2000 loss 0.2631 (proto 0.0081, supcon 2.5509) train-acc 0.997 val-F1 0.9249
+[01:22:25]   GFSL K=5: macro-F1 0.3938 | novel recall 0.1473360655737705 | H 0.23674368893576805
+[01:22:26]   finished in 11m03s; ~2h26m46s left in this plan (18 runs)
+[01:22:26] [10/27] ablation :: abl-metric-cosine :: group fold 0
+[01:22:26]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:23:16]   ep   200/2000 loss 0.6954 (proto 0.3914, supcon 3.0391) train-acc 0.813 val-F1 0.8897
+[01:23:59]   ep   400/2000 loss 0.4192 (proto 0.1415, supcon 2.7773) train-acc 0.955 val-F1 0.9162
+[01:24:43]   ep   600/2000 loss 0.3641 (proto 0.0937, supcon 2.7040) train-acc 0.970 val-F1 0.9582
+[01:25:27]   ep   800/2000 loss 0.3300 (proto 0.0638, supcon 2.6623) train-acc 0.980 val-F1 0.9465
+[01:26:11]   ep  1000/2000 loss 0.3081 (proto 0.0450, supcon 2.6305) train-acc 0.986 val-F1 0.9451
+[01:26:54]   ep  1200/2000 loss 0.3035 (proto 0.0423, supcon 2.6114) train-acc 0.987 val-F1 0.9538
+[01:27:38]   ep  1400/2000 loss 0.2807 (proto 0.0217, supcon 2.5903) train-acc 0.993 val-F1 0.9622
+[01:28:22]   ep  1600/2000 loss 0.2799 (proto 0.0214, supcon 2.5840) train-acc 0.992 val-F1 0.9659
+[01:29:06]   ep  1800/2000 loss 0.2712 (proto 0.0139, supcon 2.5725) train-acc 0.995 val-F1 0.9608
+[01:29:50]   ep  2000/2000 loss 0.2720 (proto 0.0148, supcon 2.5727) train-acc 0.996 val-F1 0.9659
+[01:30:02]   GFSL K=5: macro-F1 0.3653 | novel recall 0.155718954248366 | H 0.25472667218775075
+[01:30:02]   finished in 7m37s; ~2h17m41s left in this plan (17 runs)
+[01:30:02] [11/27] ablation :: abl-metric-cosine :: group fold 1
+[01:30:03]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:30:48]   ep   200/2000 loss 0.6624 (proto 0.3614, supcon 3.0102) train-acc 0.821 val-F1 0.7972
+[01:31:31]   ep   400/2000 loss 0.4168 (proto 0.1386, supcon 2.7821) train-acc 0.952 val-F1 0.8579
+[01:32:14]   ep   600/2000 loss 0.3582 (proto 0.0888, supcon 2.6940) train-acc 0.973 val-F1 0.9229
+[01:32:57]   ep   800/2000 loss 0.3237 (proto 0.0581, supcon 2.6560) train-acc 0.983 val-F1 0.9028
+[01:33:40]   ep  1000/2000 loss 0.3151 (proto 0.0510, supcon 2.6409) train-acc 0.983 val-F1 0.9185
+[01:34:23]   ep  1200/2000 loss 0.2902 (proto 0.0300, supcon 2.6027) train-acc 0.990 val-F1 0.9430
+[01:35:07]   ep  1400/2000 loss 0.2799 (proto 0.0209, supcon 2.5901) train-acc 0.994 val-F1 0.9381
+[01:35:50]   ep  1600/2000 loss 0.2732 (proto 0.0159, supcon 2.5729) train-acc 0.995 val-F1 0.9439
+[01:36:33]   ep  1800/2000 loss 0.2700 (proto 0.0132, supcon 2.5685) train-acc 0.996 val-F1 0.9404
+[01:37:16]   ep  2000/2000 loss 0.2690 (proto 0.0127, supcon 2.5630) train-acc 0.997 val-F1 0.9439
+[01:37:28]   GFSL K=5: macro-F1 0.4425 | novel recall 0.28735632183908044 | H 0.42674257183647707
+[01:37:28]   finished in 7m26s; ~2h08m37s left in this plan (16 runs)
+[01:37:28] [12/27] ablation :: abl-metric-cosine :: group fold 2
+[01:37:29]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:38:14]   ep   200/2000 loss 0.6631 (proto 0.3593, supcon 3.0377) train-acc 0.836 val-F1 0.8650
+[01:38:56]   ep   400/2000 loss 0.3769 (proto 0.1024, supcon 2.7442) train-acc 0.969 val-F1 0.8709
+[01:39:39]   ep   600/2000 loss 0.3171 (proto 0.0523, supcon 2.6486) train-acc 0.984 val-F1 0.9503
+[01:40:22]   ep   800/2000 loss 0.3059 (proto 0.0426, supcon 2.6328) train-acc 0.988 val-F1 0.9371
+[01:41:05]   ep  1000/2000 loss 0.2951 (proto 0.0344, supcon 2.6071) train-acc 0.990 val-F1 0.9304
+[01:41:47]   ep  1200/2000 loss 0.2792 (proto 0.0207, supcon 2.5848) train-acc 0.994 val-F1 0.9152
+[01:42:30]   ep  1400/2000 loss 0.2712 (proto 0.0146, supcon 2.5659) train-acc 0.996 val-F1 0.9336
+[01:43:12]   ep  1600/2000 loss 0.2688 (proto 0.0123, supcon 2.5653) train-acc 0.997 val-F1 0.9381
+[01:43:55]   ep  1800/2000 loss 0.2661 (proto 0.0105, supcon 2.5560) train-acc 0.998 val-F1 0.9366
+[01:44:37]   ep  2000/2000 loss 0.2646 (proto 0.0089, supcon 2.5569) train-acc 0.997 val-F1 0.9404
+[01:44:49]   GFSL K=5: macro-F1 0.3894 | novel recall 0.1949795081967213 | H 0.2740999478972533
+[01:44:49]   finished in 7m21s; ~1h59m43s left in this plan (15 runs)
+[01:44:49] [13/27] ablation :: abl-no-pretraining :: group fold 0
+[01:44:50]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:45:34]   ep   200/2000 loss 1.4853 (proto 1.1170, supcon 3.6831) train-acc 0.523 val-F1 0.3223
+[01:46:17]   ep   400/2000 loss 0.8645 (proto 0.5487, supcon 3.1584) train-acc 0.671 val-F1 0.2100
+[01:47:00]   ep   600/2000 loss 0.8130 (proto 0.5054, supcon 3.0762) train-acc 0.695 val-F1 0.5991
+[01:47:44]   ep   800/2000 loss 0.7737 (proto 0.4706, supcon 3.0309) train-acc 0.687 val-F1 0.4018
+[01:48:27]   ep  1000/2000 loss 0.7513 (proto 0.4513, supcon 3.0004) train-acc 0.691 val-F1 0.6135
+[01:49:10]   ep  1200/2000 loss 0.7559 (proto 0.4551, supcon 3.0079) train-acc 0.691 val-F1 0.6047
+[01:49:53]   ep  1400/2000 loss 0.7319 (proto 0.4345, supcon 2.9744) train-acc 0.701 val-F1 0.5993
+[01:50:36]   ep  1600/2000 loss 0.7225 (proto 0.4260, supcon 2.9649) train-acc 0.705 val-F1 0.6166
+[01:51:19]   ep  1800/2000 loss 0.7192 (proto 0.4234, supcon 2.9578) train-acc 0.707 val-F1 0.5918
+[01:52:02]   ep  2000/2000 loss 0.7175 (proto 0.4219, supcon 2.9560) train-acc 0.711 val-F1 0.6018
+[01:52:15]   GFSL K=5: macro-F1 0.1849 | novel recall 0.05555555555555556 | H 0.09216494014844813
+[01:52:15]   finished in 7m26s; ~1h51m08s left in this plan (14 runs)
+[01:52:15] [14/27] ablation :: abl-no-pretraining :: group fold 1
+[01:52:15]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[01:52:59]   ep   200/2000 loss 1.3731 (proto 1.0159, supcon 3.5713) train-acc 0.559 val-F1 0.4194
+[01:53:42]   ep   400/2000 loss 0.8610 (proto 0.5438, supcon 3.1719) train-acc 0.682 val-F1 0.4953
+[01:54:24]   ep   600/2000 loss 0.7741 (proto 0.4710, supcon 3.0308) train-acc 0.700 val-F1 0.4388
+[01:55:06]   ep   800/2000 loss 0.7542 (proto 0.4547, supcon 2.9946) train-acc 0.702 val-F1 0.4696
+[01:55:49]   ep  1000/2000 loss 0.7426 (proto 0.4436, supcon 2.9898) train-acc 0.707 val-F1 0.4430
+[01:56:31]   ep  1200/2000 loss 0.7414 (proto 0.4425, supcon 2.9890) train-acc 0.703 val-F1 0.4565
+[01:57:13]   ep  1400/2000 loss 0.7310 (proto 0.4332, supcon 2.9785) train-acc 0.717 val-F1 0.5270
+[01:57:54]   ep  1600/2000 loss 0.7186 (proto 0.4231, supcon 2.9547) train-acc 0.707 val-F1 0.4700
+[01:58:36]   ep  1800/2000 loss 0.7138 (proto 0.4182, supcon 2.9560) train-acc 0.737 val-F1 0.4295
+[01:59:18]   ep  2000/2000 loss 0.6998 (proto 0.4043, supcon 2.9553) train-acc 0.760 val-F1 0.4086
+[01:59:29]   GFSL K=5: macro-F1 0.1998 | novel recall 0.10508337380605473 | H 0.1555203049348834
+[01:59:29]   finished in 7m14s; ~1h42m33s left in this plan (13 runs)
+[01:59:29] [15/27] ablation :: abl-no-pretraining :: group fold 2
+[01:59:29]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:00:12]   ep   200/2000 loss 1.4889 (proto 1.1222, supcon 3.6668) train-acc 0.527 val-F1 0.4879
+[02:00:53]   ep   400/2000 loss 0.8716 (proto 0.5565, supcon 3.1512) train-acc 0.678 val-F1 0.4367
+[02:01:34]   ep   600/2000 loss 0.8245 (proto 0.5163, supcon 3.0820) train-acc 0.681 val-F1 0.5107
+[02:02:15]   ep   800/2000 loss 0.7966 (proto 0.4912, supcon 3.0544) train-acc 0.688 val-F1 0.5351
+[02:02:56]   ep  1000/2000 loss 0.7509 (proto 0.4505, supcon 3.0042) train-acc 0.695 val-F1 0.5345
+[02:03:36]   ep  1200/2000 loss 0.7366 (proto 0.4377, supcon 2.9888) train-acc 0.695 val-F1 0.5496
+[02:04:16]   ep  1400/2000 loss 0.7387 (proto 0.4400, supcon 2.9866) train-acc 0.699 val-F1 0.5641
+[02:04:56]   ep  1600/2000 loss 0.7278 (proto 0.4310, supcon 2.9686) train-acc 0.702 val-F1 0.5637
+[02:05:36]   ep  1800/2000 loss 0.7199 (proto 0.4240, supcon 2.9588) train-acc 0.703 val-F1 0.6591
+[02:06:16]   ep  2000/2000 loss 0.7164 (proto 0.4207, supcon 2.9573) train-acc 0.721 val-F1 0.6531
+[02:06:27]   GFSL K=5: macro-F1 0.1826 | novel recall 0.205327868852459 | H 0.17343582617261644
+[02:06:27]   finished in 6m58s; ~1h33m55s left in this plan (12 runs)
+[02:06:27] [16/27] ablation :: abl-aug-none :: group fold 0
+[02:06:27]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:07:07]   ep   200/2000 loss 0.6663 (proto 0.3740, supcon 2.9228) train-acc 0.858 val-F1 0.8969
+[02:07:46]   ep   400/2000 loss 0.3390 (proto 0.0738, supcon 2.6521) train-acc 0.984 val-F1 0.9306
+[02:08:26]   ep   600/2000 loss 0.2678 (proto 0.0120, supcon 2.5586) train-acc 0.998 val-F1 0.9359
+[02:09:06]   ep   800/2000 loss 0.2614 (proto 0.0063, supcon 2.5509) train-acc 0.998 val-F1 0.9458
+[02:09:46]   ep  1000/2000 loss 0.2553 (proto 0.0015, supcon 2.5384) train-acc 1.000 val-F1 0.9242
+[02:10:25]   ep  1200/2000 loss 0.2536 (proto 0.0000, supcon 2.5355) train-acc 1.000 val-F1 0.9288
+[02:11:04]   ep  1400/2000 loss 0.2535 (proto 0.0000, supcon 2.5349) train-acc 1.000 val-F1 0.9288
+[02:11:44]   ep  1600/2000 loss 0.2535 (proto 0.0000, supcon 2.5349) train-acc 1.000 val-F1 0.9288
+[02:12:23]   ep  1800/2000 loss 0.2535 (proto 0.0000, supcon 2.5348) train-acc 1.000 val-F1 0.9288
+[02:13:03]   ep  2000/2000 loss 0.2535 (proto 0.0000, supcon 2.5348) train-acc 1.000 val-F1 0.9343
+[02:13:13]   GFSL K=5: macro-F1 0.3874 | novel recall 0.175 | H 0.2821378036144743
+[02:13:14]   finished in 6m47s; ~1h25m22s left in this plan (11 runs)
+[02:13:14] [17/27] ablation :: abl-aug-none :: group fold 1
+[02:13:14]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:13:53]   ep   200/2000 loss 0.6627 (proto 0.3740, supcon 2.8869) train-acc 0.871 val-F1 0.8986
+[02:14:33]   ep   400/2000 loss 0.2965 (proto 0.0358, supcon 2.6070) train-acc 0.991 val-F1 0.7935
+[02:15:12]   ep   600/2000 loss 0.2688 (proto 0.0133, supcon 2.5554) train-acc 0.997 val-F1 0.9507
+[02:15:52]   ep   800/2000 loss 0.2627 (proto 0.0081, supcon 2.5457) train-acc 0.999 val-F1 0.7797
+[02:16:31]   ep  1000/2000 loss 0.2543 (proto 0.0005, supcon 2.5374) train-acc 1.000 val-F1 0.9023
+[02:17:10]   ep  1200/2000 loss 0.2551 (proto 0.0014, supcon 2.5370) train-acc 1.000 val-F1 0.9027
+[02:17:49]   ep  1400/2000 loss 0.2535 (proto 0.0000, supcon 2.5347) train-acc 1.000 val-F1 0.9221
+[02:18:28]   ep  1600/2000 loss 0.2535 (proto 0.0000, supcon 2.5346) train-acc 1.000 val-F1 0.9148
+[02:19:07]   ep  1800/2000 loss 0.2535 (proto 0.0000, supcon 2.5346) train-acc 1.000 val-F1 0.9185
+[02:19:46]   ep  2000/2000 loss 0.2535 (proto 0.0000, supcon 2.5346) train-acc 1.000 val-F1 0.9112
+[02:19:57]   GFSL K=5: macro-F1 0.3841 | novel recall 0.34237609565438604 | H 0.45713855642990564
+[02:19:57]   finished in 6m44s; ~1h17m00s left in this plan (10 runs)
+[02:19:57] [18/27] ablation :: abl-aug-none :: group fold 2
+[02:19:58]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:20:36]   ep   200/2000 loss 0.6578 (proto 0.3707, supcon 2.8710) train-acc 0.881 val-F1 0.7771
+[02:21:15]   ep   400/2000 loss 0.3051 (proto 0.0443, supcon 2.6074) train-acc 0.992 val-F1 0.9138
+[02:21:54]   ep   600/2000 loss 0.2668 (proto 0.0112, supcon 2.5566) train-acc 0.997 val-F1 0.8810
+[02:22:32]   ep   800/2000 loss 0.2609 (proto 0.0059, supcon 2.5491) train-acc 0.998 val-F1 0.8977
+[02:23:11]   ep  1000/2000 loss 0.2587 (proto 0.0044, supcon 2.5436) train-acc 0.998 val-F1 0.9187
+[02:23:49]   ep  1200/2000 loss 0.2545 (proto 0.0008, supcon 2.5366) train-acc 1.000 val-F1 0.9126
+[02:24:27]   ep  1400/2000 loss 0.2535 (proto 0.0000, supcon 2.5348) train-acc 1.000 val-F1 0.9140
+[02:25:05]   ep  1600/2000 loss 0.2535 (proto 0.0000, supcon 2.5347) train-acc 1.000 val-F1 0.9154
+[02:25:43]   ep  1800/2000 loss 0.2535 (proto 0.0000, supcon 2.5346) train-acc 1.000 val-F1 0.9154
+[02:26:22]   ep  2000/2000 loss 0.2535 (proto 0.0000, supcon 2.5346) train-acc 1.000 val-F1 0.9154
+[02:26:32]   GFSL K=5: macro-F1 0.3486 | novel recall 0.10461065573770492 | H 0.17144046527142134
+[02:26:32]   finished in 6m35s; ~1h08m45s left in this plan (9 runs)
+[02:26:32] [19/27] ablation :: abl-supcon-support-only :: group fold 0
+[02:26:33]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:27:14]   ep   200/2000 loss 0.7241 (proto 0.5337, supcon 1.9034) train-acc 0.775 val-F1 0.8562
+[02:27:56]   ep   400/2000 loss 0.4043 (proto 0.2403, supcon 1.6402) train-acc 0.937 val-F1 0.8747
+[02:28:38]   ep   600/2000 loss 0.2758 (proto 0.1215, supcon 1.5436) train-acc 0.959 val-F1 0.9522
+[02:29:19]   ep   800/2000 loss 0.2290 (proto 0.0767, supcon 1.5235) train-acc 0.977 val-F1 0.9608
+[02:30:01]   ep  1000/2000 loss 0.1917 (proto 0.0430, supcon 1.4867) train-acc 0.985 val-F1 0.9538
+[02:30:42]   ep  1200/2000 loss 0.1836 (proto 0.0378, supcon 1.4584) train-acc 0.987 val-F1 0.9617
+[02:31:24]   ep  1400/2000 loss 0.1676 (proto 0.0228, supcon 1.4481) train-acc 0.993 val-F1 0.9613
+[02:32:05]   ep  1600/2000 loss 0.1626 (proto 0.0197, supcon 1.4289) train-acc 0.994 val-F1 0.9567
+[02:32:47]   ep  1800/2000 loss 0.1537 (proto 0.0122, supcon 1.4146) train-acc 0.996 val-F1 0.9613
+[02:33:29]   ep  2000/2000 loss 0.1561 (proto 0.0143, supcon 1.4179) train-acc 0.995 val-F1 0.9613
+[02:33:39]   GFSL K=5: macro-F1 0.3996 | novel recall 0.21830065359477127 | H 0.34010138510919324
+[02:33:39]   finished in 7m07s; ~1h00m53s left in this plan (8 runs)
+[02:33:39] [20/27] ablation :: abl-supcon-support-only :: group fold 1
+[02:33:40]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:34:21]   ep   200/2000 loss 0.6663 (proto 0.4830, supcon 1.8323) train-acc 0.781 val-F1 0.8331
+[02:35:02]   ep   400/2000 loss 0.3797 (proto 0.2164, supcon 1.6324) train-acc 0.937 val-F1 0.9112
+[02:35:43]   ep   600/2000 loss 0.2686 (proto 0.1128, supcon 1.5577) train-acc 0.967 val-F1 0.8981
+[02:36:24]   ep   800/2000 loss 0.2125 (proto 0.0618, supcon 1.5072) train-acc 0.978 val-F1 0.9227
+[02:37:05]   ep  1000/2000 loss 0.1977 (proto 0.0503, supcon 1.4742) train-acc 0.984 val-F1 0.8913
+[02:37:46]   ep  1200/2000 loss 0.1816 (proto 0.0358, supcon 1.4583) train-acc 0.989 val-F1 0.9601
+[02:38:28]   ep  1400/2000 loss 0.1647 (proto 0.0216, supcon 1.4315) train-acc 0.993 val-F1 0.9539
+[02:39:09]   ep  1600/2000 loss 0.1531 (proto 0.0114, supcon 1.4171) train-acc 0.995 val-F1 0.9418
+[02:39:50]   ep  1800/2000 loss 0.1505 (proto 0.0087, supcon 1.4182) train-acc 0.997 val-F1 0.9430
+[02:40:31]   ep  2000/2000 loss 0.1497 (proto 0.0089, supcon 1.4080) train-acc 0.997 val-F1 0.9407
+[02:40:41]   GFSL K=5: macro-F1 0.3884 | novel recall 0.21202618006891924 | H 0.33002653503455276
+[02:40:41]   finished in 7m02s; ~53m04s left in this plan (7 runs)
+[02:40:41] [21/27] ablation :: abl-supcon-support-only :: group fold 2
+[02:40:41]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[02:41:22]   ep   200/2000 loss 0.6700 (proto 0.4849, supcon 1.8512) train-acc 0.797 val-F1 0.8664
+[02:42:02]   ep   400/2000 loss 0.3470 (proto 0.1838, supcon 1.6318) train-acc 0.944 val-F1 0.9090
+[02:42:42]   ep   600/2000 loss 0.2319 (proto 0.0783, supcon 1.5360) train-acc 0.975 val-F1 0.9104
+[02:43:23]   ep   800/2000 loss 0.2036 (proto 0.0548, supcon 1.4883) train-acc 0.982 val-F1 0.9204
+[02:44:03]   ep  1000/2000 loss 0.1806 (proto 0.0342, supcon 1.4646) train-acc 0.989 val-F1 0.9384
+[02:44:44]   ep  1200/2000 loss 0.1648 (proto 0.0206, supcon 1.4422) train-acc 0.994 val-F1 0.9427
+[02:45:24]   ep  1400/2000 loss 0.1536 (proto 0.0122, supcon 1.4141) train-acc 0.996 val-F1 0.8895
+[02:46:05]   ep  1600/2000 loss 0.1511 (proto 0.0102, supcon 1.4099) train-acc 0.997 val-F1 0.8993
+[02:46:45]   ep  1800/2000 loss 0.1503 (proto 0.0097, supcon 1.4059) train-acc 0.997 val-F1 0.9098
+[02:47:26]   ep  2000/2000 loss 0.1477 (proto 0.0068, supcon 1.4083) train-acc 0.998 val-F1 0.9124
+[02:47:36]   GFSL K=5: macro-F1 0.3927 | novel recall 0.18171106557377048 | H 0.2768019655445513
+[02:47:37]   finished in 6m55s; ~45m18s left in this plan (6 runs)
+[02:47:37] [22/27] ablation :: abl-supcon-only :: group fold 0
+[02:47:37]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=1.0 tau=0.1
+[02:48:18]   ep   200/2000 loss 2.9761 (proto 5.8855, supcon 2.9761) train-acc 0.784 val-F1 0.8863
+[02:49:00]   ep   400/2000 loss 2.7324 (proto 40.2345, supcon 2.7324) train-acc 0.925 val-F1 0.9091
+[02:49:42]   ep   600/2000 loss 2.6814 (proto 72.2722, supcon 2.6814) train-acc 0.945 val-F1 0.9538
+[02:50:23]   ep   800/2000 loss 2.6403 (proto 94.7643, supcon 2.6403) train-acc 0.953 val-F1 0.9463
+[02:51:05]   ep  1000/2000 loss 2.6152 (proto 125.4410, supcon 2.6152) train-acc 0.955 val-F1 0.9480
+[02:51:47]   ep  1200/2000 loss 2.5921 (proto 118.6076, supcon 2.5921) train-acc 0.959 val-F1 0.9677
+[02:52:28]   ep  1400/2000 loss 2.5720 (proto 79.8421, supcon 2.5720) train-acc 0.967 val-F1 0.9461
+[02:53:10]   ep  1600/2000 loss 2.5753 (proto 96.3634, supcon 2.5753) train-acc 0.963 val-F1 0.9655
+[02:53:52]   ep  1800/2000 loss 2.5590 (proto 76.2273, supcon 2.5590) train-acc 0.970 val-F1 0.9590
+[02:54:34]   ep  2000/2000 loss 2.5563 (proto 65.0997, supcon 2.5563) train-acc 0.972 val-F1 0.9570
+[02:54:45]   GFSL K=5: macro-F1 0.3417 | novel recall 0.18120915032679738 | H 0.28487507268943946
+[02:54:45]   finished in 7m08s; ~37m40s left in this plan (5 runs)
+[02:54:45] [23/27] ablation :: abl-supcon-only :: group fold 1
+[02:54:45]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=1.0 tau=0.1
+[02:55:26]   ep   200/2000 loss 2.9297 (proto 5.8016, supcon 2.9297) train-acc 0.805 val-F1 0.8392
+[02:56:08]   ep   400/2000 loss 2.7177 (proto 30.0388, supcon 2.7177) train-acc 0.937 val-F1 0.8729
+[02:56:49]   ep   600/2000 loss 2.6797 (proto 67.6380, supcon 2.6797) train-acc 0.943 val-F1 0.8760
+[02:57:30]   ep   800/2000 loss 2.6263 (proto 47.8163, supcon 2.6263) train-acc 0.968 val-F1 0.8867
+[02:58:11]   ep  1000/2000 loss 2.5997 (proto 48.3330, supcon 2.5997) train-acc 0.971 val-F1 0.9231
+[02:58:52]   ep  1200/2000 loss 2.5860 (proto 51.4246, supcon 2.5860) train-acc 0.970 val-F1 0.9112
+[02:59:33]   ep  1400/2000 loss 2.5723 (proto 35.5041, supcon 2.5723) train-acc 0.979 val-F1 0.8974
+[03:00:15]   ep  1600/2000 loss 2.5558 (proto 27.0275, supcon 2.5558) train-acc 0.982 val-F1 0.8913
+[03:00:56]   ep  1800/2000 loss 2.5586 (proto 23.1840, supcon 2.5586) train-acc 0.987 val-F1 0.8232
+[03:01:37]   ep  2000/2000 loss 2.5525 (proto 22.3719, supcon 2.5525) train-acc 0.987 val-F1 0.8483
+[03:01:47]   GFSL K=5: macro-F1 0.3545 | novel recall 0.3610328638497653 | H 0.46367767524722686
+[03:01:47]   finished in 7m03s; ~30m03s left in this plan (4 runs)
+[03:01:47] [24/27] ablation :: abl-supcon-only :: group fold 2
+[03:01:48]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=1.0 tau=0.1
+[03:02:28]   ep   200/2000 loss 2.9355 (proto 4.5745, supcon 2.9355) train-acc 0.829 val-F1 0.8735
+[03:03:09]   ep   400/2000 loss 2.6957 (proto 19.9552, supcon 2.6957) train-acc 0.953 val-F1 0.8823
+[03:03:50]   ep   600/2000 loss 2.6285 (proto 31.3765, supcon 2.6285) train-acc 0.969 val-F1 0.8866
+[03:04:30]   ep   800/2000 loss 2.6148 (proto 40.3625, supcon 2.6148) train-acc 0.966 val-F1 0.9168
+[03:05:11]   ep  1000/2000 loss 2.5800 (proto 32.7410, supcon 2.5800) train-acc 0.979 val-F1 0.9027
+[03:05:51]   ep  1200/2000 loss 2.5700 (proto 34.1510, supcon 2.5700) train-acc 0.982 val-F1 0.9351
+[03:06:32]   ep  1400/2000 loss 2.5593 (proto 26.6476, supcon 2.5593) train-acc 0.985 val-F1 0.9221
+[03:07:13]   ep  1600/2000 loss 2.5558 (proto 19.8527, supcon 2.5558) train-acc 0.990 val-F1 0.9199
+[03:07:53]   ep  1800/2000 loss 2.5481 (proto 12.9561, supcon 2.5481) train-acc 0.991 val-F1 0.9183
+[03:08:34]   ep  2000/2000 loss 2.5466 (proto 18.5665, supcon 2.5466) train-acc 0.990 val-F1 0.9223
+[03:08:44]   GFSL K=5: macro-F1 0.3440 | novel recall 0.16767418032786888 | H 0.24803499676303917
+[03:08:45]   finished in 6m57s; ~22m28s left in this plan (3 runs)
+[03:08:45] [25/27] ablation :: abl-episodes-not-group-disjoint :: group fold 0
+[03:08:45]   mode=gfsl train-pool=3813 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[03:09:26]   ep   200/2000 loss 0.7057 (proto 0.4012, supcon 3.0447) train-acc 0.830 val-F1 0.8411
+[03:10:08]   ep   400/2000 loss 0.4573 (proto 0.1760, supcon 2.8135) train-acc 0.945 val-F1 0.8604
+[03:10:50]   ep   600/2000 loss 0.3906 (proto 0.1178, supcon 2.7283) train-acc 0.963 val-F1 0.9445
+[03:11:31]   ep   800/2000 loss 0.3395 (proto 0.0721, supcon 2.6741) train-acc 0.977 val-F1 0.8880
+[03:12:13]   ep  1000/2000 loss 0.3114 (proto 0.0479, supcon 2.6345) train-acc 0.983 val-F1 0.9659
+[03:12:54]   ep  1200/2000 loss 0.2995 (proto 0.0377, supcon 2.6178) train-acc 0.987 val-F1 0.9182
+[03:13:36]   ep  1400/2000 loss 0.2813 (proto 0.0227, supcon 2.5859) train-acc 0.992 val-F1 0.9613
+[03:14:18]   ep  1600/2000 loss 0.2783 (proto 0.0206, supcon 2.5770) train-acc 0.993 val-F1 0.9608
+[03:14:59]   ep  1800/2000 loss 0.2760 (proto 0.0181, supcon 2.5786) train-acc 0.994 val-F1 0.9397
+[03:15:41]   ep  2000/2000 loss 0.2739 (proto 0.0164, supcon 2.5752) train-acc 0.996 val-F1 0.9504
+[03:15:51]   GFSL K=5: macro-F1 0.3902 | novel recall 0.1776143790849673 | H 0.27633796823101286
+[03:15:51]   finished in 7m07s; ~14m57s left in this plan (2 runs)
+[03:15:51] [26/27] ablation :: abl-episodes-not-group-disjoint :: group fold 1
+[03:15:52]   mode=gfsl train-pool=3428 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[03:16:33]   ep   200/2000 loss 0.7008 (proto 0.3961, supcon 3.0468) train-acc 0.850 val-F1 0.8189
+[03:17:14]   ep   400/2000 loss 0.4888 (proto 0.2074, supcon 2.8138) train-acc 0.948 val-F1 0.8806
+[03:17:55]   ep   600/2000 loss 0.3797 (proto 0.1070, supcon 2.7272) train-acc 0.967 val-F1 0.9158
+[03:18:36]   ep   800/2000 loss 0.3403 (proto 0.0727, supcon 2.6761) train-acc 0.979 val-F1 0.8870
+[03:19:17]   ep  1000/2000 loss 0.3156 (proto 0.0526, supcon 2.6304) train-acc 0.984 val-F1 0.9248
+[03:19:59]   ep  1200/2000 loss 0.2976 (proto 0.0363, supcon 2.6131) train-acc 0.988 val-F1 0.9180
+[03:20:40]   ep  1400/2000 loss 0.2851 (proto 0.0263, supcon 2.5878) train-acc 0.992 val-F1 0.8930
+[03:21:21]   ep  1600/2000 loss 0.2761 (proto 0.0185, supcon 2.5762) train-acc 0.994 val-F1 0.9080
+[03:22:02]   ep  1800/2000 loss 0.2695 (proto 0.0132, supcon 2.5631) train-acc 0.995 val-F1 0.9038
+[03:22:43]   ep  2000/2000 loss 0.2650 (proto 0.0088, supcon 2.5617) train-acc 0.997 val-F1 0.9075
+[03:22:53]   GFSL K=5: macro-F1 0.4127 | novel recall 0.2589652859686857 | H 0.38858973228041604
+[03:22:54]   finished in 7m02s; ~7m27s left in this plan (1 runs)
+[03:22:54] [27/27] ablation :: abl-episodes-not-group-disjoint :: group fold 2
+[03:22:54]   mode=gfsl train-pool=2693 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[03:23:34]   ep   200/2000 loss 0.6831 (proto 0.3778, supcon 3.0523) train-acc 0.850 val-F1 0.8310
+[03:24:15]   ep   400/2000 loss 0.4464 (proto 0.1657, supcon 2.8072) train-acc 0.949 val-F1 0.9135
+[03:24:56]   ep   600/2000 loss 0.3493 (proto 0.0803, supcon 2.6901) train-acc 0.975 val-F1 0.8475
+[03:25:37]   ep   800/2000 loss 0.3086 (proto 0.0454, supcon 2.6321) train-acc 0.986 val-F1 0.9211
+[03:26:17]   ep  1000/2000 loss 0.2995 (proto 0.0389, supcon 2.6064) train-acc 0.988 val-F1 0.8964
+[03:26:58]   ep  1200/2000 loss 0.2777 (proto 0.0195, supcon 2.5818) train-acc 0.994 val-F1 0.9189
+[03:27:39]   ep  1400/2000 loss 0.2724 (proto 0.0153, supcon 2.5711) train-acc 0.994 val-F1 0.8864
+[03:28:19]   ep  1600/2000 loss 0.2666 (proto 0.0105, supcon 2.5610) train-acc 0.997 val-F1 0.9153
+[03:29:00]   ep  1800/2000 loss 0.2647 (proto 0.0090, supcon 2.5568) train-acc 0.998 val-F1 0.9336
+[03:29:41]   ep  2000/2000 loss 0.2609 (proto 0.0058, supcon 2.5506) train-acc 0.998 val-F1 0.9334
+[03:29:51]   GFSL K=5: macro-F1 0.3527 | novel recall 0.11552254098360652 | H 0.18564860109515732
+[03:29:51]   finished in 6m57s; ~0m00s left in this plan (0 runs)
+[03:29:51] Plan 'ablation' finished: 27 run, 0 already done, 0 failed.
+[03:29:51] done in 3h20m49s
+
+===== 2026-10-18 09:20:08 /usr/bin/python3 -m railfsl plan ablation --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[09:20:10] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:20:10] Plan 'ablation': 27 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[09:20:10] Plan 'ablation' finished: 0 run, 27 already done, 0 failed.
+[09:20:10] done in 0m00s

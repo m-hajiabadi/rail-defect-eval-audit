@@ -1,0 +1,15 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "resnet50",
+    "novel_kshot": 5,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 1,
+  "plan": "gfsl"
+}

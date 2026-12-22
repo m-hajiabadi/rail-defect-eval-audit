@@ -1,0 +1,14 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "resnet50",
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "video",
+  "fold": 4,
+  "plan": "lovo"
+}

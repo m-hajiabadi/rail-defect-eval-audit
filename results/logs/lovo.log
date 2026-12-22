@@ -1,0 +1,269 @@
+
+===== 2026-10-18 02:53:16 /usr/bin/python3 -m railfsl plan lovo --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[02:53:17] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[02:53:17] Plan 'lovo': 18 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[02:53:18] [1/18] lovo :: sup-resnet50 :: video fold 0
+[02:53:21]   train=2991 val=524 test=1638 epochs=20 steps/epoch=93
+[02:53:40]   ep   1/20 loss 1.6250 val-F1 0.4432
+[02:53:52]   ep   2/20 loss 1.1024 val-F1 0.3666
+[02:54:05]   ep   3/20 loss 0.6196 val-F1 0.4576
+[02:54:17]   ep   4/20 loss 0.3743 val-F1 0.3997
+[02:54:28]   ep   5/20 loss 0.4233 val-F1 0.4696
+[02:54:40]   ep   6/20 loss 0.2338 val-F1 0.4832
+[02:54:51]   ep   7/20 loss 0.2248 val-F1 0.4861
+[02:55:03]   ep   8/20 loss 0.1507 val-F1 0.4753
+[02:55:15]   ep   9/20 loss 0.1186 val-F1 0.4655
+[02:55:27]   ep  10/20 loss 0.1022 val-F1 0.5327
+[02:55:39]   ep  11/20 loss 0.0738 val-F1 0.4914
+[02:55:51]   ep  12/20 loss 0.0563 val-F1 0.5677
+[02:56:02]   ep  13/20 loss 0.0483 val-F1 0.6258
+[02:56:14]   ep  14/20 loss 0.0485 val-F1 0.5286
+[02:56:26]   ep  15/20 loss 0.0318 val-F1 0.6024
+[02:56:37]   ep  16/20 loss 0.0296 val-F1 0.6042
+[02:56:49]   ep  17/20 loss 0.0208 val-F1 0.6152
+[02:57:01]   ep  18/20 loss 0.0224 val-F1 0.6127
+[02:57:13]   ep  19/20 loss 0.0276 val-F1 0.6150
+[02:57:24]   ep  20/20 loss 0.0428 val-F1 0.6139
+[02:57:28]   TEST macro-F1 0.2008 | acc 0.4078 | bal-acc 0.2859
+[02:57:28]   finished in 4m10s; ~1h10m46s left in this plan (17 runs)
+[02:57:28] [2/18] lovo :: sup-resnet50 :: video fold 1
+[02:57:28]   train=4383 val=417 test=353 epochs=20 steps/epoch=136
+[02:57:46]   ep   1/20 loss 1.4956 val-F1 0.2793
+[02:58:03]   ep   2/20 loss 0.7549 val-F1 0.5159
+[02:58:20]   ep   3/20 loss 0.4146 val-F1 0.5118
+[02:58:37]   ep   4/20 loss 0.4167 val-F1 0.4315
+[02:58:54]   ep   5/20 loss 0.2563 val-F1 0.4436
+[02:59:11]   ep   6/20 loss 0.1506 val-F1 0.5393
+[02:59:28]   ep   7/20 loss 0.1795 val-F1 0.4810
+[02:59:44]   ep   8/20 loss 0.1498 val-F1 0.5344
+[03:00:01]   ep   9/20 loss 0.0654 val-F1 0.3864
+[03:00:18]   ep  10/20 loss 0.0758 val-F1 0.4738
+[03:00:35]   ep  11/20 loss 0.0598 val-F1 0.5175
+[03:00:52]   ep  12/20 loss 0.0554 val-F1 0.5555
+[03:01:08]   ep  13/20 loss 0.0584 val-F1 0.5444
+[03:01:25]   ep  14/20 loss 0.0330 val-F1 0.5202
+[03:01:42]   ep  15/20 loss 0.0282 val-F1 0.5258
+[03:01:59]   ep  16/20 loss 0.0239 val-F1 0.5111
+[03:02:15]   ep  17/20 loss 0.0177 val-F1 0.5145
+[03:02:32]   ep  18/20 loss 0.0241 val-F1 0.5081
+[03:02:49]   ep  19/20 loss 0.0175 val-F1 0.5283
+[03:03:05]   ep  20/20 loss 0.0178 val-F1 0.5077
+[03:03:07]   TEST macro-F1 0.4476 | acc 0.7479 | bal-acc 0.4530
+[03:03:07]   finished in 5m39s; ~1h18m32s left in this plan (16 runs)
+[03:03:07] [3/18] lovo :: sup-resnet50 :: video fold 2
+[03:03:07]   train=4498 val=534 test=121 epochs=20 steps/epoch=140
+[03:03:25]   ep   1/20 loss 1.5334 val-F1 0.4613
+[03:03:42]   ep   2/20 loss 0.9449 val-F1 0.6307
+[03:04:00]   ep   3/20 loss 0.5043 val-F1 0.6485
+[03:04:17]   ep   4/20 loss 0.3462 val-F1 0.6146
+[03:04:35]   ep   5/20 loss 0.3404 val-F1 0.6905
+[03:04:52]   ep   6/20 loss 0.1942 val-F1 0.7190
+[03:05:10]   ep   7/20 loss 0.1347 val-F1 0.7059
+[03:05:27]   ep   8/20 loss 0.1322 val-F1 0.5950
+[03:05:45]   ep   9/20 loss 0.0908 val-F1 0.6323
+[03:06:02]   ep  10/20 loss 0.1030 val-F1 0.6386
+[03:06:20]   ep  11/20 loss 0.0685 val-F1 0.5240
+[03:06:37]   ep  12/20 loss 0.0521 val-F1 0.6749
+[03:06:55]   ep  13/20 loss 0.0465 val-F1 0.6423
+[03:07:12]   ep  14/20 loss 0.0357 val-F1 0.6535
+[03:07:30]   ep  15/20 loss 0.0260 val-F1 0.6562
+[03:07:47]   ep  16/20 loss 0.0228 val-F1 0.6738
+[03:08:04]   ep  17/20 loss 0.0214 val-F1 0.6807
+[03:08:22]   ep  18/20 loss 0.0171 val-F1 0.6760
+[03:08:39]   ep  19/20 loss 0.0222 val-F1 0.7068
+[03:08:56]   ep  20/20 loss 0.0216 val-F1 0.6749
+[03:08:58]   TEST macro-F1 0.6444 | acc 0.7603 | bal-acc 0.5890
+[03:08:58]   finished in 5m51s; ~1h18m20s left in this plan (15 runs)
+[03:08:58] [4/18] lovo :: sup-resnet50 :: video fold 3
+[03:08:58]   train=2866 val=379 test=1908 epochs=20 steps/epoch=89
+[03:09:10]   ep   1/20 loss 1.5094 val-F1 0.2372
+[03:09:21]   ep   2/20 loss 0.9573 val-F1 0.3698
+[03:09:33]   ep   3/20 loss 0.6245 val-F1 0.3489
+[03:09:44]   ep   4/20 loss 0.3348 val-F1 0.3593
+[03:09:55]   ep   5/20 loss 0.2119 val-F1 0.4175
+[03:10:06]   ep   6/20 loss 0.1774 val-F1 0.4061
+[03:10:17]   ep   7/20 loss 0.1410 val-F1 0.4202
+[03:10:28]   ep   8/20 loss 0.1043 val-F1 0.3694
+[03:10:40]   ep   9/20 loss 0.0756 val-F1 0.3789
+[03:10:51]   ep  10/20 loss 0.0831 val-F1 0.3696
+[03:11:02]   ep  11/20 loss 0.0488 val-F1 0.3125
+[03:11:13]   ep  12/20 loss 0.0348 val-F1 0.3161
+[03:11:24]   ep  13/20 loss 0.0246 val-F1 0.3672
+[03:11:35]   ep  14/20 loss 0.0326 val-F1 0.3586
+[03:11:47]   ep  15/20 loss 0.0123 val-F1 0.3646
+[03:11:58]   ep  16/20 loss 0.0140 val-F1 0.3532
+[03:12:09]   ep  17/20 loss 0.0150 val-F1 0.3522
+[03:12:20]   ep  18/20 loss 0.0148 val-F1 0.3629
+[03:12:31]   ep  19/20 loss 0.0110 val-F1 0.3764
+[03:12:42]   ep  20/20 loss 0.0067 val-F1 0.3619
+[03:12:46]   TEST macro-F1 0.3210 | acc 0.4602 | bal-acc 0.4074
+[03:12:46]   finished in 3m48s; ~1h08m08s left in this plan (14 runs)
+[03:12:46] [5/18] lovo :: sup-resnet50 :: video fold 4
+[03:12:46]   train=4242 val=413 test=498 epochs=20 steps/epoch=132
+[03:13:04]   ep   1/20 loss 1.5029 val-F1 0.1976
+[03:13:20]   ep   2/20 loss 0.9082 val-F1 0.3856
+[03:13:37]   ep   3/20 loss 0.5705 val-F1 0.3396
+[03:13:53]   ep   4/20 loss 0.3716 val-F1 0.3338
+[03:14:09]   ep   5/20 loss 0.2916 val-F1 0.3979
+[03:14:25]   ep   6/20 loss 0.1620 val-F1 0.4126
+[03:14:42]   ep   7/20 loss 0.2079 val-F1 0.4346
+[03:14:58]   ep   8/20 loss 0.1659 val-F1 0.4246
+[03:15:14]   ep   9/20 loss 0.1112 val-F1 0.3552
+[03:15:31]   ep  10/20 loss 0.1127 val-F1 0.4514
+[03:15:47]   ep  11/20 loss 0.0768 val-F1 0.3701
+[03:16:03]   ep  12/20 loss 0.0540 val-F1 0.4552
+[03:16:20]   ep  13/20 loss 0.0409 val-F1 0.3847
+[03:16:36]   ep  14/20 loss 0.0362 val-F1 0.3512
+[03:16:53]   ep  15/20 loss 0.0381 val-F1 0.3623
+[03:17:09]   ep  16/20 loss 0.0363 val-F1 0.3790
+[03:17:25]   ep  17/20 loss 0.0200 val-F1 0.3641
+[03:17:41]   ep  18/20 loss 0.0277 val-F1 0.3683
+[03:17:58]   ep  19/20 loss 0.0114 val-F1 0.3621
+[03:18:14]   ep  20/20 loss 0.0182 val-F1 0.3570
+[03:18:17]   TEST macro-F1 0.6183 | acc 0.9257 | bal-acc 0.5872
+[03:18:17]   finished in 5m31s; ~1h04m58s left in this plan (13 runs)
+[03:18:17] [6/18] lovo :: sup-resnet50 :: video fold 5
+[03:18:17]   train=3814 val=756 test=583 epochs=20 steps/epoch=119
+[03:18:35]   ep   1/20 loss 1.4969 val-F1 0.4687
+[03:18:50]   ep   2/20 loss 0.7603 val-F1 0.5483
+[03:19:05]   ep   3/20 loss 0.4268 val-F1 0.5181
+[03:19:21]   ep   4/20 loss 0.3742 val-F1 0.5942
+[03:19:36]   ep   5/20 loss 0.2804 val-F1 0.5041
+[03:19:51]   ep   6/20 loss 0.1898 val-F1 0.5340
+[03:20:06]   ep   7/20 loss 0.1581 val-F1 0.4688
+[03:20:21]   ep   8/20 loss 0.1201 val-F1 0.4690
+[03:20:37]   ep   9/20 loss 0.1021 val-F1 0.5946
+[03:20:52]   ep  10/20 loss 0.0760 val-F1 0.5776
+[03:21:07]   ep  11/20 loss 0.0607 val-F1 0.5489
+[03:21:22]   ep  12/20 loss 0.0592 val-F1 0.6469
+[03:21:37]   ep  13/20 loss 0.0426 val-F1 0.5638
+[03:21:52]   ep  14/20 loss 0.0414 val-F1 0.5833
+[03:22:08]   ep  15/20 loss 0.0432 val-F1 0.5730
+[03:22:23]   ep  16/20 loss 0.0288 val-F1 0.5932
+[03:22:38]   ep  17/20 loss 0.0253 val-F1 0.5882
+[03:22:53]   ep  18/20 loss 0.0272 val-F1 0.5568
+[03:23:08]   ep  19/20 loss 0.0227 val-F1 0.5656
+[03:23:23]   ep  20/20 loss 0.0180 val-F1 0.5529
+[03:23:25]   TEST macro-F1 0.0609 | acc 0.0806 | bal-acc 0.0336
+[03:23:25]   finished in 5m08s; ~1h00m14s left in this plan (12 runs)
+[03:23:25] [7/18] lovo :: ours-full :: video fold 0
+[03:23:25]   mode=full train-pool=2991 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[03:24:42]   ep   200/2000 loss 1.1511 (proto 0.8063, supcon 3.4483) train-acc 0.674 val-F1 0.4464
+[03:25:49]   ep   400/2000 loss 0.5392 (proto 0.2495, supcon 2.8965) train-acc 0.920 val-F1 0.5410
+[03:26:56]   ep   600/2000 loss 0.3808 (proto 0.1087, supcon 2.7210) train-acc 0.967 val-F1 0.5132
+[03:28:04]   ep   800/2000 loss 0.3311 (proto 0.0666, supcon 2.6450) train-acc 0.980 val-F1 0.6213
+[03:29:11]   ep  1000/2000 loss 0.3005 (proto 0.0403, supcon 2.6016) train-acc 0.987 val-F1 0.5762
+[03:30:19]   ep  1200/2000 loss 0.2890 (proto 0.0315, supcon 2.5747) train-acc 0.991 val-F1 0.5236
+[03:31:26]   ep  1400/2000 loss 0.2715 (proto 0.0163, supcon 2.5521) train-acc 0.996 val-F1 0.5676
+[03:32:33]   ep  1600/2000 loss 0.2649 (proto 0.0111, supcon 2.5382) train-acc 0.996 val-F1 0.5137
+[03:33:40]   ep  1800/2000 loss 0.2614 (proto 0.0080, supcon 2.5337) train-acc 0.998 val-F1 0.5038
+[03:34:47]   ep  2000/2000 loss 0.2598 (proto 0.0069, supcon 2.5293) train-acc 0.998 val-F1 0.5079
+[03:34:56]   TEST macro-F1 0.2927 | acc 0.7137 | bal-acc 0.3302
+[03:34:56]   finished in 11m32s; ~1h05m26s left in this plan (11 runs)
+[03:34:56] [8/18] lovo :: ours-full :: video fold 1
+[03:34:57]   mode=full train-pool=4383 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[03:36:24]   ep   200/2000 loss 1.1006 (proto 0.7586, supcon 3.4195) train-acc 0.687 val-F1 0.4392
+[03:37:37]   ep   400/2000 loss 0.5811 (proto 0.2860, supcon 2.9509) train-acc 0.903 val-F1 0.5473
+[03:38:50]   ep   600/2000 loss 0.4079 (proto 0.1305, supcon 2.7740) train-acc 0.958 val-F1 0.5273
+[03:40:03]   ep   800/2000 loss 0.3442 (proto 0.0758, supcon 2.6838) train-acc 0.975 val-F1 0.4844
+[03:41:16]   ep  1000/2000 loss 0.3104 (proto 0.0467, supcon 2.6368) train-acc 0.986 val-F1 0.5349
+[03:42:29]   ep  1200/2000 loss 0.2929 (proto 0.0322, supcon 2.6074) train-acc 0.990 val-F1 0.5478
+[03:43:42]   ep  1400/2000 loss 0.2785 (proto 0.0198, supcon 2.5864) train-acc 0.994 val-F1 0.5326
+[03:44:54]   ep  1600/2000 loss 0.2715 (proto 0.0144, supcon 2.5707) train-acc 0.995 val-F1 0.5331
+[03:46:07]   ep  1800/2000 loss 0.2708 (proto 0.0139, supcon 2.5693) train-acc 0.996 val-F1 0.5359
+[03:47:20]   ep  2000/2000 loss 0.2676 (proto 0.0110, supcon 2.5658) train-acc 0.996 val-F1 0.5337
+[03:47:27]   TEST macro-F1 0.4282 | acc 0.7479 | bal-acc 0.4628
+[03:47:27]   finished in 12m31s; ~1h07m42s left in this plan (10 runs)
+[03:47:27] [9/18] lovo :: ours-full :: video fold 2
+[03:47:28]   mode=full train-pool=4498 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[03:48:42]   ep   200/2000 loss 1.1569 (proto 0.8108, supcon 3.4611) train-acc 0.662 val-F1 0.5454
+[03:49:56]   ep   400/2000 loss 0.5838 (proto 0.2879, supcon 2.9591) train-acc 0.902 val-F1 0.6698
+[03:51:09]   ep   600/2000 loss 0.4027 (proto 0.1253, supcon 2.7738) train-acc 0.962 val-F1 0.6230
+[03:52:22]   ep   800/2000 loss 0.3416 (proto 0.0733, supcon 2.6836) train-acc 0.977 val-F1 0.5116
+[03:53:35]   ep  1000/2000 loss 0.3176 (proto 0.0524, supcon 2.6523) train-acc 0.983 val-F1 0.5968
+[03:54:48]   ep  1200/2000 loss 0.2957 (proto 0.0342, supcon 2.6152) train-acc 0.989 val-F1 0.6107
+[03:56:01]   ep  1400/2000 loss 0.2816 (proto 0.0224, supcon 2.5922) train-acc 0.994 val-F1 0.5518
+[03:57:14]   ep  1600/2000 loss 0.2728 (proto 0.0153, supcon 2.5750) train-acc 0.995 val-F1 0.5658
+[03:58:28]   ep  1800/2000 loss 0.2690 (proto 0.0120, supcon 2.5707) train-acc 0.996 val-F1 0.5624
+[03:59:41]   ep  2000/2000 loss 0.2690 (proto 0.0120, supcon 2.5701) train-acc 0.997 val-F1 0.5533
+[03:59:48]   TEST macro-F1 0.5181 | acc 0.6942 | bal-acc 0.4935
+[03:59:48]   finished in 12m21s; ~1h06m30s left in this plan (9 runs)
+[03:59:48] [10/18] lovo :: ours-full :: video fold 3
+[03:59:48]   mode=full train-pool=2866 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[04:00:56]   ep   200/2000 loss 1.0086 (proto 0.6734, supcon 3.3519) train-acc 0.747 val-F1 0.2627
+[04:02:03]   ep   400/2000 loss 0.4772 (proto 0.1941, supcon 2.8311) train-acc 0.938 val-F1 0.3380
+[04:03:10]   ep   600/2000 loss 0.3387 (proto 0.0728, supcon 2.6591) train-acc 0.979 val-F1 0.3494
+[04:04:17]   ep   800/2000 loss 0.3000 (proto 0.0401, supcon 2.5983) train-acc 0.989 val-F1 0.3361
+[04:05:23]   ep  1000/2000 loss 0.2744 (proto 0.0185, supcon 2.5587) train-acc 0.995 val-F1 0.3379
+[04:06:30]   ep  1200/2000 loss 0.2654 (proto 0.0116, supcon 2.5378) train-acc 0.997 val-F1 0.2815
+[04:07:36]   ep  1400/2000 loss 0.2606 (proto 0.0077, supcon 2.5288) train-acc 0.998 val-F1 0.3536
+[04:08:43]   ep  1600/2000 loss 0.2566 (proto 0.0044, supcon 2.5220) train-acc 0.999 val-F1 0.3367
+[04:09:49]   ep  1800/2000 loss 0.2570 (proto 0.0049, supcon 2.5212) train-acc 0.998 val-F1 0.3220
+[04:10:55]   ep  2000/2000 loss 0.2547 (proto 0.0030, supcon 2.5167) train-acc 0.999 val-F1 0.3356
+[04:11:05]   TEST macro-F1 0.3181 | acc 0.5451 | bal-acc 0.3425
+[04:11:05]   finished in 11m17s; ~1h02m14s left in this plan (8 runs)
+[04:11:05] [11/18] lovo :: ours-full :: video fold 4
+[04:11:05]   mode=full train-pool=4242 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[04:12:15]   ep   200/2000 loss 1.1869 (proto 0.8403, supcon 3.4663) train-acc 0.651 val-F1 0.3960
+[04:13:24]   ep   400/2000 loss 0.6254 (proto 0.3266, supcon 2.9881) train-acc 0.884 val-F1 0.4316
+[04:14:33]   ep   600/2000 loss 0.4253 (proto 0.1486, supcon 2.7670) train-acc 0.952 val-F1 0.4575
+[04:15:42]   ep   800/2000 loss 0.3491 (proto 0.0818, supcon 2.6730) train-acc 0.974 val-F1 0.4746
+[04:16:51]   ep  1000/2000 loss 0.3175 (proto 0.0556, supcon 2.6191) train-acc 0.982 val-F1 0.4321
+[04:18:00]   ep  1200/2000 loss 0.2923 (proto 0.0336, supcon 2.5875) train-acc 0.990 val-F1 0.4313
+[04:19:09]   ep  1400/2000 loss 0.2839 (proto 0.0268, supcon 2.5708) train-acc 0.991 val-F1 0.3597
+[04:20:17]   ep  1600/2000 loss 0.2668 (proto 0.0123, supcon 2.5446) train-acc 0.996 val-F1 0.4331
+[04:21:26]   ep  1800/2000 loss 0.2638 (proto 0.0099, supcon 2.5386) train-acc 0.997 val-F1 0.4251
+[04:22:35]   ep  2000/2000 loss 0.2658 (proto 0.0120, supcon 2.5387) train-acc 0.997 val-F1 0.4183
+[04:22:42]   TEST macro-F1 0.5182 | acc 0.8675 | bal-acc 0.4969
+[04:22:42]   finished in 11m37s; ~56m54s left in this plan (7 runs)
+[04:22:42] Time budget reached: not starting 'ours-full' fold 5 (needs ~9m45s). Re-run the same command in the next session to continue.
+[04:22:42] Plan 'lovo' paused (time budget): 11 run, 0 already done, 0 failed.
+[04:22:42] done in 1h29m25s
+
+===== 2026-10-18 09:20:11 /usr/bin/python3 -m railfsl plan lovo --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[09:20:12] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:20:12] Plan 'lovo': 18 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[09:20:13] [12/18] lovo :: ours-full :: video fold 5
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]
+  9%|▉         | 8.75M/97.8M [00:00<00:01, 91.2MB/s]
+ 29%|██▉       | 28.4M/97.8M [00:00<00:00, 158MB/s] 
+ 48%|████▊     | 47.1M/97.8M [00:00<00:00, 175MB/s]
+ 67%|██████▋   | 65.8M/97.8M [00:00<00:00, 183MB/s]
+ 86%|████████▌ | 83.9M/97.8M [00:00<00:00, 185MB/s]
+100%|██████████| 97.8M/97.8M [00:00<00:00, 180MB/s]
+[09:20:23]   mode=full train-pool=3814 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[09:21:38]   ep   200/2000 loss 1.1537 (proto 0.8142, supcon 3.3945) train-acc 0.652 val-F1 0.5049
+[09:22:40]   ep   400/2000 loss 0.6093 (proto 0.3151, supcon 2.9413) train-acc 0.890 val-F1 0.6571
+[09:23:41]   ep   600/2000 loss 0.4118 (proto 0.1370, supcon 2.7482) train-acc 0.954 val-F1 0.6310
+[09:24:42]   ep   800/2000 loss 0.3473 (proto 0.0810, supcon 2.6633) train-acc 0.975 val-F1 0.5083
+[09:25:43]   ep  1000/2000 loss 0.3109 (proto 0.0488, supcon 2.6205) train-acc 0.983 val-F1 0.5702
+[09:26:45]   ep  1200/2000 loss 0.2893 (proto 0.0307, supcon 2.5863) train-acc 0.990 val-F1 0.5585
+[09:27:46]   ep  1400/2000 loss 0.2770 (proto 0.0206, supcon 2.5643) train-acc 0.994 val-F1 0.5811
+[09:28:48]   ep  1600/2000 loss 0.2714 (proto 0.0163, supcon 2.5506) train-acc 0.995 val-F1 0.5653
+[09:29:49]   ep  1800/2000 loss 0.2662 (proto 0.0117, supcon 2.5455) train-acc 0.997 val-F1 0.5739
+[09:30:51]   ep  2000/2000 loss 0.2689 (proto 0.0143, supcon 2.5454) train-acc 0.996 val-F1 0.5768
+[09:30:58]   TEST macro-F1 0.0806 | acc 0.1184 | bal-acc 0.0487
+[09:30:58]   finished in 10m45s; ~1h04m31s left in this plan (6 runs)
+[09:30:58] [13/18] lovo :: frozen-lr :: video fold 0
+[09:30:58]   computing frozen ImageNet resnet50 features for 5153 images
+[09:31:11]   frozen-lr: full macro-F1 0.1464
+[09:31:11]   finished in 0m13s; ~27m26s left in this plan (5 runs)
+[09:31:11] [14/18] lovo :: frozen-lr :: video fold 1
+[09:31:20]   frozen-lr: full macro-F1 0.2215
+[09:31:20]   finished in 0m09s; ~14m50s left in this plan (4 runs)
+[09:31:20] [15/18] lovo :: frozen-lr :: video fold 2
+[09:31:29]   frozen-lr: full macro-F1 0.1319
+[09:31:29]   finished in 0m09s; ~8m27s left in this plan (3 runs)
+[09:31:29] [16/18] lovo :: frozen-lr :: video fold 3
+[09:31:38]   frozen-lr: full macro-F1 0.1769
+[09:31:38]   finished in 0m09s; ~4m34s left in this plan (2 runs)
+[09:31:38] [17/18] lovo :: frozen-lr :: video fold 4
+[09:31:49]   frozen-lr: full macro-F1 0.3758
+[09:31:49]   finished in 0m11s; ~1m56s left in this plan (1 runs)
+[09:31:49] [18/18] lovo :: frozen-lr :: video fold 5
+[09:31:57]   frozen-lr: full macro-F1 0.0139
+[09:31:57]   finished in 0m08s; ~0m00s left in this plan (0 runs)
+[09:31:57] Plan 'lovo' finished: 7 run, 11 already done, 0 failed.
+[09:31:57] done in 11m45s

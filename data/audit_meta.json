@@ -1,0 +1,323 @@
+{
+  "data_root": "/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset",
+  "classes": [
+    "Cracks",
+    "Flakings",
+    "Grooves",
+    "Joints",
+    "Shellings",
+    "Spallings",
+    "Squats"
+  ],
+  "n_images": 5153,
+  "random_same_class_pairs_overlapping": 0.0008,
+  "counts": {
+    "Cracks": 40,
+    "Flakings": 2829,
+    "Grooves": 8,
+    "Joints": 11,
+    "Shellings": 130,
+    "Spallings": 291,
+    "Squats": 1844
+  },
+  "hash_thr": 8,
+  "overlap_threshold": 0.08,
+  "edges_by_source": {
+    "hash_near_identical_pairs": 2144,
+    "overlap_hash": 707,
+    "overlap_adjacent": 3303,
+    "overlap_knn": 3813,
+    "overlap_deep": 3451
+  },
+  "sequence_test": {
+    "n_adjacent_pairs": 4734,
+    "seq_gap": 3,
+    "fraction_overlapping": 0.6977186311787072,
+    "median_peak": 0.09921891987323761,
+    "p_value_vs_random": 0.0
+  },
+  "deep_duplicates": {
+    "used": true,
+    "n_candidates": 8056
+  },
+  "temporal_grouping": {
+    "parsed_fraction": 1.0,
+    "gap_frames": 12,
+    "gap_choice": "camera-motion estimate: no shared rail beyond ~12 frames",
+    "used": true,
+    "n_groups_image_comparison_only": 1814,
+    "overlap_vs_gap": [
+      {
+        "gap": 1,
+        "n_pairs": 1500,
+        "frac_overlap": 0.708,
+        "median_peak": 0.09948018193244934
+      },
+      {
+        "gap": 2,
+        "n_pairs": 1500,
+        "frac_overlap": 0.14933333333333335,
+        "median_peak": 0.0485454685986042
+      },
+      {
+        "gap": 3,
+        "n_pairs": 1500,
+        "frac_overlap": 0.027333333333333334,
+        "median_peak": 0.036986127495765686
+      },
+      {
+        "gap": 5,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03411668539047241
+      },
+      {
+        "gap": 10,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03347014635801315
+      },
+      {
+        "gap": 15,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.033582285046577454
+      },
+      {
+        "gap": 20,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03352706879377365
+      },
+      {
+        "gap": 30,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03328518196940422
+      },
+      {
+        "gap": 50,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03313075006008148
+      },
+      {
+        "gap": 75,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03330210596323013
+      },
+      {
+        "gap": 100,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.033281028270721436
+      },
+      {
+        "gap": 150,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03325624018907547
+      },
+      {
+        "gap": 200,
+        "n_pairs": 1500,
+        "frac_overlap": 0.0,
+        "median_peak": 0.03331737965345383
+      }
+    ],
+    "random_same_class_overlap_rate": 0.0008,
+    "camera_motion": {
+      "n_pairs": 1754,
+      "median_shift_fraction_per_frame": 0.0859375,
+      "direction": "vertical",
+      "zero_overlap_gap": 11.636363636363637,
+      "share_of_pairs_not_moving": 0.0
+    },
+    "unparsed_files": [],
+    "n_videos": 6,
+    "n_links": 4896,
+    "cross_class_links": 80
+  },
+  "n_groups": 255,
+  "largest_group_fraction_of_class": {
+    "Cracks": 1.0,
+    "Flakings": 0.1247790738776953,
+    "Shellings": 0.09230769230769231,
+    "Spallings": 0.16151202749140894,
+    "Squats": 0.03633405639913232
+  },
+  "label_conflict_groups": 34,
+  "image_size_summary": {
+    "width_median": 1280.0,
+    "height_median": 720.0,
+    "unique_sizes": 1
+  },
+  "leakage": {
+    "group": {
+      "per_fold": [
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 12.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 10.0
+        }
+      ],
+      "mean": {
+        "test_with_groupmate_in_train": 0.0,
+        "median_nearest_phash_distance": 10.4,
+        "test_with_same_video_frame_within_10_in_train": 0.0,
+        "test_with_same_video_frame_within_12_in_train": 0.0,
+        "test_with_same_video_frame_within_30_in_train": 0.19891327710074738,
+        "test_with_same_video_frame_within_100_in_train": 0.6924013002735524
+      }
+    },
+    "random": {
+      "per_fold": [
+        {
+          "test_with_groupmate_in_train": 0.9961202715809894,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.9980601357904947,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 1.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 1.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.9970873786407767,
+          "median_nearest_phash_distance": 10.0
+        }
+      ],
+      "mean": {
+        "test_with_groupmate_in_train": 0.9982535572024522,
+        "median_nearest_phash_distance": 10.0,
+        "test_with_same_video_frame_within_10_in_train": 0.9976715979396007,
+        "test_with_same_video_frame_within_12_in_train": 0.9982535572024522,
+        "test_with_same_video_frame_within_30_in_train": 0.9982535572024522,
+        "test_with_same_video_frame_within_100_in_train": 0.9994180407371485
+      }
+    },
+    "video": {
+      "per_fold": [
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 12.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 12.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 12.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 10.0
+        },
+        {
+          "test_with_groupmate_in_train": 0.0,
+          "median_nearest_phash_distance": 14.0
+        }
+      ],
+      "mean": {
+        "test_with_groupmate_in_train": 0.0,
+        "median_nearest_phash_distance": 11.666666666666666,
+        "test_with_same_video_frame_within_10_in_train": 0.0,
+        "test_with_same_video_frame_within_12_in_train": 0.0,
+        "test_with_same_video_frame_within_30_in_train": 0.0,
+        "test_with_same_video_frame_within_100_in_train": 0.009407973387390198
+      }
+    }
+  },
+  "n_folds": 5,
+  "val_frac": 0.125,
+  "seed": 0,
+  "smoke": false,
+  "locations_per_class": {
+    "Cracks": 1,
+    "Flakings": 58,
+    "Grooves": 1,
+    "Joints": 2,
+    "Shellings": 22,
+    "Spallings": 26,
+    "Squats": 184
+  },
+  "videos_per_class": {
+    "Cracks": 1,
+    "Flakings": 6,
+    "Grooves": 1,
+    "Joints": 2,
+    "Shellings": 4,
+    "Spallings": 6,
+    "Squats": 6
+  },
+  "train_only_classes": [
+    "Cracks",
+    "Grooves"
+  ],
+  "train_only_classes_video_protocol": [
+    "Cracks",
+    "Grooves"
+  ],
+  "evaluable_classes": [
+    "Flakings",
+    "Joints",
+    "Shellings",
+    "Spallings",
+    "Squats"
+  ],
+  "novel_auto": [
+    "Joints",
+    "Shellings",
+    "Spallings"
+  ],
+  "min_test_groups": 2,
+  "videos": [
+    "1.MOV_20201221091849",
+    "3.MOV_20201221130147",
+    "4.MOV_20201222164809",
+    "5.MOV_20201223130541",
+    "6.MOV_20201227192101",
+    "7.MOV_20201228114152"
+  ],
+  "n_video_folds": 6,
+  "video_folds_held_out": [
+    "1.MOV_20201221091849",
+    "3.MOV_20201221130147",
+    "4.MOV_20201222164809",
+    "5.MOV_20201223130541",
+    "6.MOV_20201227192101",
+    "7.MOV_20201228114152"
+  ],
+  "protocols": [
+    "group",
+    "random",
+    "video"
+  ]
+}

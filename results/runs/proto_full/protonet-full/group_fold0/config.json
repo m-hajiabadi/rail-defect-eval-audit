@@ -1,0 +1,24 @@
+{
+  "cfg": {
+    "kind": "proto",
+    "mode": "full",
+    "lam": 0.0,
+    "tau": 0.1,
+    "extras": [
+      "robustness",
+      "mixed",
+      "embed"
+    ],
+    "ckpt_folds": [
+      0
+    ],
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 0,
+  "plan": "proto_full"
+}

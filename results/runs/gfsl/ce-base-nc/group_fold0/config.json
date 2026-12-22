@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "resnet50",
+    "train_classes": [
+      "Cracks",
+      "Flakings",
+      "Grooves",
+      "Squats"
+    ],
+    "post": "features_only",
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 0,
+  "plan": "gfsl"
+}

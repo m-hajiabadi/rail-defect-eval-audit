@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Generalized few-shot: base classes fully labelled, novel classes (Joints, Shellings, Spallings) with K labelled images; whole test fold classified into 7 classes (mean $\pm$ sd over folds)}
+\begin{tabular}{lcccccccccc}
+\hline
+Method & Folds & K=1 Macro-F1 & K=1 Novel recall & K=1 H & K=3 Macro-F1 & K=3 Novel recall & K=3 H & K=5 Macro-F1 & K=5 Novel recall & K=5 H \\
+\hline
+ImageNet features + NC & 5 & 0.280 $\pm$ 0.052 & 0.024 $\pm$ 0.012 & 0.042 $\pm$ 0.019 & 0.280 $\pm$ 0.042 & 0.049 $\pm$ 0.026 & 0.083 $\pm$ 0.041 & 0.282 $\pm$ 0.036 & 0.105 $\pm$ 0.037 & 0.159 $\pm$ 0.043 \\
+ImageNet features + LogReg & 5 & 0.305 $\pm$ 0.047 & 0.006 $\pm$ 0.004 & 0.012 $\pm$ 0.008 & 0.320 $\pm$ 0.051 & 0.043 $\pm$ 0.021 & 0.076 $\pm$ 0.037 & 0.326 $\pm$ 0.053 & 0.086 $\pm$ 0.034 & 0.140 $\pm$ 0.055 \\
+CE on base classes + NC & 5 & 0.425 $\pm$ 0.020 & 0.137 $\pm$ 0.063 & 0.213 $\pm$ 0.095 & 0.419 $\pm$ 0.022 & 0.224 $\pm$ 0.076 & 0.320 $\pm$ 0.086 & 0.424 $\pm$ 0.020 & 0.239 $\pm$ 0.048 & 0.341 $\pm$ 0.048 \\
+CE fine-tuning (base + K novel shots) & 5 & 0.423 $\pm$ 0.069 & 0.031 $\pm$ 0.062 & 0.053 $\pm$ 0.106 & 0.398 $\pm$ 0.035 & 0.002 $\pm$ 0.005 & 0.005 $\pm$ 0.009 & 0.406 $\pm$ 0.053 & 0.070 $\pm$ 0.091 & 0.115 $\pm$ 0.147 \\
+ProtoNet ($\lambda$=0) & 5 & 0.370 $\pm$ 0.036 & 0.210 $\pm$ 0.026 & 0.294 $\pm$ 0.027 & 0.397 $\pm$ 0.044 & 0.241 $\pm$ 0.055 & 0.336 $\pm$ 0.064 & 0.397 $\pm$ 0.038 & 0.229 $\pm$ 0.075 & 0.326 $\pm$ 0.088 \\
+Ours: ProtoNet + SupCon & 5 & 0.374 $\pm$ 0.034 & 0.169 $\pm$ 0.027 & 0.245 $\pm$ 0.017 & 0.393 $\pm$ 0.032 & 0.184 $\pm$ 0.041 & 0.276 $\pm$ 0.039 & 0.397 $\pm$ 0.023 & 0.171 $\pm$ 0.044 & 0.265 $\pm$ 0.050 \\
+\hline
+\end{tabular}
+\end{table}

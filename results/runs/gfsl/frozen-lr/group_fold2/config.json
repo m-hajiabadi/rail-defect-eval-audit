@@ -1,0 +1,15 @@
+{
+  "cfg": {
+    "kind": "frozen",
+    "method": "lr",
+    "draws": 5,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 2,
+  "plan": "gfsl"
+}

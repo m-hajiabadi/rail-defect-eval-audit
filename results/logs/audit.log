@@ -1,0 +1,52 @@
+
+===== 2026-10-17 17:25:35 /usr/bin/python3 -m railfsl audit --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[17:25:37] railfsl 1.2.2 audit | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[17:25:38] Dataset root: /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset
+[17:25:38] 5153 images, classes: Cracks=40, Flakings=2829, Grooves=8, Joints=11, Shellings=130, Spallings=291, Squats=1844
+[17:25:38] Example file names: Cracks/7.MOV_20201228114152_10038.JPEG, Cracks/7.MOV_20201228114152_10039.JPEG, Cracks/7.MOV_20201228114152_10040.JPEG
+[17:26:21] Pairwise perceptual-hash distances ...
+[17:26:25] Overlap threshold (phase correlation): 0.080 (random different-class pairs: median 0.033, 99.9% 0.049; random same-class pairs above threshold: 0.08%)
+[17:26:34] Building image cache images_224.npy for 5153 images (one-off) ...
+[17:26:56] Cache saved (776 MB).
+Downloading: "https://download.pytorch.org/models/resnet50-0676ba61.pth" to /root/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth
+
+  0%|          | 0.00/97.8M [00:00<?, ?B/s]
+ 18%|█▊        | 17.5M/97.8M [00:00<00:00, 182MB/s]
+ 38%|███▊      | 37.6M/97.8M [00:00<00:00, 199MB/s]
+ 60%|█████▉    | 58.5M/97.8M [00:00<00:00, 207MB/s]
+ 81%|████████  | 78.8M/97.8M [00:00<00:00, 209MB/s]
+100%|██████████| 97.8M/97.8M [00:00<00:00, 209MB/s]
+[17:27:36]   candidates from hash      : 133411 pairs,   707 verified overlaps
+[17:27:37]   candidates from adjacent  :   4734 pairs,  3303 verified overlaps
+[17:27:41]   candidates from knn       :  17396 pairs,  3813 verified overlaps
+[17:27:43]   candidates from deep      :   8056 pairs,  3451 verified overlaps
+[17:27:48]   same-video frame pairs by distance in frames (median similarity / % above overlap threshold; unrelated images: median 0.033): 1: 0.099/71% | 2: 0.049/15% | 3: 0.037/3% | 5: 0.034/0% | 10: 0.033/0% | 15: 0.034/0% | 20: 0.034/0% | 30: 0.033/0% | 50: 0.033/0% | 75: 0.033/0% | 100: 0.033/0% | 150: 0.033/0% | 200: 0.033/0%
+[17:27:49]   camera motion: the view moves 8.6% of the image (vertical) per frame (median of 1754 overlapping pairs) -> frames more than ~12 apart share no rail
+[17:27:49]   source videos: 6 | 1.MOV_20201221091849: 1638 frames (243-10144), 51 runs | 3.MOV_20201221130147: 353 frames (648-4583), 29 runs | 4.MOV_20201222164809: 133 frames (42-1476), 10 runs | 5.MOV_20201223130541: 1908 frames (526-8290), 68 runs | 6.MOV_20201227192101: 498 frames (4-2361), 38 runs | 7.MOV_20201228114152: 623 frames (2754-10077), 61 runs
+[17:27:49]   temporal links (same video, <= 12 frames apart; camera-motion estimate: no shared rail beyond ~12 frames): 4896 pairs from 6 videos; 80 link frames with different labels
+[17:27:49]   groups: 1814 from image comparison alone -> 255 final
+[17:27:49]   largest groups: 369 imgs (Flakings 353, Squats 16; 1 video) | 218 imgs (Flakings 201, Spallings 10, Squats 7; 1 video) | 208 imgs (Flakings 208; 1 video) | 205 imgs (Flakings 199, Shellings 6; 1 video) | 163 imgs (Flakings 141, Spallings 13, Squats 9; 1 video)
+[17:27:49]   69.8% of neighbouring-number frame pairs overlap (p=0.0e+00 vs random pairs)
+[17:27:49]   classes found at a single location (kept in training, never tested - no unseen location exists): Cracks (40 images, 1 location, 1 video), Grooves (8 images, 1 location, 1 video)
+[17:27:49]   classes tested: Flakings, Joints, Shellings, Spallings, Squats
+[17:27:49]   few-shot novel classes (auto: the rarest classes found at >= 2 locations): Joints, Shellings, Spallings; base classes: Cracks, Flakings, Grooves, Squats
+[17:27:50] [group ] test images with a near-duplicate in train/val: 0.0% | same-video frame in train within 10 frames: 0.0%, 12 frames: 0.0%, 30 frames: 19.9%, 100 frames: 69.2%
+[17:27:50] [random] test images with a near-duplicate in train/val: 99.8% | same-video frame in train within 10 frames: 99.8%, 12 frames: 99.8%, 30 frames: 99.8%, 100 frames: 99.9%
+[17:27:51] [video ] test images with a near-duplicate in train/val: 0.0% | same-video frame in train within 10 frames: 0.0%, 12 frames: 0.0%, 30 frames: 0.0%, 100 frames: 0.9% | 6 folds (one per video)
+[17:28:00] Per-class summary:
+    class  images  share_%  videos  groups_image_comparison_only  groups (distinct locations)  largest_group       role  images_in_multi_image_groups_% width_range height_range
+   Cracks      40     0.78       1                            39                            1             40 train only                           100.0   1280-1280      720-720
+ Flakings    2829    54.90       6                           926                           58            353       base                           100.0   1280-1280      720-720
+  Grooves       8     0.16       1                             7                            1              8 train only                           100.0   1280-1280      720-720
+   Joints      11     0.21       2                             3                            2              7      novel                           100.0   1280-1280      720-720
+Shellings     130     2.52       4                            43                           22             12      novel                           100.0   1280-1280      720-720
+Spallings     291     5.65       6                            78                           26             47      novel                            99.7   1280-1280      720-720
+   Squats    1844    35.78       6                           738                          184             67       base                           100.0   1280-1280      720-720
+[17:28:00] Audit done -> /kaggle/working/rail_fsl_work/audit
+[17:28:00] NOTE: 34 near-duplicate groups contain more than one class (label_conflicts.csv) - inspect them; they may be labelling errors or false matches.
+[17:28:00] done in 2m24s
+
+===== 2026-10-18 09:19:26 /usr/bin/python3 -m railfsl audit --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[09:19:27] railfsl 1.2.2 audit | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:19:31] Audit already done (/kaggle/working/rail_fsl_work/audit); keeping the existing splits so finished runs stay valid. Use `audit --force` to redo it (then delete the runs/ folder).
+[09:19:31] done in 0m03s

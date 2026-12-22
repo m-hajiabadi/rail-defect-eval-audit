@@ -1,0 +1,172 @@
+
+===== 2026-10-17 19:56:11 /usr/bin/python3 -m railfsl plan proto_full --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[19:56:13] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[19:56:13] Plan 'proto_full': 10 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[19:56:13] [1/10] proto_full :: ours-full :: group fold 0
+[19:56:16]   mode=full train-pool=4122 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[19:57:33]   ep   200/2000 loss 1.1413 (proto 0.7992, supcon 3.4209) train-acc 0.675 val-F1 0.4418
+[19:58:38]   ep   400/2000 loss 0.5797 (proto 0.2880, supcon 2.9169) train-acc 0.904 val-F1 0.6820
+[19:59:43]   ep   600/2000 loss 0.3998 (proto 0.1258, supcon 2.7406) train-acc 0.960 val-F1 0.7397
+[20:00:49]   ep   800/2000 loss 0.3392 (proto 0.0728, supcon 2.6642) train-acc 0.979 val-F1 0.5149
+[20:01:54]   ep  1000/2000 loss 0.3076 (proto 0.0467, supcon 2.6093) train-acc 0.985 val-F1 0.7279
+[20:03:00]   ep  1200/2000 loss 0.2928 (proto 0.0341, supcon 2.5866) train-acc 0.989 val-F1 0.5324
+[20:04:06]   ep  1400/2000 loss 0.2783 (proto 0.0220, supcon 2.5625) train-acc 0.992 val-F1 0.5560
+[20:05:13]   ep  1600/2000 loss 0.2693 (proto 0.0146, supcon 2.5479) train-acc 0.994 val-F1 0.5337
+[20:06:19]   ep  1800/2000 loss 0.2668 (proto 0.0123, supcon 2.5443) train-acc 0.996 val-F1 0.5591
+[20:07:25]   ep  2000/2000 loss 0.2666 (proto 0.0124, supcon 2.5417) train-acc 0.996 val-F1 0.5806
+[20:07:34]   TEST macro-F1 0.4787 | acc 0.8155 | bal-acc 0.4521
+[20:07:34]   extra: robustness / data-quality evaluation
+[20:08:16]   extra: mixed-defect composite test
+[20:08:20]   finished in 12m07s; ~1h49m01s left in this plan (9 runs)
+[20:08:20] [2/10] proto_full :: ours-full :: group fold 1
+[20:08:21]   mode=full train-pool=3675 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[20:09:32]   ep   200/2000 loss 1.1316 (proto 0.7920, supcon 3.3962) train-acc 0.664 val-F1 0.3290
+[20:10:35]   ep   400/2000 loss 0.5620 (proto 0.2709, supcon 2.9111) train-acc 0.913 val-F1 0.3640
+[20:11:38]   ep   600/2000 loss 0.3819 (proto 0.1107, supcon 2.7120) train-acc 0.966 val-F1 0.3967
+[20:12:41]   ep   800/2000 loss 0.3355 (proto 0.0702, supcon 2.6525) train-acc 0.977 val-F1 0.3965
+[20:13:44]   ep  1000/2000 loss 0.3009 (proto 0.0412, supcon 2.5969) train-acc 0.986 val-F1 0.4062
+[20:14:48]   ep  1200/2000 loss 0.2813 (proto 0.0245, supcon 2.5684) train-acc 0.992 val-F1 0.3759
+[20:15:52]   ep  1400/2000 loss 0.2760 (proto 0.0204, supcon 2.5559) train-acc 0.994 val-F1 0.3851
+[20:16:56]   ep  1600/2000 loss 0.2716 (proto 0.0171, supcon 2.5451) train-acc 0.996 val-F1 0.3941
+[20:18:00]   ep  1800/2000 loss 0.2640 (proto 0.0106, supcon 2.5337) train-acc 0.997 val-F1 0.4112
+[20:19:03]   ep  2000/2000 loss 0.2628 (proto 0.0095, supcon 2.5328) train-acc 0.997 val-F1 0.4007
+[20:19:11]   TEST macro-F1 0.4914 | acc 0.8522 | bal-acc 0.4882
+[20:19:11]   extra: robustness / data-quality evaluation
+[20:20:17]   extra: mixed-defect composite test
+[20:20:19]   finished in 11m59s; ~1h36m24s left in this plan (8 runs)
+[20:20:19] [3/10] proto_full :: ours-full :: group fold 2
+[20:20:20]   mode=full train-pool=2999 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[20:21:43]   ep   200/2000 loss 1.1284 (proto 0.7825, supcon 3.4585) train-acc 0.682 val-F1 0.5184
+[20:22:49]   ep   400/2000 loss 0.5155 (proto 0.2249, supcon 2.9062) train-acc 0.929 val-F1 0.4920
+[20:23:55]   ep   600/2000 loss 0.3547 (proto 0.0835, supcon 2.7118) train-acc 0.973 val-F1 0.5375
+[20:25:02]   ep   800/2000 loss 0.3216 (proto 0.0561, supcon 2.6548) train-acc 0.983 val-F1 0.5843
+[20:26:10]   ep  1000/2000 loss 0.2888 (proto 0.0279, supcon 2.6088) train-acc 0.990 val-F1 0.5889
+[20:27:20]   ep  1200/2000 loss 0.2738 (proto 0.0157, supcon 2.5807) train-acc 0.995 val-F1 0.5523
+[20:28:28]   ep  1400/2000 loss 0.2685 (proto 0.0117, supcon 2.5678) train-acc 0.996 val-F1 0.6382
+[20:29:35]   ep  1600/2000 loss 0.2624 (proto 0.0068, supcon 2.5555) train-acc 0.998 val-F1 0.6016
+[20:30:42]   ep  1800/2000 loss 0.2604 (proto 0.0052, supcon 2.5520) train-acc 0.999 val-F1 0.5958
+[20:31:49]   ep  2000/2000 loss 0.2588 (proto 0.0041, supcon 2.5477) train-acc 0.999 val-F1 0.5963
+[20:31:58]   TEST macro-F1 0.5443 | acc 0.8245 | bal-acc 0.5317
+[20:31:58]   extra: robustness / data-quality evaluation
+[20:33:28]   extra: mixed-defect composite test
+[20:33:31]   finished in 13m12s; ~1h27m01s left in this plan (7 runs)
+[20:33:31] [4/10] proto_full :: ours-full :: group fold 3
+[20:33:31]   mode=full train-pool=3560 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[20:34:36]   ep   200/2000 loss 1.1143 (proto 0.7721, supcon 3.4215) train-acc 0.691 val-F1 0.3346
+[20:35:39]   ep   400/2000 loss 0.5667 (proto 0.2741, supcon 2.9264) train-acc 0.910 val-F1 0.3309
+[20:36:42]   ep   600/2000 loss 0.4039 (proto 0.1301, supcon 2.7378) train-acc 0.959 val-F1 0.3946
+[20:37:46]   ep   800/2000 loss 0.3411 (proto 0.0747, supcon 2.6640) train-acc 0.979 val-F1 0.3471
+[20:38:50]   ep  1000/2000 loss 0.3051 (proto 0.0447, supcon 2.6041) train-acc 0.985 val-F1 0.4287
+[20:39:53]   ep  1200/2000 loss 0.2908 (proto 0.0323, supcon 2.5845) train-acc 0.990 val-F1 0.3374
+[20:40:56]   ep  1400/2000 loss 0.2780 (proto 0.0220, supcon 2.5598) train-acc 0.993 val-F1 0.3527
+[20:41:59]   ep  1600/2000 loss 0.2689 (proto 0.0145, supcon 2.5437) train-acc 0.996 val-F1 0.3585
+[20:43:01]   ep  1800/2000 loss 0.2624 (proto 0.0091, supcon 2.5333) train-acc 0.996 val-F1 0.3605
+[20:44:05]   ep  2000/2000 loss 0.2619 (proto 0.0085, supcon 2.5347) train-acc 0.998 val-F1 0.3604
+[20:44:14]   TEST macro-F1 0.5633 | acc 0.7935 | bal-acc 0.5798
+[20:44:14]   extra: robustness / data-quality evaluation
+[20:45:28]   extra: mixed-defect composite test
+[20:45:31]   finished in 12m00s; ~1h13m56s left in this plan (6 runs)
+[20:45:31] [5/10] proto_full :: ours-full :: group fold 4
+[20:45:31]   mode=full train-pool=3445 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[20:46:42]   ep   200/2000 loss 1.0499 (proto 0.7115, supcon 3.3843) train-acc 0.718 val-F1 0.4252
+[20:47:49]   ep   400/2000 loss 0.5422 (proto 0.2501, supcon 2.9210) train-acc 0.917 val-F1 0.4444
+[20:48:57]   ep   600/2000 loss 0.3800 (proto 0.1063, supcon 2.7366) train-acc 0.967 val-F1 0.4504
+[20:50:05]   ep   800/2000 loss 0.3325 (proto 0.0650, supcon 2.6756) train-acc 0.980 val-F1 0.3981
+[20:51:13]   ep  1000/2000 loss 0.3012 (proto 0.0388, supcon 2.6243) train-acc 0.988 val-F1 0.4311
+[20:52:21]   ep  1200/2000 loss 0.2912 (proto 0.0307, supcon 2.6046) train-acc 0.992 val-F1 0.4205
+[20:53:29]   ep  1400/2000 loss 0.2730 (proto 0.0152, supcon 2.5785) train-acc 0.995 val-F1 0.4072
+[20:54:37]   ep  1600/2000 loss 0.2686 (proto 0.0117, supcon 2.5689) train-acc 0.997 val-F1 0.4016
+[20:55:45]   ep  1800/2000 loss 0.2666 (proto 0.0104, supcon 2.5627) train-acc 0.997 val-F1 0.4098
+[20:56:52]   ep  2000/2000 loss 0.2657 (proto 0.0096, supcon 2.5614) train-acc 0.997 val-F1 0.4025
+[20:57:02]   TEST macro-F1 0.4853 | acc 0.8360 | bal-acc 0.4953
+[20:57:02]   extra: robustness / data-quality evaluation
+[20:57:49]   extra: mixed-defect composite test
+[20:57:51]   finished in 12m20s; ~1h01m38s left in this plan (5 runs)
+[20:57:51] [6/10] proto_full :: protonet-full :: group fold 0
+[20:57:52]   mode=full train-pool=4122 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.0 tau=0.1
+[20:58:57]   ep   200/2000 loss 0.8442 (proto 0.8442, supcon 0.0000) train-acc 0.660 val-F1 0.6045
+[21:00:02]   ep   400/2000 loss 0.3208 (proto 0.3208, supcon 0.0000) train-acc 0.892 val-F1 0.4855
+[21:01:08]   ep   600/2000 loss 0.1514 (proto 0.1514, supcon 0.0000) train-acc 0.951 val-F1 0.6347
+[21:02:14]   ep   800/2000 loss 0.0902 (proto 0.0902, supcon 0.0000) train-acc 0.973 val-F1 0.6469
+[21:03:20]   ep  1000/2000 loss 0.0632 (proto 0.0632, supcon 0.0000) train-acc 0.980 val-F1 0.6797
+[21:04:26]   ep  1200/2000 loss 0.0396 (proto 0.0396, supcon 0.0000) train-acc 0.988 val-F1 0.6694
+[21:05:31]   ep  1400/2000 loss 0.0314 (proto 0.0314, supcon 0.0000) train-acc 0.990 val-F1 0.5473
+[21:06:36]   ep  1600/2000 loss 0.0192 (proto 0.0192, supcon 0.0000) train-acc 0.994 val-F1 0.5878
+[21:07:41]   ep  1800/2000 loss 0.0157 (proto 0.0157, supcon 0.0000) train-acc 0.994 val-F1 0.5296
+[21:08:46]   ep  2000/2000 loss 0.0146 (proto 0.0146, supcon 0.0000) train-acc 0.995 val-F1 0.5456
+[21:08:53]   TEST macro-F1 0.5023 | acc 0.8199 | bal-acc 0.4794
+[21:08:53]   extra: robustness / data-quality evaluation
+[21:09:35]   extra: mixed-defect composite test
+[21:09:38]   finished in 11m47s; ~48m56s left in this plan (4 runs)
+[21:09:38] [7/10] proto_full :: protonet-full :: group fold 1
+[21:09:38]   mode=full train-pool=3675 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.0 tau=0.1
+[21:10:42]   ep   200/2000 loss 0.8069 (proto 0.8069, supcon 0.0000) train-acc 0.668 val-F1 0.3394
+[21:11:46]   ep   400/2000 loss 0.3043 (proto 0.3043, supcon 0.0000) train-acc 0.901 val-F1 0.3778
+[21:12:49]   ep   600/2000 loss 0.1374 (proto 0.1374, supcon 0.0000) train-acc 0.955 val-F1 0.3680
+[21:13:53]   ep   800/2000 loss 0.0873 (proto 0.0873, supcon 0.0000) train-acc 0.975 val-F1 0.3892
+[21:14:56]   ep  1000/2000 loss 0.0486 (proto 0.0486, supcon 0.0000) train-acc 0.985 val-F1 0.4090
+[21:15:58]   ep  1200/2000 loss 0.0339 (proto 0.0339, supcon 0.0000) train-acc 0.990 val-F1 0.3878
+[21:17:00]   ep  1400/2000 loss 0.0225 (proto 0.0225, supcon 0.0000) train-acc 0.993 val-F1 0.4217
+[21:18:03]   ep  1600/2000 loss 0.0148 (proto 0.0148, supcon 0.0000) train-acc 0.995 val-F1 0.3910
+[21:19:06]   ep  1800/2000 loss 0.0117 (proto 0.0117, supcon 0.0000) train-acc 0.996 val-F1 0.3961
+[21:20:08]   ep  2000/2000 loss 0.0120 (proto 0.0120, supcon 0.0000) train-acc 0.996 val-F1 0.3951
+[21:20:16]   TEST macro-F1 0.4776 | acc 0.8713 | bal-acc 0.4534
+[21:20:16]   extra: robustness / data-quality evaluation
+[21:21:21]   extra: mixed-defect composite test
+[21:21:24]   finished in 11m47s; ~36m30s left in this plan (3 runs)
+[21:21:24] [8/10] proto_full :: protonet-full :: group fold 2
+[21:21:25]   mode=full train-pool=2999 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.0 tau=0.1
+[21:22:32]   ep   200/2000 loss 0.8154 (proto 0.8154, supcon 0.0000) train-acc 0.671 val-F1 0.5719
+[21:23:38]   ep   400/2000 loss 0.2336 (proto 0.2336, supcon 0.0000) train-acc 0.927 val-F1 0.5948
+[21:24:45]   ep   600/2000 loss 0.0978 (proto 0.0978, supcon 0.0000) train-acc 0.970 val-F1 0.4501
+[21:25:51]   ep   800/2000 loss 0.0572 (proto 0.0572, supcon 0.0000) train-acc 0.982 val-F1 0.6133
+[21:26:57]   ep  1000/2000 loss 0.0357 (proto 0.0357, supcon 0.0000) train-acc 0.989 val-F1 0.5488
+[21:28:04]   ep  1200/2000 loss 0.0224 (proto 0.0224, supcon 0.0000) train-acc 0.993 val-F1 0.5964
+[21:29:11]   ep  1400/2000 loss 0.0124 (proto 0.0124, supcon 0.0000) train-acc 0.995 val-F1 0.6137
+[21:30:17]   ep  1600/2000 loss 0.0083 (proto 0.0083, supcon 0.0000) train-acc 0.997 val-F1 0.6239
+[21:31:24]   ep  1800/2000 loss 0.0075 (proto 0.0075, supcon 0.0000) train-acc 0.997 val-F1 0.6174
+[21:32:30]   ep  2000/2000 loss 0.0062 (proto 0.0062, supcon 0.0000) train-acc 0.998 val-F1 0.5993
+[21:32:39]   TEST macro-F1 0.5002 | acc 0.8252 | bal-acc 0.5193
+[21:32:39]   extra: robustness / data-quality evaluation
+[21:34:08]   extra: mixed-defect composite test
+[21:34:12]   finished in 12m47s; ~24m30s left in this plan (2 runs)
+[21:34:12] [9/10] proto_full :: protonet-full :: group fold 3
+[21:34:12]   mode=full train-pool=3560 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.0 tau=0.1
+[21:35:14]   ep   200/2000 loss 0.7990 (proto 0.7990, supcon 0.0000) train-acc 0.678 val-F1 0.3825
+[21:36:17]   ep   400/2000 loss 0.2938 (proto 0.2938, supcon 0.0000) train-acc 0.903 val-F1 0.4135
+[21:37:20]   ep   600/2000 loss 0.1492 (proto 0.1492, supcon 0.0000) train-acc 0.951 val-F1 0.4363
+[21:38:22]   ep   800/2000 loss 0.0911 (proto 0.0911, supcon 0.0000) train-acc 0.973 val-F1 0.3897
+[21:39:25]   ep  1000/2000 loss 0.0527 (proto 0.0527, supcon 0.0000) train-acc 0.984 val-F1 0.3258
+[21:40:27]   ep  1200/2000 loss 0.0394 (proto 0.0394, supcon 0.0000) train-acc 0.987 val-F1 0.3447
+[21:41:29]   ep  1400/2000 loss 0.0269 (proto 0.0269, supcon 0.0000) train-acc 0.993 val-F1 0.3947
+[21:42:33]   ep  1600/2000 loss 0.0192 (proto 0.0192, supcon 0.0000) train-acc 0.993 val-F1 0.3749
+[21:43:35]   ep  1800/2000 loss 0.0106 (proto 0.0106, supcon 0.0000) train-acc 0.996 val-F1 0.4043
+[21:44:38]   ep  2000/2000 loss 0.0105 (proto 0.0105, supcon 0.0000) train-acc 0.997 val-F1 0.3620
+[21:44:46]   TEST macro-F1 0.4426 | acc 0.6720 | bal-acc 0.4701
+[21:44:46]   extra: robustness / data-quality evaluation
+[21:45:58]   extra: mixed-defect composite test
+[21:46:01]   finished in 11m50s; ~12m12s left in this plan (1 runs)
+[21:46:01] [10/10] proto_full :: protonet-full :: group fold 4
+[21:46:02]   mode=full train-pool=3445 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.0 tau=0.1
+[21:47:09]   ep   200/2000 loss 0.7341 (proto 0.7341, supcon 0.0000) train-acc 0.703 val-F1 0.3556
+[21:48:17]   ep   400/2000 loss 0.2702 (proto 0.2702, supcon 0.0000) train-acc 0.909 val-F1 0.4335
+[21:49:24]   ep   600/2000 loss 0.1122 (proto 0.1122, supcon 0.0000) train-acc 0.965 val-F1 0.3617
+[21:50:31]   ep   800/2000 loss 0.0721 (proto 0.0721, supcon 0.0000) train-acc 0.978 val-F1 0.4036
+[21:51:38]   ep  1000/2000 loss 0.0441 (proto 0.0441, supcon 0.0000) train-acc 0.986 val-F1 0.3380
+[21:52:46]   ep  1200/2000 loss 0.0328 (proto 0.0328, supcon 0.0000) train-acc 0.990 val-F1 0.4145
+[21:53:54]   ep  1400/2000 loss 0.0196 (proto 0.0196, supcon 0.0000) train-acc 0.994 val-F1 0.3674
+[21:55:01]   ep  1600/2000 loss 0.0146 (proto 0.0146, supcon 0.0000) train-acc 0.996 val-F1 0.3805
+[21:56:09]   ep  1800/2000 loss 0.0101 (proto 0.0101, supcon 0.0000) train-acc 0.997 val-F1 0.3930
+[21:57:16]   ep  2000/2000 loss 0.0115 (proto 0.0115, supcon 0.0000) train-acc 0.996 val-F1 0.3973
+[21:57:23]   TEST macro-F1 0.5319 | acc 0.7460 | bal-acc 0.5067
+[21:57:23]   extra: robustness / data-quality evaluation
+[21:58:11]   extra: mixed-defect composite test
+[21:58:13]   finished in 12m12s; ~0m00s left in this plan (0 runs)
+[21:58:13] Plan 'proto_full' finished: 10 run, 0 already done, 0 failed.
+[21:58:13] done in 2h02m00s
+
+===== 2026-10-18 09:20:03 /usr/bin/python3 -m railfsl plan proto_full --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[09:20:05] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:20:05] Plan 'proto_full': 10 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[09:20:05] Plan 'proto_full' finished: 0 run, 10 already done, 0 failed.
+[09:20:05] done in 0m00s

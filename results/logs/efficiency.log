@@ -1,0 +1,44 @@
+
+===== 2026-10-18 09:34:54 /usr/bin/python3 -m railfsl efficiency --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[09:34:56] railfsl 1.2.2 efficiency | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:35:07]   MobileNetV3-L: 4.2 M params, 0.43063744 GFLOPs, GPU b1 8.3 ms (AMP)
+[09:35:11]   ResNet-50: 23.5 M params, 8.174301184 GFLOPs, GPU b1 7.7 ms (AMP)
+[09:35:16]   DenseNet-121: 7.0 M params, 5.666289664 GFLOPs, GPU b1 19.3 ms (AMP)
+[09:35:28]   EfficientNet-B4: 17.6 M params, 3.003861952 GFLOPs, GPU b1 22.2 ms (AMP)
+[09:35:41]   ConvNeXt-T: 27.8 M params, 8.90953728 GFLOPs, GPU b1 8.3 ms (AMP)
+[09:35:46]   Swin-T: 27.5 M params, 8.979608064 GFLOPs, GPU b1 15.2 ms (AMP)
+[09:35:56]   VGG-19: 139.6 M params, 39.255990272 GFLOPs, GPU b1 8.6 ms (AMP)
+[09:36:03]   ViT-B/16: 85.8 M params, 22.540724736 GFLOPs, GPU b1 8.6 ms (AMP)
+[09:36:13]   efficiency for lrnet failed: OutOfMemoryError('CUDA out of memory. Tried to allocate 5.44 GiB. GPU 0 has a total capacity of 14.56 GiB of which 5.10 GiB is free. Including non-PyTorch memory, this process has 9.46 GiB memory in use. Of the allocated memory 9.29 GiB is allocated by PyTorch, and 32.23 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')
+[09:36:17]   Ours (ResNet-50 + 128-d head): 24.6 M params, 8.176500736 GFLOPs, GPU b1 7.9 ms (AMP)
+Creating new Ultralytics Settings v0.0.8 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/root/.config/Ultralytics/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings.
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-cls.pt to 'yolo11s-cls.pt': 5% ╸─────────── 745.4KB/13.0MB 7.3MB/s 0.1s<1.7s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-cls.pt to 'yolo11s-cls.pt': 14% ━╸────────── 1.9/13.0MB 11.7MB/s 0.2s<1.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-cls.pt to 'yolo11s-cls.pt': 28% ━━━───────── 3.7/13.0MB 17.8MB/s 0.3s<0.5s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-cls.pt to 'yolo11s-cls.pt': 49% ━━━━━╸────── 6.4/13.0MB 27.2MB/s 0.4s<0.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-cls.pt to 'yolo11s-cls.pt': 81% ━━━━━━━━━╸── 10.6/13.0MB 40.5MB/s 0.5s<0.1s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11s-cls.pt to 'yolo11s-cls.pt': 100% ━━━━━━━━━━━━ 13.0MB 23.7MB/s 0.5s
+
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-cls.pt to 'yolov8s-cls.pt': 6% ╸─────────── 803.5KB/12.3MB 7.8MB/s 0.1s<1.5s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-cls.pt to 'yolov8s-cls.pt': 17% ━━────────── 2.1/12.3MB 13.1MB/s 0.2s<0.8s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-cls.pt to 'yolov8s-cls.pt': 33% ━━━━──────── 4.1/12.3MB 20.4MB/s 0.3s<0.4s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-cls.pt to 'yolov8s-cls.pt': 59% ━━━━━━━───── 7.3/12.3MB 31.8MB/s 0.4s<0.2s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-cls.pt to 'yolov8s-cls.pt': 99% ━━━━━━━━━━━╸ 12.2/12.3MB 48.4MB/s 0.5s<0.0s
+[KDownloading https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-cls.pt to 'yolov8s-cls.pt': 100% ━━━━━━━━━━━━ 12.3MB 24.4MB/s 0.5s
+[09:36:23] 
+                        model   params_M    GFLOPs  cpu_latency_ms_b1  gpu_latency_ms_b1_fp32  gpu_latency_ms_b1_amp  gpu_throughput_img_s_b64_amp
+                MobileNetV3-L   4.210999  0.430637          22.728596                5.892274               8.334832                   2189.556255
+                    ResNet-50  23.522375  8.174301          68.973796                5.582649               7.709324                    790.494824
+                 DenseNet-121   6.961031  5.666290          74.524106               13.965701              19.319771                    702.451032
+              EfficientNet-B4  17.561167  3.003862          72.398054               15.288693              22.187368                    589.209830
+                   ConvNeXt-T  27.825511  8.909537          68.650902                6.329650               8.322348                    649.414736
+                       Swin-T  27.524737  8.979608         100.805352               11.919173              15.242546                    452.172158
+                       VGG-19 139.598919 39.255990         229.812602               11.864877               8.557863                    308.360199
+                     ViT-B/16  85.804039 22.540725         188.567430               15.961830               8.574715                    297.347160
+Ours (ResNet-50 + 128-d head)  24.622784  8.176501          72.471283                5.547644               7.898525                    725.962977
+                  yolo11s-cls   6.724008  1.471375          21.614857                5.718129               6.441875                   2868.023562
+                  yolov8s-cls   6.361736  1.527108          17.997614                3.339433               4.226398                   3169.859313
+[09:36:23] done in 1m27s

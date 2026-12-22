@@ -1,0 +1,23 @@
+Quantity,mm per pixel,km/h
+112x112 px input,3.1750000000000003,
+80x80 px input,4.445,
+56x56 px input,6.3500000000000005,
+40x40 px input,8.89,
+28x28 px input,12.700000000000001,
+original frames (median width 1280 px),0.2778125,
+network input (224 px),1.5875000000000001,
+motion blur 3 px = 4.8 mm; max speed at 1/500 s exposure,,8.5725
+motion blur 3 px = 4.8 mm; max speed at 1/1000 s exposure,,17.145
+motion blur 3 px = 4.8 mm; max speed at 1/2000 s exposure,,34.29
+motion blur 7 px = 11.1 mm; max speed at 1/500 s exposure,,20.0025
+motion blur 7 px = 11.1 mm; max speed at 1/1000 s exposure,,40.005
+motion blur 7 px = 11.1 mm; max speed at 1/2000 s exposure,,80.01
+motion blur 11 px = 17.5 mm; max speed at 1/500 s exposure,,31.432500000000005
+motion blur 11 px = 17.5 mm; max speed at 1/1000 s exposure,,62.86500000000001
+motion blur 11 px = 17.5 mm; max speed at 1/2000 s exposure,,125.73000000000002
+motion blur 17 px = 27.0 mm; max speed at 1/500 s exposure,,48.5775
+motion blur 17 px = 27.0 mm; max speed at 1/1000 s exposure,,97.155
+motion blur 17 px = 27.0 mm; max speed at 1/2000 s exposure,,194.31
+motion blur 25 px = 39.7 mm; max speed at 1/500 s exposure,,71.4375
+motion blur 25 px = 39.7 mm; max speed at 1/1000 s exposure,,142.875
+motion blur 25 px = 39.7 mm; max speed at 1/2000 s exposure,,285.75

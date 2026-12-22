@@ -1,0 +1,18 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "efficientnet_b4",
+    "extras": [
+      "robustness"
+    ],
+    "ckpt_folds": [],
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 1,
+  "plan": "sup_main"
+}

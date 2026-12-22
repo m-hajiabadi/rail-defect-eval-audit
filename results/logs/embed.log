@@ -1,0 +1,9 @@
+
+===== 2026-10-18 09:34:39 /usr/bin/python3 -m railfsl embed --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[09:34:41] railfsl 1.2.2 embed | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:34:45]   ImageNet features (frozen): silhouette -0.0531141459941864, DB 4.294326180730006, 1-NN (other groups) 0.6011904761904762
+[09:34:48]   CE ResNet-50 (penultimate): silhouette 0.18988558650016785, DB 2.1542324096357635, 1-NN (other groups) 0.8095238095238095
+[09:34:50]   ProtoNet (λ=0): silhouette -0.022076977416872978, DB 1.9120718655179245, 1-NN (other groups) 0.7202380952380952
+[09:34:53]   Ours (ProtoNet + SupCon): silhouette 0.1486760526895523, DB 2.18424534235344, 1-NN (other groups) 0.7410714285714286
+[09:34:54] Embedding analysis done -> /kaggle/working/rail_fsl_work/analysis/embedding
+[09:34:54] done in 0m13s

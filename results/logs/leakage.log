@@ -1,0 +1,218 @@
+
+===== 2026-10-17 22:19:07 /usr/bin/python3 -m railfsl plan leakage --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[22:19:09] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[22:19:09] Plan 'leakage': 15 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[22:19:10] [1/15] leakage :: sup-resnet50 :: random fold 0
+[22:19:13]   train=3606 val=516 test=1031 epochs=20 steps/epoch=112
+[22:19:34]   ep   1/20 loss 1.6550 val-F1 0.3783
+[22:19:48]   ep   2/20 loss 0.9961 val-F1 0.6699
+[22:20:02]   ep   3/20 loss 0.6784 val-F1 0.7804
+[22:20:16]   ep   4/20 loss 0.4770 val-F1 0.6981
+[22:20:30]   ep   5/20 loss 0.3063 val-F1 0.7390
+[22:20:44]   ep   6/20 loss 0.2495 val-F1 0.9411
+[22:20:58]   ep   7/20 loss 0.2722 val-F1 0.8872
+[22:21:12]   ep   8/20 loss 0.1779 val-F1 0.8599
+[22:21:26]   ep   9/20 loss 0.1194 val-F1 0.9384
+[22:21:40]   ep  10/20 loss 0.1114 val-F1 0.9383
+[22:21:54]   ep  11/20 loss 0.0997 val-F1 0.9422
+[22:22:08]   ep  12/20 loss 0.0590 val-F1 0.9605
+[22:22:22]   ep  13/20 loss 0.0620 val-F1 0.9664
+[22:22:36]   ep  14/20 loss 0.0420 val-F1 0.9695
+[22:22:50]   ep  15/20 loss 0.0475 val-F1 0.9752
+[22:23:04]   ep  16/20 loss 0.0395 val-F1 0.9726
+[22:23:18]   ep  17/20 loss 0.0322 val-F1 0.9763
+[22:23:32]   ep  18/20 loss 0.0334 val-F1 0.9814
+[22:23:46]   ep  19/20 loss 0.0215 val-F1 0.9789
+[22:24:00]   ep  20/20 loss 0.0241 val-F1 0.9732
+[22:24:01]   TEST macro-F1 0.9202 | acc 0.9719 | bal-acc 0.9569
+[22:24:01]   finished in 4m52s; ~1h08m05s left in this plan (14 runs)
+[22:24:01] [2/15] leakage :: sup-resnet50 :: random fold 1
+[22:24:02]   train=3606 val=516 test=1031 epochs=20 steps/epoch=112
+[22:24:16]   ep   1/20 loss 1.5638 val-F1 0.4927
+[22:24:30]   ep   2/20 loss 0.9884 val-F1 0.6958
+[22:24:44]   ep   3/20 loss 0.7973 val-F1 0.8286
+[22:24:57]   ep   4/20 loss 0.4885 val-F1 0.8242
+[22:25:11]   ep   5/20 loss 0.4344 val-F1 0.8961
+[22:25:25]   ep   6/20 loss 0.3229 val-F1 0.7979
+[22:25:39]   ep   7/20 loss 0.2331 val-F1 0.8842
+[22:25:53]   ep   8/20 loss 0.1958 val-F1 0.9486
+[22:26:07]   ep   9/20 loss 0.1925 val-F1 0.9318
+[22:26:21]   ep  10/20 loss 0.1245 val-F1 0.9646
+[22:26:35]   ep  11/20 loss 0.1034 val-F1 0.9638
+[22:26:49]   ep  12/20 loss 0.0971 val-F1 0.9864
+[22:27:03]   ep  13/20 loss 0.0803 val-F1 0.9809
+[22:27:17]   ep  14/20 loss 0.0493 val-F1 0.9872
+[22:27:31]   ep  15/20 loss 0.0448 val-F1 0.9895
+[22:27:45]   ep  16/20 loss 0.0474 val-F1 0.9895
+[22:27:59]   ep  17/20 loss 0.0384 val-F1 0.9934
+[22:28:13]   ep  18/20 loss 0.0291 val-F1 0.9901
+[22:28:27]   ep  19/20 loss 0.0365 val-F1 0.9940
+[22:28:41]   ep  20/20 loss 0.0330 val-F1 0.9852
+[22:28:42]   TEST macro-F1 0.9907 | acc 0.9864 | bal-acc 0.9899
+[22:28:42]   finished in 4m41s; ~1h02m01s left in this plan (13 runs)
+[22:28:42] [3/15] leakage :: sup-resnet50 :: random fold 2
+[22:28:42]   train=3606 val=516 test=1031 epochs=20 steps/epoch=112
+[22:28:56]   ep   1/20 loss 1.5387 val-F1 0.4041
+[22:29:11]   ep   2/20 loss 1.0408 val-F1 0.4633
+[22:29:25]   ep   3/20 loss 0.7113 val-F1 0.6214
+[22:29:39]   ep   4/20 loss 0.4645 val-F1 0.8057
+[22:29:53]   ep   5/20 loss 0.2859 val-F1 0.8283
+[22:30:07]   ep   6/20 loss 0.2859 val-F1 0.8282
+[22:30:21]   ep   7/20 loss 0.1937 val-F1 0.8189
+[22:30:35]   ep   8/20 loss 0.1747 val-F1 0.8490
+[22:30:49]   ep   9/20 loss 0.1254 val-F1 0.8684
+[22:31:03]   ep  10/20 loss 0.1054 val-F1 0.8111
+[22:31:17]   ep  11/20 loss 0.0775 val-F1 0.8399
+[22:31:31]   ep  12/20 loss 0.0853 val-F1 0.9019
+[22:31:45]   ep  13/20 loss 0.0500 val-F1 0.9084
+[22:31:59]   ep  14/20 loss 0.0530 val-F1 0.8915
+[22:32:13]   ep  15/20 loss 0.0437 val-F1 0.9040
+[22:32:27]   ep  16/20 loss 0.0376 val-F1 0.9116
+[22:32:41]   ep  17/20 loss 0.0279 val-F1 0.9143
+[22:32:55]   ep  18/20 loss 0.0315 val-F1 0.9127
+[22:33:09]   ep  19/20 loss 0.0274 val-F1 0.9124
+[22:33:23]   ep  20/20 loss 0.0229 val-F1 0.9124
+[22:33:25]   TEST macro-F1 0.9819 | acc 0.9748 | bal-acc 0.9794
+[22:33:25]   finished in 4m43s; ~57m01s left in this plan (12 runs)
+[22:33:25] [4/15] leakage :: sup-resnet50 :: random fold 3
+[22:33:25]   train=3607 val=516 test=1030 epochs=20 steps/epoch=112
+[22:33:39]   ep   1/20 loss 1.5573 val-F1 0.4249
+[22:33:53]   ep   2/20 loss 0.9717 val-F1 0.6258
+[22:34:07]   ep   3/20 loss 0.6829 val-F1 0.8038
+[22:34:22]   ep   4/20 loss 0.4291 val-F1 0.6464
+[22:34:36]   ep   5/20 loss 0.3082 val-F1 0.7801
+[22:34:50]   ep   6/20 loss 0.2723 val-F1 0.7201
+[22:35:04]   ep   7/20 loss 0.2844 val-F1 0.8451
+[22:35:18]   ep   8/20 loss 0.1731 val-F1 0.8377
+[22:35:32]   ep   9/20 loss 0.1461 val-F1 0.8603
+[22:35:46]   ep  10/20 loss 0.1202 val-F1 0.9568
+[22:36:00]   ep  11/20 loss 0.1375 val-F1 0.9606
+[22:36:14]   ep  12/20 loss 0.0792 val-F1 0.9375
+[22:36:28]   ep  13/20 loss 0.0587 val-F1 0.9743
+[22:36:42]   ep  14/20 loss 0.0652 val-F1 0.9715
+[22:36:56]   ep  15/20 loss 0.0435 val-F1 0.9782
+[22:37:10]   ep  16/20 loss 0.0329 val-F1 0.9731
+[22:37:24]   ep  17/20 loss 0.0334 val-F1 0.9799
+[22:37:38]   ep  18/20 loss 0.0392 val-F1 0.9797
+[22:37:52]   ep  19/20 loss 0.0303 val-F1 0.9765
+[22:38:06]   ep  20/20 loss 0.0240 val-F1 0.9772
+[22:38:07]   TEST macro-F1 0.9725 | acc 0.9738 | bal-acc 0.9727
+[22:38:07]   finished in 4m43s; ~52m09s left in this plan (11 runs)
+[22:38:07] [5/15] leakage :: sup-resnet50 :: random fold 4
+[22:38:08]   train=3607 val=516 test=1030 epochs=20 steps/epoch=112
+[22:38:22]   ep   1/20 loss 1.6256 val-F1 0.5005
+[22:38:36]   ep   2/20 loss 1.1363 val-F1 0.5595
+[22:38:50]   ep   3/20 loss 0.6376 val-F1 0.5930
+[22:39:04]   ep   4/20 loss 0.4914 val-F1 0.6992
+[22:39:18]   ep   5/20 loss 0.3186 val-F1 0.8389
+[22:39:32]   ep   6/20 loss 0.2840 val-F1 0.8932
+[22:39:46]   ep   7/20 loss 0.2290 val-F1 0.8263
+[22:40:00]   ep   8/20 loss 0.1906 val-F1 0.8938
+[22:40:15]   ep   9/20 loss 0.1356 val-F1 0.9202
+[22:40:29]   ep  10/20 loss 0.0993 val-F1 0.9232
+[22:40:43]   ep  11/20 loss 0.0846 val-F1 0.9175
+[22:40:57]   ep  12/20 loss 0.0544 val-F1 0.9756
+[22:41:10]   ep  13/20 loss 0.0574 val-F1 0.9318
+[22:41:24]   ep  14/20 loss 0.0494 val-F1 0.9242
+[22:41:38]   ep  15/20 loss 0.0442 val-F1 0.9358
+[22:41:52]   ep  16/20 loss 0.0315 val-F1 0.9413
+[22:42:06]   ep  17/20 loss 0.0234 val-F1 0.9407
+[22:42:20]   ep  18/20 loss 0.0278 val-F1 0.9379
+[22:42:34]   ep  19/20 loss 0.0248 val-F1 0.9385
+[22:42:48]   ep  20/20 loss 0.0296 val-F1 0.9407
+[22:42:49]   TEST macro-F1 0.9670 | acc 0.9612 | bal-acc 0.9687
+[22:42:49]   finished in 4m42s; ~47m19s left in this plan (10 runs)
+[22:42:49] [6/15] leakage :: ours-full :: random fold 0
+[22:42:50]   mode=full train-pool=3606 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[22:44:06]   ep   200/2000 loss 1.1730 (proto 0.8266, supcon 3.4632) train-acc 0.654 val-F1 0.8257
+[22:45:15]   ep   400/2000 loss 0.6145 (proto 0.3178, supcon 2.9667) train-acc 0.894 val-F1 0.8915
+[22:46:24]   ep   600/2000 loss 0.4209 (proto 0.1447, supcon 2.7628) train-acc 0.956 val-F1 0.9478
+[22:47:33]   ep   800/2000 loss 0.3487 (proto 0.0811, supcon 2.6761) train-acc 0.975 val-F1 0.9472
+[22:48:42]   ep  1000/2000 loss 0.3101 (proto 0.0481, supcon 2.6194) train-acc 0.985 val-F1 0.9706
+[22:49:51]   ep  1200/2000 loss 0.2971 (proto 0.0377, supcon 2.5939) train-acc 0.988 val-F1 0.9676
+[22:51:00]   ep  1400/2000 loss 0.2836 (proto 0.0267, supcon 2.5681) train-acc 0.992 val-F1 0.9744
+[22:52:09]   ep  1600/2000 loss 0.2749 (proto 0.0195, supcon 2.5541) train-acc 0.995 val-F1 0.9769
+[22:53:18]   ep  1800/2000 loss 0.2697 (proto 0.0154, supcon 2.5434) train-acc 0.995 val-F1 0.9754
+[22:54:26]   ep  2000/2000 loss 0.2652 (proto 0.0114, supcon 2.5388) train-acc 0.996 val-F1 0.9754
+[22:54:35]   TEST macro-F1 0.9040 | acc 0.9777 | bal-acc 0.8902
+[22:54:35]   finished in 11m46s; ~53m08s left in this plan (9 runs)
+[22:54:35] [7/15] leakage :: ours-full :: random fold 1
+[22:54:36]   mode=full train-pool=3606 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[22:55:45]   ep   200/2000 loss 1.1575 (proto 0.8112, supcon 3.4631) train-acc 0.660 val-F1 0.8833
+[22:56:54]   ep   400/2000 loss 0.6389 (proto 0.3405, supcon 2.9846) train-acc 0.890 val-F1 0.9287
+[22:58:03]   ep   600/2000 loss 0.4359 (proto 0.1581, supcon 2.7785) train-acc 0.950 val-F1 0.9635
+[22:59:11]   ep   800/2000 loss 0.3559 (proto 0.0874, supcon 2.6853) train-acc 0.972 val-F1 0.9728
+[23:00:20]   ep  1000/2000 loss 0.3161 (proto 0.0537, supcon 2.6240) train-acc 0.984 val-F1 0.9731
+[23:01:29]   ep  1200/2000 loss 0.2904 (proto 0.0322, supcon 2.5817) train-acc 0.990 val-F1 0.9869
+[23:02:38]   ep  1400/2000 loss 0.2777 (proto 0.0213, supcon 2.5637) train-acc 0.993 val-F1 0.9860
+[23:03:46]   ep  1600/2000 loss 0.2740 (proto 0.0190, supcon 2.5507) train-acc 0.995 val-F1 0.9910
+[23:04:55]   ep  1800/2000 loss 0.2709 (proto 0.0163, supcon 2.5464) train-acc 0.995 val-F1 0.9888
+[23:06:04]   ep  2000/2000 loss 0.2657 (proto 0.0116, supcon 2.5408) train-acc 0.997 val-F1 0.9888
+[23:06:12]   TEST macro-F1 0.9857 | acc 0.9787 | bal-acc 0.9881
+[23:06:12]   finished in 11m37s; ~53m46s left in this plan (8 runs)
+[23:06:12] [8/15] leakage :: ours-full :: random fold 2
+[23:06:13]   mode=full train-pool=3606 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[23:07:22]   ep   200/2000 loss 1.1778 (proto 0.8316, supcon 3.4614) train-acc 0.648 val-F1 0.7107
+[23:08:31]   ep   400/2000 loss 0.6158 (proto 0.3188, supcon 2.9708) train-acc 0.891 val-F1 0.8909
+[23:09:40]   ep   600/2000 loss 0.4243 (proto 0.1473, supcon 2.7701) train-acc 0.954 val-F1 0.9150
+[23:10:49]   ep   800/2000 loss 0.3453 (proto 0.0782, supcon 2.6706) train-acc 0.976 val-F1 0.9362
+[23:11:58]   ep  1000/2000 loss 0.3126 (proto 0.0504, supcon 2.6218) train-acc 0.984 val-F1 0.9187
+[23:13:07]   ep  1200/2000 loss 0.2906 (proto 0.0327, supcon 2.5784) train-acc 0.990 val-F1 0.9394
+[23:14:16]   ep  1400/2000 loss 0.2823 (proto 0.0258, supcon 2.5644) train-acc 0.992 val-F1 0.9395
+[23:15:25]   ep  1600/2000 loss 0.2717 (proto 0.0168, supcon 2.5486) train-acc 0.995 val-F1 0.9357
+[23:16:34]   ep  1800/2000 loss 0.2679 (proto 0.0140, supcon 2.5384) train-acc 0.996 val-F1 0.9867
+[23:17:43]   ep  2000/2000 loss 0.2643 (proto 0.0110, supcon 2.5334) train-acc 0.996 val-F1 0.9887
+[23:17:51]   TEST macro-F1 0.9849 | acc 0.9796 | bal-acc 0.9871
+[23:17:51]   finished in 11m39s; ~51m22s left in this plan (7 runs)
+[23:17:51] [9/15] leakage :: ours-full :: random fold 3
+[23:17:52]   mode=full train-pool=3607 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[23:19:09]   ep   200/2000 loss 1.1704 (proto 0.8241, supcon 3.4625) train-acc 0.664 val-F1 0.7035
+[23:20:18]   ep   400/2000 loss 0.5949 (proto 0.2990, supcon 2.9596) train-acc 0.899 val-F1 0.7949
+[23:21:27]   ep   600/2000 loss 0.4325 (proto 0.1547, supcon 2.7782) train-acc 0.953 val-F1 0.9293
+[23:22:36]   ep   800/2000 loss 0.3464 (proto 0.0783, supcon 2.6802) train-acc 0.976 val-F1 0.8164
+[23:23:45]   ep  1000/2000 loss 0.3098 (proto 0.0487, supcon 2.6109) train-acc 0.986 val-F1 0.8295
+[23:24:54]   ep  1200/2000 loss 0.2981 (proto 0.0393, supcon 2.5880) train-acc 0.988 val-F1 0.8364
+[23:26:03]   ep  1400/2000 loss 0.2757 (proto 0.0195, supcon 2.5613) train-acc 0.994 val-F1 0.8339
+[23:27:13]   ep  1600/2000 loss 0.2694 (proto 0.0146, supcon 2.5487) train-acc 0.995 val-F1 0.8339
+[23:28:22]   ep  1800/2000 loss 0.2663 (proto 0.0123, supcon 2.5402) train-acc 0.996 val-F1 0.8407
+[23:29:31]   ep  2000/2000 loss 0.2627 (proto 0.0091, supcon 2.5363) train-acc 0.997 val-F1 0.8345
+[23:29:39]   TEST macro-F1 0.9165 | acc 0.9175 | bal-acc 0.9545
+[23:29:39]   finished in 11m48s; ~47m00s left in this plan (6 runs)
+[23:29:39] [10/15] leakage :: ours-full :: random fold 4
+[23:29:40]   mode=full train-pool=3607 classes=['Cracks', 'Flakings', 'Grooves', 'Joints', 'Shellings', 'Spallings', 'Squats'] episodes=2000 7-way 5-shot 10-query lam=0.1 tau=0.1
+[23:30:49]   ep   200/2000 loss 1.2333 (proto 0.8823, supcon 3.5105) train-acc 0.616 val-F1 0.5231
+[23:31:58]   ep   400/2000 loss 0.6272 (proto 0.3285, supcon 2.9868) train-acc 0.886 val-F1 0.7674
+[23:33:07]   ep   600/2000 loss 0.4334 (proto 0.1550, supcon 2.7842) train-acc 0.951 val-F1 0.7684
+[23:34:16]   ep   800/2000 loss 0.3655 (proto 0.0959, supcon 2.6962) train-acc 0.970 val-F1 0.8061
+[23:35:25]   ep  1000/2000 loss 0.3196 (proto 0.0569, supcon 2.6272) train-acc 0.983 val-F1 0.8274
+[23:36:34]   ep  1200/2000 loss 0.2971 (proto 0.0378, supcon 2.5935) train-acc 0.988 val-F1 0.9371
+[23:37:43]   ep  1400/2000 loss 0.2790 (proto 0.0225, supcon 2.5644) train-acc 0.992 val-F1 0.9342
+[23:38:52]   ep  1600/2000 loss 0.2679 (proto 0.0130, supcon 2.5494) train-acc 0.997 val-F1 0.9373
+[23:40:01]   ep  1800/2000 loss 0.2670 (proto 0.0127, supcon 2.5423) train-acc 0.996 val-F1 0.9403
+[23:41:10]   ep  2000/2000 loss 0.2632 (proto 0.0095, supcon 2.5373) train-acc 0.997 val-F1 0.9409
+[23:41:19]   TEST macro-F1 0.9815 | acc 0.9806 | bal-acc 0.9730
+[23:41:19]   finished in 11m39s; ~41m05s left in this plan (5 runs)
+[23:41:19] [11/15] leakage :: frozen-lr :: random fold 0
+[23:41:19]   computing frozen ImageNet resnet50 features for 5153 images
+[23:41:37]   frozen-lr: full macro-F1 0.4126
+[23:41:37]   finished in 0m18s; ~29m59s left in this plan (4 runs)
+[23:41:37] [12/15] leakage :: frozen-lr :: random fold 1
+[23:41:47]   frozen-lr: full macro-F1 0.4125
+[23:41:47]   finished in 0m11s; ~20m39s left in this plan (3 runs)
+[23:41:47] [13/15] leakage :: frozen-lr :: random fold 2
+[23:41:55]   frozen-lr: full macro-F1 0.4192
+[23:41:55]   finished in 0m08s; ~12m44s left in this plan (2 runs)
+[23:41:55] [14/15] leakage :: frozen-lr :: random fold 3
+[23:42:06]   frozen-lr: full macro-F1 0.3680
+[23:42:06]   finished in 0m10s; ~5m55s left in this plan (1 runs)
+[23:42:06] [15/15] leakage :: frozen-lr :: random fold 4
+[23:42:18]   frozen-lr: full macro-F1 0.4221
+[23:42:18]   finished in 0m12s; ~0m00s left in this plan (0 runs)
+[23:42:18] Plan 'leakage' finished: 15 run, 0 already done, 0 failed.
+[23:42:18] done in 1h23m08s
+
+===== 2026-10-18 09:20:05 /usr/bin/python3 -m railfsl plan leakage --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 1) =====
+[09:20:07] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:20:07] Plan 'leakage': 15 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[09:20:08] Plan 'leakage' finished: 0 run, 15 already done, 0 failed.
+[09:20:08] done in 0m00s

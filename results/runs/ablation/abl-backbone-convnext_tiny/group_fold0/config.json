@@ -1,0 +1,17 @@
+{
+  "cfg": {
+    "kind": "proto",
+    "lam": 0.1,
+    "tau": 0.1,
+    "mode": "gfsl",
+    "backbone": "convnext_tiny",
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 0,
+  "plan": "ablation"
+}

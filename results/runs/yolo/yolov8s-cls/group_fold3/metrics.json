@@ -1,0 +1,146 @@
+{
+  "config": {
+    "kind": "yolo",
+    "weights": "yolov8s-cls.pt",
+    "epochs": 20,
+    "imgsz": 224,
+    "batch": 32,
+    "seed": 0,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "fold": 3,
+  "train_time_s": 706.0967583656311,
+  "best_weights": "/kaggle/working/rail_fsl_work/runs/yolo/yolov8s-cls/group_fold3/ultralytics/train/weights/best.pt",
+  "test": {
+    "n": 1177,
+    "classes_present": [
+      "Flakings",
+      "Shellings",
+      "Spallings",
+      "Squats"
+    ],
+    "accuracy": 0.842820730671198,
+    "balanced_accuracy": 0.5259467013846117,
+    "macro_precision": 0.6349964640314545,
+    "macro_recall": 0.5259467013846117,
+    "macro_f1": 0.5304456977342439,
+    "weighted_f1": 0.8425633642341895,
+    "mcc": 0.6845036324973987,
+    "per_class": {
+      "Cracks": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Flakings": {
+        "precision": 0.9541160593792173,
+        "recall": 0.8739184177997528,
+        "f1": 0.912258064516129,
+        "support": 809
+      },
+      "Grooves": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Joints": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Shellings": {
+        "precision": 0.7777777777777778,
+        "recall": 0.18421052631578946,
+        "f1": 0.2978723404255319,
+        "support": 38
+      },
+      "Spallings": {
+        "precision": 0.07547169811320754,
+        "recall": 0.0975609756097561,
+        "f1": 0.0851063829787234,
+        "support": 41
+      },
+      "Squats": {
+        "precision": 0.732620320855615,
+        "recall": 0.9480968858131488,
+        "f1": 0.8265460030165912,
+        "support": 289
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        707,
+        0,
+        0,
+        2,
+        40,
+        60
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        0,
+        0,
+        7,
+        2,
+        15
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        4,
+        25
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        7,
+        274
+      ]
+    ],
+    "macro_auprc": 0.6414911877865255,
+    "top2_accuracy": 0.9396771452846219
+  },
+  "n_params": 5089703
+}

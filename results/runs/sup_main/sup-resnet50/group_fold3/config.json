@@ -1,0 +1,22 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "resnet50",
+    "extras": [
+      "robustness",
+      "mixed",
+      "embed"
+    ],
+    "ckpt_folds": [
+      0
+    ],
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 3,
+  "plan": "sup_main"
+}

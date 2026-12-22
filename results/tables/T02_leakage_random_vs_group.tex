@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Effect of near-duplicate leakage: random image-level split vs. group-aware split (Macro-F1 (random) and $\Delta$ are computed on the classes tested under both protocols)}
+\begin{tabular}{lcccccc}
+\hline
+Model & Macro-F1 (random, all classes) & Macro-F1 (random) & Accuracy (random) & Macro-F1 (group) & Accuracy (group) & $\Delta$ Macro-F1 (random − group) \\
+\hline
+ResNet-50 (CE) & 0.960 & 0.967 & 0.973 & 0.401 & 0.709 & 0.565 \\
+Ours: ProtoNet + SupCon & 0.950 & 0.960 & 0.967 & 0.455 & 0.824 & 0.505 \\
+ImageNet features + LogReg & 0.405 & 0.448 & 0.551 & 0.300 & 0.472 & 0.148 \\
+\hline
+\end{tabular}
+\end{table}

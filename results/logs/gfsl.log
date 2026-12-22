@@ -1,0 +1,579 @@
+
+===== 2026-10-17 21:58:14 /usr/bin/python3 -m railfsl plan gfsl --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[21:58:16] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[21:58:16] Plan 'gfsl': 40 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[21:58:16] [1/40] ours-gfsl fold 0: identical run found in tune - reusing
+[21:58:16] [2/40] ours-gfsl fold 1: identical run found in tune - reusing
+[21:58:16] [3/40] ours-gfsl fold 2: identical run found in tune - reusing
+[21:58:16] [4/40] gfsl :: ours-gfsl :: group fold 3
+[21:58:19]   mode=gfsl train-pool=3245 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[21:59:10]   ep   200/2000 loss 0.8394 (proto 0.5284, supcon 3.1098) train-acc 0.770 val-F1 0.8230
+[21:59:50]   ep   400/2000 loss 0.5105 (proto 0.2273, supcon 2.8323) train-acc 0.932 val-F1 0.9249
+[22:00:31]   ep   600/2000 loss 0.4137 (proto 0.1387, supcon 2.7502) train-acc 0.957 val-F1 0.9524
+[22:01:12]   ep   800/2000 loss 0.3372 (proto 0.0710, supcon 2.6617) train-acc 0.979 val-F1 0.9376
+[22:01:52]   ep  1000/2000 loss 0.3090 (proto 0.0462, supcon 2.6282) train-acc 0.987 val-F1 0.8898
+[22:02:33]   ep  1200/2000 loss 0.2917 (proto 0.0314, supcon 2.6026) train-acc 0.990 val-F1 0.9304
+[22:03:14]   ep  1400/2000 loss 0.2784 (proto 0.0202, supcon 2.5822) train-acc 0.995 val-F1 0.9297
+[22:03:55]   ep  1600/2000 loss 0.2755 (proto 0.0179, supcon 2.5755) train-acc 0.995 val-F1 0.9138
+[22:04:36]   ep  1800/2000 loss 0.2743 (proto 0.0170, supcon 2.5735) train-acc 0.993 val-F1 0.9315
+[22:05:18]   ep  2000/2000 loss 0.2694 (proto 0.0126, supcon 2.5676) train-acc 0.996 val-F1 0.9274
+[22:05:29]   GFSL K=5: macro-F1 0.3991 | novel recall 0.23010269576379971 | H 0.3242208215314875
+[22:05:29]   finished in 7m13s; ~4h19m32s left in this plan (36 runs)
+[22:05:29] [5/40] gfsl :: ours-gfsl :: group fold 4
+[22:05:29]   mode=gfsl train-pool=3114 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.1 tau=0.1
+[22:06:14]   ep   200/2000 loss 0.8257 (proto 0.5170, supcon 3.0869) train-acc 0.777 val-F1 0.6751
+[22:06:57]   ep   400/2000 loss 0.4932 (proto 0.2116, supcon 2.8154) train-acc 0.937 val-F1 0.8524
+[22:07:40]   ep   600/2000 loss 0.3676 (proto 0.0966, supcon 2.7103) train-acc 0.969 val-F1 0.8919
+[22:08:22]   ep   800/2000 loss 0.3300 (proto 0.0645, supcon 2.6551) train-acc 0.982 val-F1 0.8378
+[22:09:05]   ep  1000/2000 loss 0.3104 (proto 0.0473, supcon 2.6314) train-acc 0.986 val-F1 0.8055
+[22:09:48]   ep  1200/2000 loss 0.2946 (proto 0.0343, supcon 2.6030) train-acc 0.988 val-F1 0.8588
+[22:10:30]   ep  1400/2000 loss 0.2815 (proto 0.0228, supcon 2.5869) train-acc 0.992 val-F1 0.7493
+[22:11:12]   ep  1600/2000 loss 0.2757 (proto 0.0181, supcon 2.5755) train-acc 0.994 val-F1 0.8104
+[22:11:55]   ep  1800/2000 loss 0.2753 (proto 0.0177, supcon 2.5756) train-acc 0.995 val-F1 0.7366
+[22:12:37]   ep  2000/2000 loss 0.2701 (proto 0.0134, supcon 2.5669) train-acc 0.995 val-F1 0.7447
+[22:12:47]   GFSL K=5: macro-F1 0.4373 | novel recall 0.1127391304347826 | H 0.19150405336979157
+[22:12:47]   finished in 7m19s; ~4h14m07s left in this plan (35 runs)
+[22:12:47] [6/40] protonet-gfsl fold 0: identical run found in tune - reusing
+[22:12:48] [7/40] protonet-gfsl fold 1: identical run found in tune - reusing
+[22:12:48] [8/40] protonet-gfsl fold 2: identical run found in tune - reusing
+[22:12:48] [9/40] gfsl :: protonet-gfsl :: group fold 3
+[22:12:48]   mode=gfsl train-pool=3245 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.0 tau=0.1
+[22:13:29]   ep   200/2000 loss 0.5240 (proto 0.5240, supcon 0.0000) train-acc 0.772 val-F1 0.6634
+[22:14:11]   ep   400/2000 loss 0.2636 (proto 0.2636, supcon 0.0000) train-acc 0.923 val-F1 0.9361
+[22:14:52]   ep   600/2000 loss 0.1456 (proto 0.1456, supcon 0.0000) train-acc 0.952 val-F1 0.8532
+[22:15:34]   ep   800/2000 loss 0.0768 (proto 0.0768, supcon 0.0000) train-acc 0.971 val-F1 0.9066
+[22:16:15]   ep  1000/2000 loss 0.0589 (proto 0.0589, supcon 0.0000) train-acc 0.980 val-F1 0.9090
+[22:16:57]   ep  1200/2000 loss 0.0405 (proto 0.0405, supcon 0.0000) train-acc 0.988 val-F1 0.9210
+[22:17:39]   ep  1400/2000 loss 0.0307 (proto 0.0307, supcon 0.0000) train-acc 0.990 val-F1 0.9226
+[22:18:20]   ep  1600/2000 loss 0.0233 (proto 0.0233, supcon 0.0000) train-acc 0.993 val-F1 0.9364
+[22:19:01]   ep  1800/2000 loss 0.0147 (proto 0.0147, supcon 0.0000) train-acc 0.995 val-F1 0.9376
+[22:19:43]   ep  2000/2000 loss 0.0180 (proto 0.0180, supcon 0.0000) train-acc 0.994 val-F1 0.9346
+[22:19:53]   GFSL K=5: macro-F1 0.4102 | novel recall 0.31482670089858794 | H 0.40084093310729296
+[22:19:54]   finished in 7m06s; ~3h43m26s left in this plan (31 runs)
+[22:19:54] [10/40] gfsl :: protonet-gfsl :: group fold 4
+[22:19:54]   mode=gfsl train-pool=3114 classes=['Cracks', 'Flakings', 'Grooves', 'Squats'] episodes=2000 4-way 5-shot 10-query lam=0.0 tau=0.1
+[22:20:36]   ep   200/2000 loss 0.5501 (proto 0.5501, supcon 0.0000) train-acc 0.759 val-F1 0.8737
+[22:21:17]   ep   400/2000 loss 0.2407 (proto 0.2407, supcon 0.0000) train-acc 0.928 val-F1 0.7034
+[22:21:59]   ep   600/2000 loss 0.1116 (proto 0.1116, supcon 0.0000) train-acc 0.964 val-F1 0.8852
+[22:22:41]   ep   800/2000 loss 0.0810 (proto 0.0810, supcon 0.0000) train-acc 0.976 val-F1 0.8842
+[22:23:22]   ep  1000/2000 loss 0.0552 (proto 0.0552, supcon 0.0000) train-acc 0.983 val-F1 0.8606
+[22:24:03]   ep  1200/2000 loss 0.0361 (proto 0.0361, supcon 0.0000) train-acc 0.988 val-F1 0.8681
+[22:24:44]   ep  1400/2000 loss 0.0267 (proto 0.0267, supcon 0.0000) train-acc 0.991 val-F1 0.7888
+[22:25:25]   ep  1600/2000 loss 0.0243 (proto 0.0243, supcon 0.0000) train-acc 0.994 val-F1 0.8433
+[22:26:06]   ep  1800/2000 loss 0.0199 (proto 0.0199, supcon 0.0000) train-acc 0.996 val-F1 0.8284
+[22:26:48]   ep  2000/2000 loss 0.0144 (proto 0.0144, supcon 0.0000) train-acc 0.995 val-F1 0.8461
+[22:26:58]   GFSL K=5: macro-F1 0.4389 | novel recall 0.12308695652173914 | H 0.20803734530808882
+[22:26:58]   finished in 7m04s; ~3h35m13s left in this plan (30 runs)
+[22:26:58] [11/40] gfsl :: ce-base-nc :: group fold 0
+[22:26:58]   train=3813 val=332 test=672 epochs=20 steps/epoch=119
+[22:27:16]   ep   1/20 loss 0.9002 val-F1 0.7850
+[22:27:30]   ep   2/20 loss 0.3258 val-F1 0.8772
+[22:27:43]   ep   3/20 loss 0.1937 val-F1 0.8442
+[22:27:57]   ep   4/20 loss 0.1433 val-F1 0.8969
+[22:28:10]   ep   5/20 loss 0.1172 val-F1 0.9510
+[22:28:24]   ep   6/20 loss 0.0938 val-F1 0.9232
+[22:28:37]   ep   7/20 loss 0.1019 val-F1 0.9451
+[22:28:51]   ep   8/20 loss 0.0679 val-F1 0.9060
+[22:29:04]   ep   9/20 loss 0.0602 val-F1 0.8941
+[22:29:18]   ep  10/20 loss 0.0453 val-F1 0.9500
+[22:29:32]   ep  11/20 loss 0.0492 val-F1 0.9663
+[22:29:45]   ep  12/20 loss 0.0525 val-F1 0.9613
+[22:29:59]   ep  13/20 loss 0.0309 val-F1 0.9811
+[22:30:12]   ep  14/20 loss 0.0379 val-F1 0.9859
+[22:30:26]   ep  15/20 loss 0.0300 val-F1 0.9813
+[22:30:39]   ep  16/20 loss 0.0315 val-F1 0.9762
+[22:30:53]   ep  17/20 loss 0.0165 val-F1 0.9663
+[22:31:07]   ep  18/20 loss 0.0175 val-F1 0.9713
+[22:31:20]   ep  19/20 loss 0.0177 val-F1 0.9713
+[22:31:34]   ep  20/20 loss 0.0143 val-F1 0.9762
+[22:31:44]   finished in 4m46s; ~3h14m06s left in this plan (29 runs)
+[22:31:44] [12/40] gfsl :: ce-base-nc :: group fold 1
+[22:31:45]   train=3428 val=351 test=1049 epochs=20 steps/epoch=107
+[22:31:58]   ep   1/20 loss 0.8717 val-F1 0.6139
+[22:32:10]   ep   2/20 loss 0.3404 val-F1 0.8587
+[22:32:22]   ep   3/20 loss 0.1618 val-F1 0.7911
+[22:32:34]   ep   4/20 loss 0.1201 val-F1 0.7672
+[22:32:47]   ep   5/20 loss 0.1257 val-F1 0.9187
+[22:32:59]   ep   6/20 loss 0.0978 val-F1 0.8616
+[22:33:11]   ep   7/20 loss 0.0730 val-F1 0.8980
+[22:33:23]   ep   8/20 loss 0.0692 val-F1 0.9121
+[22:33:36]   ep   9/20 loss 0.0614 val-F1 0.8614
+[22:33:48]   ep  10/20 loss 0.0417 val-F1 0.5836
+[22:34:00]   ep  11/20 loss 0.0346 val-F1 0.9330
+[22:34:13]   ep  12/20 loss 0.0372 val-F1 0.8544
+[22:34:25]   ep  13/20 loss 0.0487 val-F1 0.9040
+[22:34:37]   ep  14/20 loss 0.0270 val-F1 0.9151
+[22:34:49]   ep  15/20 loss 0.0249 val-F1 0.8996
+[22:35:02]   ep  16/20 loss 0.0210 val-F1 0.8992
+[22:35:14]   ep  17/20 loss 0.0161 val-F1 0.8811
+[22:35:26]   ep  18/20 loss 0.0276 val-F1 0.9013
+[22:35:38]   ep  19/20 loss 0.0148 val-F1 0.9013
+[22:35:51]   ep  20/20 loss 0.0268 val-F1 0.8677
+[22:36:01]   finished in 4m17s; ~2h56m10s left in this plan (28 runs)
+[22:36:01] [13/40] gfsl :: ce-base-nc :: group fold 2
+[22:36:02]   train=2693 val=658 test=1447 epochs=20 steps/epoch=84
+[22:36:13]   ep   1/20 loss 0.9241 val-F1 0.9362
+[22:36:23]   ep   2/20 loss 0.3175 val-F1 0.9083
+[22:36:33]   ep   3/20 loss 0.2183 val-F1 0.8766
+[22:36:43]   ep   4/20 loss 0.1212 val-F1 0.9122
+[22:36:53]   ep   5/20 loss 0.1182 val-F1 0.9435
+[22:37:03]   ep   6/20 loss 0.0825 val-F1 0.9273
+[22:37:13]   ep   7/20 loss 0.0841 val-F1 0.8667
+[22:37:23]   ep   8/20 loss 0.0486 val-F1 0.9550
+[22:37:34]   ep   9/20 loss 0.0472 val-F1 0.9315
+[22:37:44]   ep  10/20 loss 0.0403 val-F1 0.9453
+[22:37:54]   ep  11/20 loss 0.0253 val-F1 0.9415
+[22:38:04]   ep  12/20 loss 0.0257 val-F1 0.9382
+[22:38:14]   ep  13/20 loss 0.0762 val-F1 0.9552
+[22:38:24]   ep  14/20 loss 0.0179 val-F1 0.9252
+[22:38:34]   ep  15/20 loss 0.0310 val-F1 0.9348
+[22:38:44]   ep  16/20 loss 0.0148 val-F1 0.9314
+[22:38:54]   ep  17/20 loss 0.0112 val-F1 0.9314
+[22:39:04]   ep  18/20 loss 0.0152 val-F1 0.9317
+[22:39:14]   ep  19/20 loss 0.0095 val-F1 0.9334
+[22:39:25]   ep  20/20 loss 0.0097 val-F1 0.9315
+[22:39:35]   finished in 3m34s; ~2h39m22s left in this plan (27 runs)
+[22:39:35] [14/40] gfsl :: ce-base-nc :: group fold 3
+[22:39:36]   train=3245 val=378 test=1177 epochs=20 steps/epoch=101
+[22:39:47]   ep   1/20 loss 0.8840 val-F1 0.8224
+[22:39:59]   ep   2/20 loss 0.3321 val-F1 0.9008
+[22:40:11]   ep   3/20 loss 0.2069 val-F1 0.9213
+[22:40:22]   ep   4/20 loss 0.1295 val-F1 0.8788
+[22:40:34]   ep   5/20 loss 0.1088 val-F1 0.8383
+[22:40:45]   ep   6/20 loss 0.0971 val-F1 0.9377
+[22:40:57]   ep   7/20 loss 0.0775 val-F1 0.9552
+[22:41:09]   ep   8/20 loss 0.0634 val-F1 0.9212
+[22:41:20]   ep   9/20 loss 0.0615 val-F1 0.9326
+[22:41:32]   ep  10/20 loss 0.0403 val-F1 0.9490
+[22:41:43]   ep  11/20 loss 0.0456 val-F1 0.9545
+[22:41:55]   ep  12/20 loss 0.0279 val-F1 0.9399
+[22:42:07]   ep  13/20 loss 0.0365 val-F1 0.9472
+[22:42:18]   ep  14/20 loss 0.0273 val-F1 0.9512
+[22:42:30]   ep  15/20 loss 0.0194 val-F1 0.9265
+[22:42:41]   ep  16/20 loss 0.0189 val-F1 0.9503
+[22:42:53]   ep  17/20 loss 0.0131 val-F1 0.9422
+[22:43:05]   ep  18/20 loss 0.0131 val-F1 0.9399
+[22:43:16]   ep  19/20 loss 0.0131 val-F1 0.9523
+[22:43:28]   ep  20/20 loss 0.0147 val-F1 0.9481
+[22:43:39]   finished in 4m03s; ~2h27m28s left in this plan (26 runs)
+[22:43:39] [15/40] gfsl :: ce-base-nc :: group fold 4
+[22:43:39]   train=3114 val=924 test=756 epochs=20 steps/epoch=97
+[22:43:51]   ep   1/20 loss 0.9124 val-F1 0.8611
+[22:44:03]   ep   2/20 loss 0.4293 val-F1 0.8148
+[22:44:15]   ep   3/20 loss 0.1886 val-F1 0.5195
+[22:44:26]   ep   4/20 loss 0.1523 val-F1 0.6809
+[22:44:38]   ep   5/20 loss 0.2058 val-F1 0.5874
+[22:44:50]   ep   6/20 loss 0.0677 val-F1 0.6031
+[22:45:02]   ep   7/20 loss 0.1250 val-F1 0.7330
+[22:45:14]   ep   8/20 loss 0.0686 val-F1 0.6767
+[22:45:26]   ep   9/20 loss 0.0646 val-F1 0.7170
+[22:45:38]   ep  10/20 loss 0.0794 val-F1 0.7878
+[22:45:50]   ep  11/20 loss 0.0400 val-F1 0.6866
+[22:46:01]   ep  12/20 loss 0.0353 val-F1 0.7395
+[22:46:13]   ep  13/20 loss 0.0405 val-F1 0.7179
+[22:46:25]   ep  14/20 loss 0.0277 val-F1 0.7165
+[22:46:37]   ep  15/20 loss 0.0224 val-F1 0.6910
+[22:46:49]   ep  16/20 loss 0.0221 val-F1 0.5752
+[22:47:01]   ep  17/20 loss 0.0203 val-F1 0.6409
+[22:47:13]   ep  18/20 loss 0.0252 val-F1 0.6888
+[22:47:25]   ep  19/20 loss 0.0170 val-F1 0.6830
+[22:47:36]   ep  20/20 loss 0.0148 val-F1 0.6972
+[22:47:47]   finished in 4m08s; ~2h17m32s left in this plan (25 runs)
+[22:47:47] [16/40] gfsl :: ce-finetune-K1 :: group fold 0
+[22:47:47]   train=3816 val=359 test=672 epochs=20 steps/epoch=119
+[22:48:02]   ep   1/20 loss 1.1022 val-F1 0.3935
+[22:48:15]   ep   2/20 loss 0.5876 val-F1 0.4129
+[22:48:29]   ep   3/20 loss 0.3781 val-F1 0.4264
+[22:48:43]   ep   4/20 loss 0.3900 val-F1 0.4523
+[22:48:56]   ep   5/20 loss 0.3184 val-F1 0.4296
+[22:49:10]   ep   6/20 loss 0.3000 val-F1 0.4577
+[22:49:23]   ep   7/20 loss 0.1839 val-F1 0.4552
+[22:49:37]   ep   8/20 loss 0.1358 val-F1 0.4571
+[22:49:51]   ep   9/20 loss 0.1711 val-F1 0.4571
+[22:50:04]   ep  10/20 loss 0.1153 val-F1 0.4593
+[22:50:18]   ep  11/20 loss 0.1253 val-F1 0.4508
+[22:50:31]   ep  12/20 loss 0.1118 val-F1 0.4616
+[22:50:45]   ep  13/20 loss 0.0584 val-F1 0.4609
+[22:50:59]   ep  14/20 loss 0.0452 val-F1 0.4556
+[22:51:12]   ep  15/20 loss 0.0383 val-F1 0.4580
+[22:51:26]   ep  16/20 loss 0.0283 val-F1 0.4576
+[22:51:39]   ep  17/20 loss 0.0225 val-F1 0.4601
+[22:51:53]   ep  18/20 loss 0.0232 val-F1 0.4580
+[22:52:07]   ep  19/20 loss 0.0174 val-F1 0.4612
+[22:52:20]   ep  20/20 loss 0.0257 val-F1 0.4580
+[22:52:23]   TEST macro-F1 0.3474 | acc 0.8244 | bal-acc 0.3809
+[22:52:23]   finished in 4m36s; ~2h09m51s left in this plan (24 runs)
+[22:52:23] [17/40] gfsl :: ce-finetune-K1 :: group fold 1
+[22:52:23]   train=3431 val=429 test=1049 epochs=20 steps/epoch=107
+[22:52:35]   ep   1/20 loss 1.1937 val-F1 0.3182
+[22:52:48]   ep   2/20 loss 0.6655 val-F1 0.3074
+[22:53:00]   ep   3/20 loss 0.3715 val-F1 0.3959
+[22:53:13]   ep   4/20 loss 0.2797 val-F1 0.3602
+[22:53:25]   ep   5/20 loss 0.2240 val-F1 0.3919
+[22:53:37]   ep   6/20 loss 0.2547 val-F1 0.3819
+[22:53:50]   ep   7/20 loss 0.2217 val-F1 0.3882
+[22:54:02]   ep   8/20 loss 0.1485 val-F1 0.3986
+[22:54:14]   ep   9/20 loss 0.0982 val-F1 0.2938
+[22:54:27]   ep  10/20 loss 0.1366 val-F1 0.3894
+[22:54:39]   ep  11/20 loss 0.0738 val-F1 0.4014
+[22:54:52]   ep  12/20 loss 0.0304 val-F1 0.3754
+[22:55:04]   ep  13/20 loss 0.0570 val-F1 0.4008
+[22:55:16]   ep  14/20 loss 0.0272 val-F1 0.3892
+[22:55:29]   ep  15/20 loss 0.0242 val-F1 0.3848
+[22:55:41]   ep  16/20 loss 0.0313 val-F1 0.3974
+[22:55:53]   ep  17/20 loss 0.0192 val-F1 0.4018
+[22:56:06]   ep  18/20 loss 0.0158 val-F1 0.4037
+[22:56:18]   ep  19/20 loss 0.0123 val-F1 0.4062
+[22:56:31]   ep  20/20 loss 0.0165 val-F1 0.4069
+[22:56:32]   TEST macro-F1 0.3617 | acc 0.8484 | bal-acc 0.3789
+[22:56:32]   finished in 4m10s; ~2h01m50s left in this plan (23 runs)
+[22:56:32] [18/40] gfsl :: ce-finetune-K1 :: group fold 2
+[22:56:33]   train=2696 val=707 test=1447 epochs=20 steps/epoch=84
+[22:56:45]   ep   1/20 loss 1.2617 val-F1 0.3397
+[22:56:55]   ep   2/20 loss 0.6945 val-F1 0.4433
+[22:57:05]   ep   3/20 loss 0.4515 val-F1 0.2990
+[22:57:15]   ep   4/20 loss 0.3115 val-F1 0.4329
+[22:57:25]   ep   5/20 loss 0.2535 val-F1 0.4404
+[22:57:36]   ep   6/20 loss 0.3276 val-F1 0.4441
+[22:57:46]   ep   7/20 loss 0.1867 val-F1 0.4333
+[22:57:56]   ep   8/20 loss 0.1381 val-F1 0.4343
+[22:58:06]   ep   9/20 loss 0.1621 val-F1 0.4445
+[22:58:16]   ep  10/20 loss 0.1253 val-F1 0.4525
+[22:58:27]   ep  11/20 loss 0.0707 val-F1 0.4505
+[22:58:37]   ep  12/20 loss 0.0659 val-F1 0.4444
+[22:58:47]   ep  13/20 loss 0.0476 val-F1 0.4517
+[22:58:57]   ep  14/20 loss 0.0291 val-F1 0.4523
+[22:59:07]   ep  15/20 loss 0.0189 val-F1 0.4481
+[22:59:17]   ep  16/20 loss 0.0140 val-F1 0.4482
+[22:59:28]   ep  17/20 loss 0.0141 val-F1 0.4494
+[22:59:38]   ep  18/20 loss 0.0293 val-F1 0.4508
+[22:59:48]   ep  19/20 loss 0.0119 val-F1 0.4520
+[22:59:58]   ep  20/20 loss 0.0122 val-F1 0.4522
+[23:00:01]   TEST macro-F1 0.5409 | acc 0.8397 | bal-acc 0.5258
+[23:00:01]   finished in 3m29s; ~1h53m13s left in this plan (22 runs)
+[23:00:01] [19/40] gfsl :: ce-finetune-K1 :: group fold 3
+[23:00:02]   train=3248 val=416 test=1177 epochs=20 steps/epoch=101
+[23:00:13]   ep   1/20 loss 1.1371 val-F1 0.2466
+[23:00:25]   ep   2/20 loss 0.6509 val-F1 0.3460
+[23:00:37]   ep   3/20 loss 0.4551 val-F1 0.3572
+[23:00:49]   ep   4/20 loss 0.2956 val-F1 0.3521
+[23:01:00]   ep   5/20 loss 0.2752 val-F1 0.3584
+[23:01:12]   ep   6/20 loss 0.1872 val-F1 0.3646
+[23:01:24]   ep   7/20 loss 0.2220 val-F1 0.3154
+[23:01:36]   ep   8/20 loss 0.1298 val-F1 0.3610
+[23:01:47]   ep   9/20 loss 0.1387 val-F1 0.3270
+[23:01:59]   ep  10/20 loss 0.0883 val-F1 0.3584
+[23:02:11]   ep  11/20 loss 0.0617 val-F1 0.3515
+[23:02:22]   ep  12/20 loss 0.0353 val-F1 0.3520
+[23:02:34]   ep  13/20 loss 0.0448 val-F1 0.3508
+[23:02:46]   ep  14/20 loss 0.0337 val-F1 0.3529
+[23:02:58]   ep  15/20 loss 0.0222 val-F1 0.3605
+[23:03:09]   ep  16/20 loss 0.0207 val-F1 0.3601
+[23:03:21]   ep  17/20 loss 0.0187 val-F1 0.3545
+[23:03:33]   ep  18/20 loss 0.0145 val-F1 0.3591
+[23:03:44]   ep  19/20 loss 0.0207 val-F1 0.3636
+[23:03:56]   ep  20/20 loss 0.0130 val-F1 0.3604
+[23:03:59]   TEST macro-F1 0.4310 | acc 0.8573 | bal-acc 0.4536
+[23:03:59]   finished in 3m57s; ~1h46m09s left in this plan (21 runs)
+[23:03:59] [20/40] gfsl :: ce-finetune-K1 :: group fold 4
+[23:03:59]   train=3117 val=952 test=756 epochs=20 steps/epoch=97
+[23:04:13]   ep   1/20 loss 1.1327 val-F1 0.3344
+[23:04:25]   ep   2/20 loss 0.5502 val-F1 0.4194
+[23:04:37]   ep   3/20 loss 0.5720 val-F1 0.3378
+[23:04:48]   ep   4/20 loss 0.3635 val-F1 0.4101
+[23:05:00]   ep   5/20 loss 0.2937 val-F1 0.3573
+[23:05:12]   ep   6/20 loss 0.2363 val-F1 0.3776
+[23:05:24]   ep   7/20 loss 0.1890 val-F1 0.3973
+[23:05:36]   ep   8/20 loss 0.1521 val-F1 0.3094
+[23:05:48]   ep   9/20 loss 0.1017 val-F1 0.4117
+[23:06:00]   ep  10/20 loss 0.0845 val-F1 0.3431
+[23:06:12]   ep  11/20 loss 0.0906 val-F1 0.3265
+[23:06:24]   ep  12/20 loss 0.0598 val-F1 0.2935
+[23:06:36]   ep  13/20 loss 0.0478 val-F1 0.3877
+[23:06:48]   ep  14/20 loss 0.0408 val-F1 0.3494
+[23:06:59]   ep  15/20 loss 0.0290 val-F1 0.3682
+[23:07:11]   ep  16/20 loss 0.0208 val-F1 0.3567
+[23:07:23]   ep  17/20 loss 0.0254 val-F1 0.3616
+[23:07:35]   ep  18/20 loss 0.0212 val-F1 0.3378
+[23:07:47]   ep  19/20 loss 0.0205 val-F1 0.3303
+[23:07:59]   ep  20/20 loss 0.0182 val-F1 0.3479
+[23:08:02]   TEST macro-F1 0.4335 | acc 0.8201 | bal-acc 0.4580
+[23:08:02]   finished in 4m03s; ~1h39m40s left in this plan (20 runs)
+[23:08:02] [21/40] gfsl :: ce-finetune-K3 :: group fold 0
+[23:08:02]   train=3822 val=359 test=672 epochs=20 steps/epoch=119
+[23:08:16]   ep   1/20 loss 1.3901 val-F1 0.3713
+[23:08:30]   ep   2/20 loss 0.9158 val-F1 0.4578
+[23:08:43]   ep   3/20 loss 0.5987 val-F1 0.4372
+[23:08:57]   ep   4/20 loss 0.6395 val-F1 0.4504
+[23:09:11]   ep   5/20 loss 0.4207 val-F1 0.4554
+[23:09:24]   ep   6/20 loss 0.3242 val-F1 0.4620
+[23:09:38]   ep   7/20 loss 0.3365 val-F1 0.4537
+[23:09:52]   ep   8/20 loss 0.2037 val-F1 0.4557
+[23:10:05]   ep   9/20 loss 0.2580 val-F1 0.4560
+[23:10:19]   ep  10/20 loss 0.1216 val-F1 0.4493
+[23:10:33]   ep  11/20 loss 0.0954 val-F1 0.4641
+[23:10:46]   ep  12/20 loss 0.1343 val-F1 0.4491
+[23:11:00]   ep  13/20 loss 0.0920 val-F1 0.4542
+[23:11:13]   ep  14/20 loss 0.0313 val-F1 0.4633
+[23:11:27]   ep  15/20 loss 0.0278 val-F1 0.4551
+[23:11:41]   ep  16/20 loss 0.0427 val-F1 0.4609
+[23:11:54]   ep  17/20 loss 0.0241 val-F1 0.4597
+[23:12:08]   ep  18/20 loss 0.0147 val-F1 0.4614
+[23:12:22]   ep  19/20 loss 0.0170 val-F1 0.4614
+[23:12:35]   ep  20/20 loss 0.0176 val-F1 0.4614
+[23:12:36]   TEST macro-F1 0.3443 | acc 0.8170 | bal-acc 0.3795
+[23:12:36]   finished in 4m34s; ~1h34m09s left in this plan (19 runs)
+[23:12:36] [22/40] gfsl :: ce-finetune-K3 :: group fold 1
+[23:12:37]   train=3437 val=429 test=1049 epochs=20 steps/epoch=107
+[23:12:49]   ep   1/20 loss 1.5689 val-F1 0.3011
+[23:13:01]   ep   2/20 loss 0.9050 val-F1 0.3770
+[23:13:14]   ep   3/20 loss 0.5425 val-F1 0.3913
+[23:13:26]   ep   4/20 loss 0.3696 val-F1 0.3555
+[23:13:39]   ep   5/20 loss 0.3743 val-F1 0.4058
+[23:13:51]   ep   6/20 loss 0.3000 val-F1 0.4097
+[23:14:04]   ep   7/20 loss 0.2447 val-F1 0.3439
+[23:14:16]   ep   8/20 loss 0.1475 val-F1 0.4039
+[23:14:28]   ep   9/20 loss 0.1226 val-F1 0.3239
+[23:14:41]   ep  10/20 loss 0.0716 val-F1 0.3759
+[23:14:53]   ep  11/20 loss 0.1022 val-F1 0.3983
+[23:15:06]   ep  12/20 loss 0.1085 val-F1 0.3643
+[23:15:18]   ep  13/20 loss 0.0282 val-F1 0.4108
+[23:15:30]   ep  14/20 loss 0.0345 val-F1 0.4018
+[23:15:43]   ep  15/20 loss 0.0359 val-F1 0.4297
+[23:15:55]   ep  16/20 loss 0.0171 val-F1 0.4141
+[23:16:07]   ep  17/20 loss 0.0169 val-F1 0.4148
+[23:16:20]   ep  18/20 loss 0.0158 val-F1 0.4077
+[23:16:32]   ep  19/20 loss 0.0244 val-F1 0.4173
+[23:16:45]   ep  20/20 loss 0.0144 val-F1 0.4065
+[23:16:46]   TEST macro-F1 0.3692 | acc 0.8313 | bal-acc 0.3786
+[23:16:46]   finished in 4m10s; ~1h28m18s left in this plan (18 runs)
+[23:16:46] [23/40] gfsl :: ce-finetune-K3 :: group fold 2
+[23:16:46]   train=2702 val=707 test=1447 epochs=20 steps/epoch=84
+[23:16:57]   ep   1/20 loss 1.4766 val-F1 0.4144
+[23:17:07]   ep   2/20 loss 1.1375 val-F1 0.4156
+[23:17:17]   ep   3/20 loss 0.6765 val-F1 0.4200
+[23:17:27]   ep   4/20 loss 0.5416 val-F1 0.4402
+[23:17:38]   ep   5/20 loss 0.6624 val-F1 0.4097
+[23:17:48]   ep   6/20 loss 0.3583 val-F1 0.4322
+[23:17:58]   ep   7/20 loss 0.2729 val-F1 0.4437
+[23:18:08]   ep   8/20 loss 0.2166 val-F1 0.4098
+[23:18:18]   ep   9/20 loss 0.1336 val-F1 0.4442
+[23:18:29]   ep  10/20 loss 0.2200 val-F1 0.4361
+[23:18:39]   ep  11/20 loss 0.0848 val-F1 0.4435
+[23:18:49]   ep  12/20 loss 0.0522 val-F1 0.4261
+[23:18:59]   ep  13/20 loss 0.0492 val-F1 0.4343
+[23:19:10]   ep  14/20 loss 0.0217 val-F1 0.4436
+[23:19:20]   ep  15/20 loss 0.0175 val-F1 0.4302
+[23:19:30]   ep  16/20 loss 0.0091 val-F1 0.4367
+[23:19:40]   ep  17/20 loss 0.0511 val-F1 0.4399
+[23:19:50]   ep  18/20 loss 0.0144 val-F1 0.4379
+[23:20:01]   ep  19/20 loss 0.0133 val-F1 0.4399
+[23:20:11]   ep  20/20 loss 0.0136 val-F1 0.4422
+[23:20:13]   TEST macro-F1 0.4288 | acc 0.8452 | bal-acc 0.4487
+[23:20:13]   finished in 3m27s; ~1h21m56s left in this plan (17 runs)
+[23:20:13] [24/40] gfsl :: ce-finetune-K3 :: group fold 3
+[23:20:13]   train=3254 val=416 test=1177 epochs=20 steps/epoch=101
+[23:20:25]   ep   1/20 loss 1.4141 val-F1 0.2412
+[23:20:37]   ep   2/20 loss 0.8790 val-F1 0.3297
+[23:20:48]   ep   3/20 loss 0.6122 val-F1 0.3528
+[23:21:00]   ep   4/20 loss 0.5525 val-F1 0.3080
+[23:21:12]   ep   5/20 loss 0.4393 val-F1 0.3542
+[23:21:24]   ep   6/20 loss 0.3217 val-F1 0.3488
+[23:21:35]   ep   7/20 loss 0.1847 val-F1 0.3336
+[23:21:47]   ep   8/20 loss 0.1362 val-F1 0.3499
+[23:21:59]   ep   9/20 loss 0.1919 val-F1 0.3553
+[23:22:10]   ep  10/20 loss 0.1333 val-F1 0.3486
+[23:22:22]   ep  11/20 loss 0.1176 val-F1 0.3646
+[23:22:34]   ep  12/20 loss 0.0620 val-F1 0.3498
+[23:22:45]   ep  13/20 loss 0.0345 val-F1 0.3609
+[23:22:57]   ep  14/20 loss 0.0354 val-F1 0.3541
+[23:23:09]   ep  15/20 loss 0.0425 val-F1 0.3572
+[23:23:21]   ep  16/20 loss 0.0243 val-F1 0.3586
+[23:23:32]   ep  17/20 loss 0.0217 val-F1 0.3628
+[23:23:44]   ep  18/20 loss 0.0192 val-F1 0.3574
+[23:23:56]   ep  19/20 loss 0.0161 val-F1 0.3630
+[23:24:07]   ep  20/20 loss 0.0149 val-F1 0.3572
+[23:24:09]   TEST macro-F1 0.4303 | acc 0.8590 | bal-acc 0.4520
+[23:24:09]   finished in 3m56s; ~1h16m20s left in this plan (16 runs)
+[23:24:09] [25/40] gfsl :: ce-finetune-K3 :: group fold 4
+[23:24:09]   train=3123 val=952 test=756 epochs=20 steps/epoch=97
+[23:24:21]   ep   1/20 loss 1.4067 val-F1 0.4486
+[23:24:33]   ep   2/20 loss 0.7974 val-F1 0.3523
+[23:24:45]   ep   3/20 loss 0.5532 val-F1 0.1690
+[23:24:57]   ep   4/20 loss 0.4665 val-F1 0.3623
+[23:25:09]   ep   5/20 loss 0.3298 val-F1 0.2261
+[23:25:21]   ep   6/20 loss 0.3082 val-F1 0.2935
+[23:25:33]   ep   7/20 loss 0.1677 val-F1 0.3694
+[23:25:44]   ep   8/20 loss 0.2277 val-F1 0.3830
+[23:25:56]   ep   9/20 loss 0.2090 val-F1 0.2604
+[23:26:08]   ep  10/20 loss 0.1412 val-F1 0.3835
+[23:26:20]   ep  11/20 loss 0.0450 val-F1 0.3813
+[23:26:32]   ep  12/20 loss 0.0487 val-F1 0.4049
+[23:26:44]   ep  13/20 loss 0.0331 val-F1 0.4127
+[23:26:56]   ep  14/20 loss 0.0382 val-F1 0.3908
+[23:27:08]   ep  15/20 loss 0.0284 val-F1 0.3884
+[23:27:20]   ep  16/20 loss 0.0195 val-F1 0.3809
+[23:27:32]   ep  17/20 loss 0.0221 val-F1 0.3555
+[23:27:43]   ep  18/20 loss 0.0460 val-F1 0.3673
+[23:27:55]   ep  19/20 loss 0.0194 val-F1 0.3621
+[23:28:07]   ep  20/20 loss 0.0451 val-F1 0.3753
+[23:28:08]   TEST macro-F1 0.4156 | acc 0.7910 | bal-acc 0.4345
+[23:28:08]   finished in 4m00s; ~1h10m57s left in this plan (15 runs)
+[23:28:08] [26/40] gfsl :: ce-finetune-K5 :: group fold 0
+[23:28:09]   train=3828 val=359 test=672 epochs=20 steps/epoch=119
+[23:28:22]   ep   1/20 loss 1.5598 val-F1 0.3723
+[23:28:36]   ep   2/20 loss 0.9416 val-F1 0.3872
+[23:28:50]   ep   3/20 loss 0.7547 val-F1 0.4397
+[23:29:03]   ep   4/20 loss 0.5152 val-F1 0.4183
+[23:29:17]   ep   5/20 loss 0.6297 val-F1 0.3931
+[23:29:31]   ep   6/20 loss 0.3779 val-F1 0.4507
+[23:29:44]   ep   7/20 loss 0.4883 val-F1 0.4520
+[23:29:58]   ep   8/20 loss 0.3908 val-F1 0.4412
+[23:30:11]   ep   9/20 loss 0.3061 val-F1 0.4488
+[23:30:25]   ep  10/20 loss 0.2143 val-F1 0.4454
+[23:30:39]   ep  11/20 loss 0.1568 val-F1 0.4546
+[23:30:52]   ep  12/20 loss 0.1413 val-F1 0.4557
+[23:31:06]   ep  13/20 loss 0.1046 val-F1 0.4388
+[23:31:20]   ep  14/20 loss 0.0861 val-F1 0.4406
+[23:31:33]   ep  15/20 loss 0.0284 val-F1 0.4378
+[23:31:47]   ep  16/20 loss 0.0471 val-F1 0.4562
+[23:32:01]   ep  17/20 loss 0.0267 val-F1 0.4437
+[23:32:14]   ep  18/20 loss 0.0279 val-F1 0.4516
+[23:32:28]   ep  19/20 loss 0.0410 val-F1 0.4437
+[23:32:41]   ep  20/20 loss 0.0278 val-F1 0.4437
+[23:32:42]   TEST macro-F1 0.3435 | acc 0.8170 | bal-acc 0.3778
+[23:32:42]   finished in 4m34s; ~1h06m06s left in this plan (14 runs)
+[23:32:42] [27/40] gfsl :: ce-finetune-K5 :: group fold 1
+[23:32:43]   train=3442 val=429 test=1049 epochs=20 steps/epoch=107
+[23:32:55]   ep   1/20 loss 1.5505 val-F1 0.3278
+[23:33:08]   ep   2/20 loss 1.0475 val-F1 0.3852
+[23:33:20]   ep   3/20 loss 0.7632 val-F1 0.3960
+[23:33:33]   ep   4/20 loss 0.3904 val-F1 0.3526
+[23:33:45]   ep   5/20 loss 0.4576 val-F1 0.3021
+[23:33:57]   ep   6/20 loss 0.3515 val-F1 0.3483
+[23:34:10]   ep   7/20 loss 0.3729 val-F1 0.3896
+[23:34:22]   ep   8/20 loss 0.2050 val-F1 0.3850
+[23:34:35]   ep   9/20 loss 0.1639 val-F1 0.3892
+[23:34:47]   ep  10/20 loss 0.1032 val-F1 0.4370
+[23:34:59]   ep  11/20 loss 0.1292 val-F1 0.4466
+[23:35:12]   ep  12/20 loss 0.0752 val-F1 0.4104
+[23:35:24]   ep  13/20 loss 0.0419 val-F1 0.4162
+[23:35:37]   ep  14/20 loss 0.0376 val-F1 0.4240
+[23:35:49]   ep  15/20 loss 0.0268 val-F1 0.3812
+[23:36:01]   ep  16/20 loss 0.0208 val-F1 0.3888
+[23:36:14]   ep  17/20 loss 0.0213 val-F1 0.3990
+[23:36:26]   ep  18/20 loss 0.0136 val-F1 0.3992
+[23:36:39]   ep  19/20 loss 0.0193 val-F1 0.4037
+[23:36:51]   ep  20/20 loss 0.0155 val-F1 0.4024
+[23:36:52]   TEST macro-F1 0.3605 | acc 0.8475 | bal-acc 0.3767
+[23:36:52]   finished in 4m10s; ~1h01m02s left in this plan (13 runs)
+[23:36:52] [28/40] gfsl :: ce-finetune-K5 :: group fold 2
+[23:36:53]   train=2708 val=707 test=1447 epochs=20 steps/epoch=84
+[23:37:03]   ep   1/20 loss 1.5473 val-F1 0.4251
+[23:37:13]   ep   2/20 loss 1.0496 val-F1 0.4215
+[23:37:23]   ep   3/20 loss 0.7796 val-F1 0.3480
+[23:37:34]   ep   4/20 loss 0.5546 val-F1 0.4477
+[23:37:44]   ep   5/20 loss 0.4645 val-F1 0.4275
+[23:37:54]   ep   6/20 loss 0.3400 val-F1 0.4569
+[23:38:04]   ep   7/20 loss 0.2873 val-F1 0.3905
+[23:38:14]   ep   8/20 loss 0.1682 val-F1 0.4480
+[23:38:25]   ep   9/20 loss 0.2159 val-F1 0.4367
+[23:38:35]   ep  10/20 loss 0.0609 val-F1 0.4281
+[23:38:45]   ep  11/20 loss 0.1238 val-F1 0.4278
+[23:38:55]   ep  12/20 loss 0.1019 val-F1 0.4405
+[23:39:05]   ep  13/20 loss 0.0233 val-F1 0.4547
+[23:39:16]   ep  14/20 loss 0.0174 val-F1 0.4284
+[23:39:26]   ep  15/20 loss 0.0502 val-F1 0.4502
+[23:39:36]   ep  16/20 loss 0.0264 val-F1 0.4363
+[23:39:46]   ep  17/20 loss 0.0142 val-F1 0.4375
+[23:39:56]   ep  18/20 loss 0.0355 val-F1 0.4374
+[23:40:06]   ep  19/20 loss 0.0114 val-F1 0.4351
+[23:40:16]   ep  20/20 loss 0.0144 val-F1 0.4414
+[23:40:18]   TEST macro-F1 0.4917 | acc 0.8093 | bal-acc 0.5430
+[23:40:18]   finished in 3m26s; ~55m39s left in this plan (12 runs)
+[23:40:18] [29/40] gfsl :: ce-finetune-K5 :: group fold 3
+[23:40:19]   train=3259 val=416 test=1177 epochs=20 steps/epoch=101
+[23:40:30]   ep   1/20 loss 1.5772 val-F1 0.2610
+[23:40:42]   ep   2/20 loss 0.9031 val-F1 0.3666
+[23:40:54]   ep   3/20 loss 0.8450 val-F1 0.3242
+[23:41:06]   ep   4/20 loss 0.4031 val-F1 0.3427
+[23:41:17]   ep   5/20 loss 0.3933 val-F1 0.3482
+[23:41:29]   ep   6/20 loss 0.4409 val-F1 0.3093
+[23:41:42]   ep   7/20 loss 0.3420 val-F1 0.3422
+[23:41:54]   ep   8/20 loss 0.3576 val-F1 0.3325
+[23:42:07]   ep   9/20 loss 0.1014 val-F1 0.3530
+[23:42:20]   ep  10/20 loss 0.2126 val-F1 0.3611
+[23:42:32]   ep  11/20 loss 0.1442 val-F1 0.4555
+[23:42:44]   ep  12/20 loss 0.1230 val-F1 0.3792
+[23:42:56]   ep  13/20 loss 0.0787 val-F1 0.3455
+[23:43:08]   ep  14/20 loss 0.0307 val-F1 0.3603
+[23:43:20]   ep  15/20 loss 0.0467 val-F1 0.3836
+[23:43:32]   ep  16/20 loss 0.0232 val-F1 0.3729
+[23:43:45]   ep  17/20 loss 0.0151 val-F1 0.3794
+[23:43:57]   ep  18/20 loss 0.0193 val-F1 0.3637
+[23:44:09]   ep  19/20 loss 0.0276 val-F1 0.3810
+[23:44:21]   ep  20/20 loss 0.0197 val-F1 0.3794
+[23:44:23]   TEST macro-F1 0.4011 | acc 0.6856 | bal-acc 0.4622
+[23:44:23]   finished in 4m04s; ~50m45s left in this plan (11 runs)
+[23:44:23] [30/40] gfsl :: ce-finetune-K5 :: group fold 4
+[23:44:23]   train=3129 val=952 test=756 epochs=20 steps/epoch=97
+[23:44:36]   ep   1/20 loss 1.6630 val-F1 0.4456
+[23:44:48]   ep   2/20 loss 0.9069 val-F1 0.4370
+[23:45:01]   ep   3/20 loss 0.5956 val-F1 0.2848
+[23:45:13]   ep   4/20 loss 0.4959 val-F1 0.3720
+[23:45:25]   ep   5/20 loss 0.3052 val-F1 0.4677
+[23:45:38]   ep   6/20 loss 0.4452 val-F1 0.3389
+[23:45:50]   ep   7/20 loss 0.2436 val-F1 0.4194
+[23:46:03]   ep   8/20 loss 0.1548 val-F1 0.4224
+[23:46:15]   ep   9/20 loss 0.2653 val-F1 0.4283
+[23:46:28]   ep  10/20 loss 0.1204 val-F1 0.3878
+[23:46:40]   ep  11/20 loss 0.0567 val-F1 0.4143
+[23:46:52]   ep  12/20 loss 0.0394 val-F1 0.4133
+[23:47:05]   ep  13/20 loss 0.0322 val-F1 0.4325
+[23:47:17]   ep  14/20 loss 0.0512 val-F1 0.4463
+[23:47:29]   ep  15/20 loss 0.0359 val-F1 0.4383
+[23:47:42]   ep  16/20 loss 0.0789 val-F1 0.4381
+[23:47:54]   ep  17/20 loss 0.0159 val-F1 0.4231
+[23:48:06]   ep  18/20 loss 0.0276 val-F1 0.4263
+[23:48:19]   ep  19/20 loss 0.0222 val-F1 0.4106
+[23:48:31]   ep  20/20 loss 0.0161 val-F1 0.4075
+[23:48:32]   TEST macro-F1 0.4309 | acc 0.8042 | bal-acc 0.4469
+[23:48:32]   finished in 4m09s; ~45m57s left in this plan (10 runs)
+[23:48:32] [31/40] gfsl :: frozen-nc :: group fold 0
+[23:48:38]   frozen-nc: full macro-F1 0.2980 | GFSL K=5 macro-F1 0.2900
+[23:48:38]   finished in 0m06s; ~39m44s left in this plan (9 runs)
+[23:48:38] [32/40] gfsl :: frozen-nc :: group fold 1
+[23:48:43]   frozen-nc: full macro-F1 0.3014 | GFSL K=5 macro-F1 0.2529
+[23:48:43]   finished in 0m05s; ~33m59s left in this plan (8 runs)
+[23:48:43] [33/40] gfsl :: frozen-nc :: group fold 2
+[23:48:48]   frozen-nc: full macro-F1 0.3521 | GFSL K=5 macro-F1 0.3376
+[23:48:48]   finished in 0m06s; ~28m39s left in this plan (7 runs)
+[23:48:48] [34/40] gfsl :: frozen-nc :: group fold 3
+[23:48:55]   frozen-nc: full macro-F1 0.3043 | GFSL K=5 macro-F1 0.2350
+[23:48:55]   finished in 0m07s; ~23m43s left in this plan (6 runs)
+[23:48:55] [35/40] gfsl :: frozen-nc :: group fold 4
+[23:49:01]   frozen-nc: full macro-F1 0.1819 | GFSL K=5 macro-F1 0.2949
+[23:49:01]   finished in 0m06s; ~19m06s left in this plan (5 runs)
+[23:49:01] [36/40] gfsl :: frozen-lr :: group fold 0
+[23:53:25]   frozen-lr: full macro-F1 0.3477 | GFSL K=5 macro-F1 0.2910
+[23:53:25]   finished in 4m24s; ~15m21s left in this plan (4 runs)
+[23:53:25] [37/40] gfsl :: frozen-lr :: group fold 1
+[23:57:33]   frozen-lr: full macro-F1 0.3408 | GFSL K=5 macro-F1 0.2959
+[23:57:33]   finished in 4m09s; ~11m33s left in this plan (3 runs)
+[23:57:33] [38/40] gfsl :: frozen-lr :: group fold 2
+[00:01:17]   frozen-lr: full macro-F1 0.3807 | GFSL K=5 macro-F1 0.3848
+[00:01:17]   finished in 3m44s; ~7m41s left in this plan (2 runs)
+[00:01:17] [39/40] gfsl :: frozen-lr :: group fold 3
+[00:05:10]   frozen-lr: full macro-F1 0.3069 | GFSL K=5 macro-F1 0.2632
+[00:05:10]   finished in 3m53s; ~3m51s left in this plan (1 runs)
+[00:05:10] [40/40] gfsl :: frozen-lr :: group fold 4
+[00:08:59]   frozen-lr: full macro-F1 0.3245 | GFSL K=5 macro-F1 0.3937
+[00:08:59]   finished in 3m48s; ~0m00s left in this plan (0 runs)
+[00:08:59] Plan 'gfsl' finished: 40 run, 0 already done, 0 failed.
+[00:08:59] done in 2h10m43s
+
+===== 2026-10-18 09:20:03 /usr/bin/python3 -m railfsl plan gfsl --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[09:20:05] railfsl 1.2.2 plan | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:20:05] Plan 'gfsl': 40 runs | SupCon lam=0.1 tau=0.1 [validation (chosen_hparams.json)]
+[09:20:05] Plan 'gfsl' finished: 0 run, 40 already done, 0 failed.
+[09:20:05] done in 0m00s

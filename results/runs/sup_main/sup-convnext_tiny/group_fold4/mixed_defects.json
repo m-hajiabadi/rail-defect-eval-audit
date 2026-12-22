@@ -1,0 +1,11 @@
+{
+  "left_right": {
+    "top1_is_one_of_the_two": 0.81,
+    "top2_contains_both": 0.45166666666666666
+  },
+  "top_bottom": {
+    "top1_is_one_of_the_two": 0.8333333333333334,
+    "top2_contains_both": 0.535
+  },
+  "n_pairs": 600
+}

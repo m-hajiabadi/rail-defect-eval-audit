@@ -1,0 +1,14 @@
+{
+  "cfg": {
+    "kind": "yolo",
+    "weights": "yolov8s-cls.pt",
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 2,
+  "plan": "yolo"
+}

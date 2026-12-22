@@ -1,0 +1,15 @@
+{
+  "cfg": {
+    "kind": "frozen",
+    "method": "lr",
+    "fewshot": false,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "random",
+  "fold": 1,
+  "plan": "leakage"
+}

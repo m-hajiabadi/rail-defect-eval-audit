@@ -1,0 +1,16 @@
+{
+  "cfg": {
+    "kind": "proto",
+    "lam": 0.1,
+    "tau": 0.1,
+    "mode": "full",
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "random",
+  "fold": 4,
+  "plan": "leakage"
+}

@@ -1,0 +1,4 @@
+Protocol,Test images with a near-duplicate in train/val,Test images with a same-video frame ≤10 frames away in train/val,Test images with a same-video frame ≤12 frames away in train/val,Test images with a same-video frame ≤30 frames away in train/val,Test images with a same-video frame ≤100 frames away in train/val,Median nearest pHash distance (test→train)
+group,0.0,0.0,0.0,0.19891327710074738,0.6924013002735524,10.4
+random,0.9982535572024522,0.9976715979396007,0.9982535572024522,0.9982535572024522,0.9994180407371485,10.0
+video,0.0,0.0,0.0,0.0,0.009407973387390198,11.666666666666666

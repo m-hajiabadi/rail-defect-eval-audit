@@ -1,0 +1,1293 @@
+{
+  "env": {
+    "python": "3.13.15",
+    "platform": "Linux-6.18.48+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "cpu_count": 4,
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "gpu": "Tesla T4",
+    "sklearn": "1.6.1"
+  },
+  "classes": [
+    "Cracks",
+    "Flakings",
+    "Grooves",
+    "Joints",
+    "Shellings",
+    "Spallings",
+    "Squats"
+  ],
+  "counts": {
+    "Cracks": 40,
+    "Flakings": 2829,
+    "Grooves": 8,
+    "Joints": 11,
+    "Shellings": 130,
+    "Spallings": 291,
+    "Squats": 1844
+  },
+  "novel": [
+    "Joints",
+    "Shellings",
+    "Spallings"
+  ],
+  "audit": {
+    "n_groups": 255,
+    "sequence_test": {
+      "n_adjacent_pairs": 4734,
+      "seq_gap": 3,
+      "fraction_overlapping": 0.6977186311787072,
+      "median_peak": 0.09921891987323761,
+      "p_value_vs_random": 0.0
+    },
+    "deep_duplicates": {
+      "used": true,
+      "n_candidates": 8056
+    },
+    "label_conflict_groups": 34,
+    "image_size_summary": {
+      "width_median": 1280.0,
+      "height_median": 720.0,
+      "unique_sizes": 1
+    },
+    "temporal_grouping": {
+      "parsed_fraction": 1.0,
+      "gap_frames": 12,
+      "gap_choice": "camera-motion estimate: no shared rail beyond ~12 frames",
+      "used": true,
+      "n_groups_image_comparison_only": 1814,
+      "overlap_vs_gap": [
+        {
+          "gap": 1,
+          "n_pairs": 1500,
+          "frac_overlap": 0.708,
+          "median_peak": 0.09948018193244934
+        },
+        {
+          "gap": 2,
+          "n_pairs": 1500,
+          "frac_overlap": 0.14933333333333335,
+          "median_peak": 0.0485454685986042
+        },
+        {
+          "gap": 3,
+          "n_pairs": 1500,
+          "frac_overlap": 0.027333333333333334,
+          "median_peak": 0.036986127495765686
+        },
+        {
+          "gap": 5,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03411668539047241
+        },
+        {
+          "gap": 10,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03347014635801315
+        },
+        {
+          "gap": 15,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.033582285046577454
+        },
+        {
+          "gap": 20,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03352706879377365
+        },
+        {
+          "gap": 30,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03328518196940422
+        },
+        {
+          "gap": 50,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03313075006008148
+        },
+        {
+          "gap": 75,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03330210596323013
+        },
+        {
+          "gap": 100,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.033281028270721436
+        },
+        {
+          "gap": 150,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03325624018907547
+        },
+        {
+          "gap": 200,
+          "n_pairs": 1500,
+          "frac_overlap": 0.0,
+          "median_peak": 0.03331737965345383
+        }
+      ],
+      "random_same_class_overlap_rate": 0.0008,
+      "camera_motion": {
+        "n_pairs": 1754,
+        "median_shift_fraction_per_frame": 0.0859375,
+        "direction": "vertical",
+        "zero_overlap_gap": 11.636363636363637,
+        "share_of_pairs_not_moving": 0.0
+      },
+      "unparsed_files": [],
+      "n_videos": 6,
+      "n_links": 4896,
+      "cross_class_links": 80
+    },
+    "train_only_classes": [
+      "Cracks",
+      "Grooves"
+    ],
+    "evaluable_classes": [
+      "Flakings",
+      "Joints",
+      "Shellings",
+      "Spallings",
+      "Squats"
+    ],
+    "locations_per_class": {
+      "Cracks": 1,
+      "Flakings": 58,
+      "Grooves": 1,
+      "Joints": 2,
+      "Shellings": 22,
+      "Spallings": 26,
+      "Squats": 184
+    },
+    "videos_per_class": {
+      "Cracks": 1,
+      "Flakings": 6,
+      "Grooves": 1,
+      "Joints": 2,
+      "Shellings": 4,
+      "Spallings": 6,
+      "Squats": 6
+    },
+    "videos": [
+      "1.MOV_20201221091849",
+      "3.MOV_20201221130147",
+      "4.MOV_20201222164809",
+      "5.MOV_20201223130541",
+      "6.MOV_20201227192101",
+      "7.MOV_20201228114152"
+    ]
+  },
+  "leakage": [
+    {
+      "Model": "ResNet-50 (CE)",
+      "Macro-F1 (random, all classes)": 0.9604611293594775,
+      "Macro-F1 (random)": 0.9668678033254908,
+      "Accuracy (random)": 0.9733594515181195,
+      "Macro-F1 (group)": 0.4014597073768991,
+      "Accuracy (group)": 0.7088806116447756,
+      "\u0394 Macro-F1 (random \u2212 group)": 0.5654080959485916
+    },
+    {
+      "Model": "Ours: ProtoNet + SupCon",
+      "Macro-F1 (random, all classes)": 0.950341771278106,
+      "Macro-F1 (random)": 0.9603911141941314,
+      "Accuracy (random)": 0.9666993143976493,
+      "Macro-F1 (group)": 0.45530366680575807,
+      "Accuracy (group)": 0.8235640070574397,
+      "\u0394 Macro-F1 (random \u2212 group)": 0.5050874473883733
+    },
+    {
+      "Model": "ImageNet features + LogReg",
+      "Macro-F1 (random, all classes)": 0.4050997105793906,
+      "Macro-F1 (random)": 0.4482541458947381,
+      "Accuracy (random)": 0.551028403525955,
+      "Macro-F1 (group)": 0.30002326043466043,
+      "Accuracy (group)": 0.47245638110174476,
+      "\u0394 Macro-F1 (random \u2212 group)": 0.14823088546007768
+    }
+  ],
+  "leakage_audit": [
+    {
+      "Protocol": "group",
+      "Test images with a near-duplicate in train/val": 0.0,
+      "Test images with a same-video frame \u226410 frames away in train/val": 0.0,
+      "Test images with a same-video frame \u226412 frames away in train/val": 0.0,
+      "Test images with a same-video frame \u226430 frames away in train/val": 0.19891327710074738,
+      "Test images with a same-video frame \u2264100 frames away in train/val": 0.6924013002735524,
+      "Median nearest pHash distance (test\u2192train)": 10.4
+    },
+    {
+      "Protocol": "random",
+      "Test images with a near-duplicate in train/val": 0.9982535572024522,
+      "Test images with a same-video frame \u226410 frames away in train/val": 0.9976715979396007,
+      "Test images with a same-video frame \u226412 frames away in train/val": 0.9982535572024522,
+      "Test images with a same-video frame \u226430 frames away in train/val": 0.9982535572024522,
+      "Test images with a same-video frame \u2264100 frames away in train/val": 0.9994180407371485,
+      "Median nearest pHash distance (test\u2192train)": 10.0
+    },
+    {
+      "Protocol": "video",
+      "Test images with a near-duplicate in train/val": 0.0,
+      "Test images with a same-video frame \u226410 frames away in train/val": 0.0,
+      "Test images with a same-video frame \u226412 frames away in train/val": 0.0,
+      "Test images with a same-video frame \u226430 frames away in train/val": 0.0,
+      "Test images with a same-video frame \u2264100 frames away in train/val": 0.009407973387390198,
+      "Median nearest pHash distance (test\u2192train)": 11.666666666666666
+    }
+  ],
+  "main": [
+    {
+      "Model": "VGG-19",
+      "Macro-F1": 0.4396850209271748,
+      "Macro-F1 95% CI": "[0.391, 0.581]",
+      "Balanced acc.": 0.4738426025408035,
+      "Accuracy": 0.7690648892374045
+    },
+    {
+      "Model": "ResNet-50",
+      "Macro-F1": 0.4014597073768991,
+      "Macro-F1 95% CI": "[0.350, 0.532]",
+      "Balanced acc.": 0.43807950135176554,
+      "Accuracy": 0.7088806116447756
+    },
+    {
+      "Model": "DenseNet-121",
+      "Macro-F1": 0.45331989091253266,
+      "Macro-F1 95% CI": "[0.406, 0.607]",
+      "Balanced acc.": 0.4761075330214112,
+      "Accuracy": 0.7953342481866301
+    },
+    {
+      "Model": "EfficientNet-B4",
+      "Macro-F1": 0.4033091809197272,
+      "Macro-F1 95% CI": "[0.368, 0.525]",
+      "Balanced acc.": 0.43797003876112317,
+      "Accuracy": 0.7122132915114684
+    },
+    {
+      "Model": "MobileNetV3-L",
+      "Macro-F1": 0.3865108008119318,
+      "Macro-F1 95% CI": "[0.348, 0.508]",
+      "Balanced acc.": 0.41651628065158625,
+      "Accuracy": 0.714957851401686
+    },
+    {
+      "Model": "ConvNeXt-T",
+      "Macro-F1": 0.49070273925430685,
+      "Macro-F1 95% CI": "[0.443, 0.638]",
+      "Balanced acc.": 0.487368098065773,
+      "Accuracy": 0.8161144873554205
+    },
+    {
+      "Model": "Swin-T",
+      "Macro-F1": 0.4721577018663913,
+      "Macro-F1 95% CI": "[0.423, 0.621]",
+      "Balanced acc.": 0.4750276559969439,
+      "Accuracy": 0.8055283277788668
+    },
+    {
+      "Model": "YOLOv8s-cls",
+      "Macro-F1": 0.45188004525027126,
+      "Macro-F1 95% CI": "[0.409, 0.591]",
+      "Balanced acc.": 0.4425203175562622,
+      "Accuracy": 0.8512056459517742
+    },
+    {
+      "Model": "YOLO11s-cls",
+      "Macro-F1": 0.4802807359041953,
+      "Macro-F1 95% CI": "[0.427, 0.633]",
+      "Balanced acc.": 0.4667974896905923,
+      "Accuracy": 0.8482650460693981
+    },
+    {
+      "Model": "ImageNet features + NC",
+      "Macro-F1": 0.25558542391075884,
+      "Macro-F1 95% CI": "[0.198, 0.343]",
+      "Balanced acc.": 0.3098927712088801,
+      "Accuracy": 0.3846304646147814
+    },
+    {
+      "Model": "ImageNet features + LogReg",
+      "Macro-F1": 0.30002326043466043,
+      "Macro-F1 95% CI": "[0.249, 0.400]",
+      "Balanced acc.": 0.37321463955512696,
+      "Accuracy": 0.47245638110174476
+    },
+    {
+      "Model": "ProtoNet (\u03bb=0)",
+      "Macro-F1": 0.4310042782374894,
+      "Macro-F1 95% CI": "[0.384, 0.561]",
+      "Balanced acc.": 0.42046869068967574,
+      "Accuracy": 0.7869045285238189
+    },
+    {
+      "Model": "Ours: ProtoNet + SupCon",
+      "Macro-F1": 0.45530366680575807,
+      "Macro-F1 95% CI": "[0.414, 0.596]",
+      "Balanced acc.": 0.4425049121186042,
+      "Accuracy": 0.8235640070574397
+    }
+  ],
+  "lovo": [
+    {
+      "Model": "ResNet-50 (CE)",
+      "Videos held out": 6,
+      "Macro-F1 (pooled)": 0.2841163343094344,
+      "95% CI": "[0.238, 0.386]",
+      "Balanced acc.": 0.32800400140420694,
+      "Accuracy": 0.47245638110174476,
+      "Macro-F1 (5-fold group split)": 0.4014597073768991,
+      "F1 1.MOV": 0.20075020827662432,
+      "F1 3.MOV": 0.4476363726363726,
+      "F1 4.MOV": 0.6443997317236754,
+      "F1 5.MOV": 0.32095313759041766,
+      "F1 6.MOV": 0.6183347273571796,
+      "F1 7.MOV": 0.06091351897803511
+    },
+    {
+      "Model": "Ours: ProtoNet + SupCon",
+      "Videos held out": 6,
+      "Macro-F1 (pooled)": 0.3127273232484117,
+      "95% CI": "[0.276, 0.413]",
+      "Balanced acc.": 0.3058698224594448,
+      "Accuracy": 0.5994902960203882,
+      "Macro-F1 (5-fold group split)": 0.45530366680575807,
+      "F1 1.MOV": 0.29269718522316523,
+      "F1 3.MOV": 0.428163392584645,
+      "F1 4.MOV": 0.5181146234099337,
+      "F1 5.MOV": 0.31810773409954385,
+      "F1 6.MOV": 0.5181765057621223,
+      "F1 7.MOV": 0.08055422838031534
+    },
+    {
+      "Model": "ImageNet features + LogReg",
+      "Videos held out": 6,
+      "Macro-F1 (pooled)": 0.18624419437444598,
+      "95% CI": "[0.156, 0.255]",
+      "Balanced acc.": 0.22862329401433118,
+      "Accuracy": 0.30562634777494607,
+      "Macro-F1 (5-fold group split)": 0.30002326043466043,
+      "F1 1.MOV": 0.14641781346238253,
+      "F1 3.MOV": 0.22146113235406786,
+      "F1 4.MOV": 0.1319268635724332,
+      "F1 5.MOV": 0.17691508974593503,
+      "F1 6.MOV": 0.3758031532422983,
+      "F1 7.MOV": 0.013872832369942195
+    }
+  ],
+  "gfsl": [
+    {
+      "Method": "ImageNet features + NC",
+      "Folds": 5,
+      "K=1 Macro-F1": "0.280 \u00b1 0.052",
+      "K=1 Novel recall": "0.024 \u00b1 0.012",
+      "K=1 H": "0.042 \u00b1 0.019",
+      "K=3 Macro-F1": "0.280 \u00b1 0.042",
+      "K=3 Novel recall": "0.049 \u00b1 0.026",
+      "K=3 H": "0.083 \u00b1 0.041",
+      "K=5 Macro-F1": "0.282 \u00b1 0.036",
+      "K=5 Novel recall": "0.105 \u00b1 0.037",
+      "K=5 H": "0.159 \u00b1 0.043"
+    },
+    {
+      "Method": "ImageNet features + LogReg",
+      "Folds": 5,
+      "K=1 Macro-F1": "0.305 \u00b1 0.047",
+      "K=1 Novel recall": "0.006 \u00b1 0.004",
+      "K=1 H": "0.012 \u00b1 0.008",
+      "K=3 Macro-F1": "0.320 \u00b1 0.051",
+      "K=3 Novel recall": "0.043 \u00b1 0.021",
+      "K=3 H": "0.076 \u00b1 0.037",
+      "K=5 Macro-F1": "0.326 \u00b1 0.053",
+      "K=5 Novel recall": "0.086 \u00b1 0.034",
+      "K=5 H": "0.140 \u00b1 0.055"
+    },
+    {
+      "Method": "CE on base classes + NC",
+      "Folds": 5,
+      "K=1 Macro-F1": "0.425 \u00b1 0.020",
+      "K=1 Novel recall": "0.137 \u00b1 0.063",
+      "K=1 H": "0.213 \u00b1 0.095",
+      "K=3 Macro-F1": "0.419 \u00b1 0.022",
+      "K=3 Novel recall": "0.224 \u00b1 0.076",
+      "K=3 H": "0.320 \u00b1 0.086",
+      "K=5 Macro-F1": "0.424 \u00b1 0.020",
+      "K=5 Novel recall": "0.239 \u00b1 0.048",
+      "K=5 H": "0.341 \u00b1 0.048"
+    },
+    {
+      "Method": "CE fine-tuning (base + K novel shots)",
+      "Folds": 5,
+      "K=1 Macro-F1": "0.423 \u00b1 0.069",
+      "K=1 Novel recall": "0.031 \u00b1 0.062",
+      "K=1 H": "0.053 \u00b1 0.106",
+      "K=3 Macro-F1": "0.398 \u00b1 0.035",
+      "K=3 Novel recall": "0.002 \u00b1 0.005",
+      "K=3 H": "0.005 \u00b1 0.009",
+      "K=5 Macro-F1": "0.406 \u00b1 0.053",
+      "K=5 Novel recall": "0.070 \u00b1 0.091",
+      "K=5 H": "0.115 \u00b1 0.147"
+    },
+    {
+      "Method": "ProtoNet (\u03bb=0)",
+      "Folds": 5,
+      "K=1 Macro-F1": "0.370 \u00b1 0.036",
+      "K=1 Novel recall": "0.210 \u00b1 0.026",
+      "K=1 H": "0.294 \u00b1 0.027",
+      "K=3 Macro-F1": "0.397 \u00b1 0.044",
+      "K=3 Novel recall": "0.241 \u00b1 0.055",
+      "K=3 H": "0.336 \u00b1 0.064",
+      "K=5 Macro-F1": "0.397 \u00b1 0.038",
+      "K=5 Novel recall": "0.229 \u00b1 0.075",
+      "K=5 H": "0.326 \u00b1 0.088"
+    },
+    {
+      "Method": "Ours: ProtoNet + SupCon",
+      "Folds": 5,
+      "K=1 Macro-F1": "0.374 \u00b1 0.034",
+      "K=1 Novel recall": "0.169 \u00b1 0.027",
+      "K=1 H": "0.245 \u00b1 0.017",
+      "K=3 Macro-F1": "0.393 \u00b1 0.032",
+      "K=3 Novel recall": "0.184 \u00b1 0.041",
+      "K=3 H": "0.276 \u00b1 0.039",
+      "K=5 Macro-F1": "0.397 \u00b1 0.023",
+      "K=5 Novel recall": "0.171 \u00b1 0.044",
+      "K=5 H": "0.265 \u00b1 0.050"
+    }
+  ],
+  "episodes": [
+    {
+      "Method": "ImageNet features + NC",
+      "1-shot acc.": "0.376 \u00b1 0.009",
+      "1-shot group fallback": 0.0,
+      "3-shot acc.": "0.397 \u00b1 0.009",
+      "3-shot group fallback": 0.0,
+      "5-shot acc.": "0.404 \u00b1 0.008",
+      "5-shot group fallback": 0.0
+    },
+    {
+      "Method": "ImageNet features + LogReg",
+      "1-shot acc.": "0.380 \u00b1 0.009",
+      "1-shot group fallback": 0.0,
+      "3-shot acc.": "0.398 \u00b1 0.009",
+      "3-shot group fallback": 0.0,
+      "5-shot acc.": "0.406 \u00b1 0.009",
+      "5-shot group fallback": 0.0
+    },
+    {
+      "Method": "CE on base classes + NC",
+      "1-shot acc.": "0.430 \u00b1 0.009",
+      "1-shot group fallback": 0.0,
+      "3-shot acc.": "0.435 \u00b1 0.009",
+      "3-shot group fallback": 0.0,
+      "5-shot acc.": "0.433 \u00b1 0.009",
+      "5-shot group fallback": 0.0
+    },
+    {
+      "Method": "ProtoNet (\u03bb=0)",
+      "1-shot acc.": "0.437 \u00b1 0.009",
+      "1-shot group fallback": 0.0,
+      "3-shot acc.": "0.443 \u00b1 0.009",
+      "3-shot group fallback": 0.0,
+      "5-shot acc.": "0.442 \u00b1 0.008",
+      "5-shot group fallback": 0.0
+    },
+    {
+      "Method": "Ours: ProtoNet + SupCon",
+      "1-shot acc.": "0.397 \u00b1 0.009",
+      "1-shot group fallback": 0.0,
+      "3-shot acc.": "0.398 \u00b1 0.008",
+      "3-shot group fallback": 0.0,
+      "5-shot acc.": "0.405 \u00b1 0.008",
+      "5-shot group fallback": 0.0
+    }
+  ],
+  "chosen_hparams": {
+    "lam": 0.1,
+    "tau": 0.1,
+    "criterion": "mean validation GFSL macro-F1 (K=5), folds 0-2",
+    "table": [
+      {
+        "lam": 0.0,
+        "tau": 0.1,
+        "n_folds": 3,
+        "val_macro_f1": 0.4034233225849693,
+        "val_H": 0.3307557572495057
+      },
+      {
+        "lam": 0.1,
+        "tau": 0.1,
+        "n_folds": 3,
+        "val_macro_f1": 0.43875451556588857,
+        "val_H": 0.252298993212745
+      },
+      {
+        "lam": 0.5,
+        "tau": 0.1,
+        "n_folds": 3,
+        "val_macro_f1": 0.40163206867692103,
+        "val_H": 0.29248200977591515
+      },
+      {
+        "lam": 1.0,
+        "tau": 0.1,
+        "n_folds": 3,
+        "val_macro_f1": 0.40499171778656035,
+        "val_H": 0.27970592986922443
+      },
+      {
+        "lam": 0.1,
+        "tau": 0.3,
+        "n_folds": 3,
+        "val_macro_f1": 0.39460911308258173,
+        "val_H": 0.20171738464956937
+      },
+      {
+        "lam": 0.5,
+        "tau": 0.3,
+        "n_folds": 3,
+        "val_macro_f1": 0.38004038799770923,
+        "val_H": 0.22353171273710606
+      },
+      {
+        "lam": 1.0,
+        "tau": 0.3,
+        "n_folds": 3,
+        "val_macro_f1": 0.3803061944399275,
+        "val_H": 0.1996126220319773
+      }
+    ],
+    "protonet_val_macro_f1": 0.4034233225849693,
+    "supcon_helps_on_validation": true
+  },
+  "tune": [
+    {
+      "\u03bb": 0.0,
+      "\u03c4": "\u2013",
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.4034233225849693,
+      "Test GFSL macro-F1 (K=5)": 0.3787246760135123,
+      "Test H": 0.3410808958906261,
+      "Test 5-shot episode acc.": 0.4717476190476191
+    },
+    {
+      "\u03bb": 0.1,
+      "\u03c4": 0.1,
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.43875451556588857,
+      "Test GFSL macro-F1 (K=5)": 0.3823255378586387,
+      "Test H": 0.2691461779517016,
+      "Test 5-shot episode acc.": 0.3943301587301587
+    },
+    {
+      "\u03bb": 0.5,
+      "\u03c4": 0.1,
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.40163206867692103,
+      "Test GFSL macro-F1 (K=5)": 0.3775489251380259,
+      "Test H": 0.22754701011279785,
+      "Test 5-shot episode acc.": 0.4047650793650794
+    },
+    {
+      "\u03bb": 1.0,
+      "\u03c4": 0.1,
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.40499171778656035,
+      "Test GFSL macro-F1 (K=5)": 0.36392888264791473,
+      "Test H": 0.37488064391334003,
+      "Test 5-shot episode acc.": 0.487136507936508
+    },
+    {
+      "\u03bb": 0.1,
+      "\u03c4": 0.3,
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.39460911308258173,
+      "Test GFSL macro-F1 (K=5)": 0.35584706473579186,
+      "Test H": 0.18366206744949798,
+      "Test 5-shot episode acc.": 0.3813555555555556
+    },
+    {
+      "\u03bb": 0.5,
+      "\u03c4": 0.3,
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.38004038799770923,
+      "Test GFSL macro-F1 (K=5)": 0.3618051767645057,
+      "Test H": 0.2558526681974474,
+      "Test 5-shot episode acc.": 0.37817460317460316
+    },
+    {
+      "\u03bb": 1.0,
+      "\u03c4": 0.3,
+      "Folds": 3,
+      "Val GFSL macro-F1 (selection)": 0.3803061944399275,
+      "Test GFSL macro-F1 (K=5)": 0.37893518822733147,
+      "Test H": 0.2811554538916496,
+      "Test 5-shot episode acc.": 0.36538095238095236
+    }
+  ],
+  "ablation": [
+    {
+      "Variant": "Ours (full model)",
+      "GFSL macro-F1 (K=5)": 0.3823255378586387,
+      "H (base/novel)": 0.2691461779517016,
+      "Novel recall": 0.17107926025922313,
+      "5-shot episode acc.": 0.3943301587301587,
+      "\u0394 macro-F1 vs Ours": 0.0
+    },
+    {
+      "Variant": "backbone-resnet18",
+      "GFSL macro-F1 (K=5)": 0.3651658393251848,
+      "H (base/novel)": 0.27601752900682763,
+      "Novel recall": 0.18324486355966707,
+      "5-shot episode acc.": 0.4392904761904761,
+      "\u0394 macro-F1 vs Ours": -0.017159698533453893
+    },
+    {
+      "Variant": "backbone-densenet121",
+      "GFSL macro-F1 (K=5)": 0.37979962438126025,
+      "H (base/novel)": 0.2744687698930546,
+      "Novel recall": 0.1792344291957484,
+      "5-shot episode acc.": 0.4192952380952381,
+      "\u0394 macro-F1 vs Ours": -0.002525913477378461
+    },
+    {
+      "Variant": "backbone-convnext_tiny",
+      "GFSL macro-F1 (K=5)": 0.40006712945249906,
+      "H (base/novel)": 0.24767895610794302,
+      "Novel recall": 0.15140716715688277,
+      "5-shot episode acc.": 0.3672809523809524,
+      "\u0394 macro-F1 vs Ours": 0.01774159159386035
+    },
+    {
+      "Variant": "metric-cosine",
+      "GFSL macro-F1 (K=5)": 0.39906575259400806,
+      "H (base/novel)": 0.318523063973827,
+      "Novel recall": 0.2126849280947226,
+      "5-shot episode acc.": 0.44580634920634915,
+      "\u0394 macro-F1 vs Ours": 0.016740214735369352
+    },
+    {
+      "Variant": "no-pretraining",
+      "GFSL macro-F1 (K=5)": 0.1891020951016923,
+      "H (base/novel)": 0.1403736904186493,
+      "Novel recall": 0.1219889327380231,
+      "5-shot episode acc.": 0.3422476190476191,
+      "\u0394 macro-F1 vs Ours": -0.19322344275694642
+    },
+    {
+      "Variant": "aug-none",
+      "GFSL macro-F1 (K=5)": 0.373362339605319,
+      "H (base/novel)": 0.3035722751052671,
+      "Novel recall": 0.20732891713069698,
+      "5-shot episode acc.": 0.42342857142857143,
+      "\u0394 macro-F1 vs Ours": -0.008963198253319704
+    },
+    {
+      "Variant": "supcon-support-only",
+      "GFSL macro-F1 (K=5)": 0.39355438003182464,
+      "H (base/novel)": 0.3156432952294324,
+      "Novel recall": 0.20401263307915365,
+      "5-shot episode acc.": 0.4352238095238095,
+      "\u0394 macro-F1 vs Ours": 0.011228842173185927
+    },
+    {
+      "Variant": "supcon-only",
+      "GFSL macro-F1 (K=5)": 0.3467236477824292,
+      "H (base/novel)": 0.3321959148999018,
+      "Novel recall": 0.23663873150147718,
+      "5-shot episode acc.": 0.40247936507936505,
+      "\u0394 macro-F1 vs Ours": -0.03560189007620951
+    },
+    {
+      "Variant": "episodes-not-group-disjoint",
+      "GFSL macro-F1 (K=5)": 0.38521688401358983,
+      "H (base/novel)": 0.2835254338688621,
+      "Novel recall": 0.18403406867908648,
+      "5-shot episode acc.": 0.37389999999999995,
+      "\u0394 macro-F1 vs Ours": 0.0028913461549511243
+    },
+    {
+      "Variant": "no SupCon (\u03bb=0, plain ProtoNet)",
+      "GFSL macro-F1 (K=5)": 0.3787246760135123,
+      "H (base/novel)": 0.3410808958906261,
+      "Novel recall": 0.2356347850598841,
+      "5-shot episode acc.": 0.4717476190476191,
+      "\u0394 macro-F1 vs Ours": -0.003600861845126424
+    }
+  ],
+  "imbalance": [
+    {
+      "ResNet-50 training": "Class-weighted CE (main setting)",
+      "Folds": 3,
+      "Macro-F1": 0.4422203163216859,
+      "Balanced acc.": 0.4785563953493793,
+      "Recall Joints": 0.0,
+      "Recall Shellings": 0.5942028985507246,
+      "Recall Spallings": 0.055
+    },
+    {
+      "ResNet-50 training": "Unweighted CE",
+      "Folds": 3,
+      "Macro-F1": 0.45027702732834884,
+      "Balanced acc.": 0.43113968767207267,
+      "Recall Joints": 0.0,
+      "Recall Shellings": 0.14492753623188406,
+      "Recall Spallings": 0.195
+    },
+    {
+      "ResNet-50 training": "sqrt class weights",
+      "Folds": 3,
+      "Macro-F1": 0.5117453364876146,
+      "Balanced acc.": 0.48408415550315304,
+      "Recall Joints": 0.0,
+      "Recall Shellings": 0.391304347826087,
+      "Recall Spallings": 0.23
+    },
+    {
+      "ResNet-50 training": "Focal loss (\u03b3=2)",
+      "Folds": 3,
+      "Macro-F1": 0.45178859130176496,
+      "Balanced acc.": 0.44331581027017447,
+      "Recall Joints": 0.0,
+      "Recall Shellings": 0.34782608695652173,
+      "Recall Spallings": 0.075
+    },
+    {
+      "ResNet-50 training": "Class-balanced sampling",
+      "Folds": 3,
+      "Macro-F1": 0.5079543534474722,
+      "Balanced acc.": 0.511723444301349,
+      "Recall Joints": 0.0,
+      "Recall Shellings": 0.5942028985507246,
+      "Recall Spallings": 0.235
+    }
+  ],
+  "robustness": [
+    {
+      "Model": "ResNet-50 (CE)",
+      "Folds": 5,
+      "Clean": 0.46365391190137933,
+      "gaussian_noise": 0.22260371571251852,
+      "gaussian_blur": 0.39510377449086304,
+      "motion_blur_h": 0.3164755489352063,
+      "motion_blur_v": 0.33875730696702366,
+      "jpeg": 0.3621349916837181,
+      "low_resolution": 0.34700464621491794,
+      "darkness": 0.3425149588153096,
+      "low_contrast": 0.33946591355797917,
+      "glare": 0.4386355854185021,
+      "Mean corrupted": 0.34474404908844875,
+      "Relative robustness": 0.7435374537760331
+    },
+    {
+      "Model": "DenseNet-121 (CE)",
+      "Folds": 5,
+      "Clean": 0.5300587966439627,
+      "gaussian_noise": 0.2965294852466005,
+      "gaussian_blur": 0.42342860756942147,
+      "motion_blur_h": 0.3553170026389564,
+      "motion_blur_v": 0.3500502629927223,
+      "jpeg": 0.4288492333345416,
+      "low_resolution": 0.35786221591367384,
+      "darkness": 0.4603545684528858,
+      "low_contrast": 0.43313099264062177,
+      "glare": 0.5035573530021726,
+      "Mean corrupted": 0.4010088579768441,
+      "Relative robustness": 0.7565365588040591
+    },
+    {
+      "Model": "EfficientNet-B4 (CE)",
+      "Folds": 5,
+      "Clean": 0.46690734587831634,
+      "gaussian_noise": 0.15275658163609346,
+      "gaussian_blur": 0.3854120094158725,
+      "motion_blur_h": 0.3303232809753703,
+      "motion_blur_v": 0.34301751446021056,
+      "jpeg": 0.3301508547216946,
+      "low_resolution": 0.32915602890768364,
+      "darkness": 0.4236171753519412,
+      "low_contrast": 0.3965931905228323,
+      "glare": 0.4295213469733768,
+      "Mean corrupted": 0.3467275536627861,
+      "Relative robustness": 0.742604623216078
+    },
+    {
+      "Model": "ConvNeXt-T (CE)",
+      "Folds": 5,
+      "Clean": 0.5561651598882444,
+      "gaussian_noise": 0.4204326063520377,
+      "gaussian_blur": 0.4677080673306827,
+      "motion_blur_h": 0.3855598109389767,
+      "motion_blur_v": 0.36240648759574007,
+      "jpeg": 0.43534162964456985,
+      "low_resolution": 0.4087978122703532,
+      "darkness": 0.5350092735164967,
+      "low_contrast": 0.5222273474967228,
+      "glare": 0.5245241620305243,
+      "Mean corrupted": 0.4513341330195672,
+      "Relative robustness": 0.8115109783400637
+    },
+    {
+      "Model": "Swin-T (CE)",
+      "Folds": 5,
+      "Clean": 0.5353375806595959,
+      "gaussian_noise": 0.3755032351431472,
+      "gaussian_blur": 0.47053250242691524,
+      "motion_blur_h": 0.37955883838080473,
+      "motion_blur_v": 0.3902116787807798,
+      "jpeg": 0.4382620430791084,
+      "low_resolution": 0.4299986689554126,
+      "darkness": 0.4934234156578691,
+      "low_contrast": 0.509544969338175,
+      "glare": 0.5011149793938444,
+      "Mean corrupted": 0.4431278145728951,
+      "Relative robustness": 0.8277539828735953
+    },
+    {
+      "Model": "MobileNetV3-L (CE)",
+      "Folds": 5,
+      "Clean": 0.4275311739905492,
+      "gaussian_noise": 0.23125974830980228,
+      "gaussian_blur": 0.3700444582701436,
+      "motion_blur_h": 0.26208970747287064,
+      "motion_blur_v": 0.3162400504726259,
+      "jpeg": 0.3446496263976152,
+      "low_resolution": 0.3087309925420675,
+      "darkness": 0.3856458710793171,
+      "low_contrast": 0.33539810326302216,
+      "glare": 0.3980460684866489,
+      "Mean corrupted": 0.3280116251437904,
+      "Relative robustness": 0.767222708187921
+    },
+    {
+      "Model": "ProtoNet (\u03bb=0)",
+      "Folds": 5,
+      "Clean": 0.4909011391194567,
+      "gaussian_noise": 0.2572328132787395,
+      "gaussian_blur": 0.4123633421425389,
+      "motion_blur_h": 0.2881226184589931,
+      "motion_blur_v": 0.3663519805230934,
+      "jpeg": 0.41934310020707655,
+      "low_resolution": 0.358954933335464,
+      "darkness": 0.3555028293019669,
+      "low_contrast": 0.36682464952405786,
+      "glare": 0.4643526592439121,
+      "Mean corrupted": 0.36544988066842693,
+      "Relative robustness": 0.7444470007218658
+    },
+    {
+      "Model": "Ours",
+      "Folds": 5,
+      "Clean": 0.5125976500570892,
+      "gaussian_noise": 0.30433670942769486,
+      "gaussian_blur": 0.42945474402369055,
+      "motion_blur_h": 0.2910923319910433,
+      "motion_blur_v": 0.3363942864515873,
+      "jpeg": 0.43570184525976785,
+      "low_resolution": 0.3768570704942321,
+      "darkness": 0.3420898163352658,
+      "low_contrast": 0.34271830915389534,
+      "glare": 0.4770609306522666,
+      "Mean corrupted": 0.37063400486549375,
+      "Relative robustness": 0.7230505345161363
+    }
+  ],
+  "quality_thresholds": [
+    {
+      "Model": "ResNet-50 (CE)",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 1.5,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": "< level 1",
+      "low_resolution": 112,
+      "darkness": 0.8,
+      "low_contrast": 0.75,
+      "glare": 0.6
+    },
+    {
+      "Model": "DenseNet-121 (CE)",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 0.5,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": 50,
+      "low_resolution": "< level 1",
+      "darkness": 0.6,
+      "low_contrast": 0.5,
+      "glare": 0.6
+    },
+    {
+      "Model": "EfficientNet-B4 (CE)",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 1.0,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": "< level 1",
+      "low_resolution": "< level 1",
+      "darkness": 0.45,
+      "low_contrast": 0.5,
+      "glare": 0.4
+    },
+    {
+      "Model": "ConvNeXt-T (CE)",
+      "gaussian_noise": 0.02,
+      "gaussian_blur": 1.0,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": "< level 1",
+      "low_resolution": "< level 1",
+      "darkness": 0.3,
+      "low_contrast": 0.35,
+      "glare": 0.4
+    },
+    {
+      "Model": "Swin-T (CE)",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 1.0,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": 50,
+      "low_resolution": 112,
+      "darkness": 0.6,
+      "low_contrast": 0.35,
+      "glare": 0.4
+    },
+    {
+      "Model": "MobileNetV3-L (CE)",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 1.5,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": 50,
+      "low_resolution": 112,
+      "darkness": 0.45,
+      "low_contrast": 0.5,
+      "glare": 0.4
+    },
+    {
+      "Model": "ProtoNet (\u03bb=0)",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 1.0,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": 50,
+      "low_resolution": 112,
+      "darkness": 0.8,
+      "low_contrast": 0.75,
+      "glare": 0.4
+    },
+    {
+      "Model": "Ours",
+      "gaussian_noise": "< level 1",
+      "gaussian_blur": 1.0,
+      "motion_blur_h": 3,
+      "motion_blur_v": 3,
+      "jpeg": 50,
+      "low_resolution": "< level 1",
+      "darkness": 0.8,
+      "low_contrast": "< level 1",
+      "glare": 0.6
+    }
+  ],
+  "mixed_defects": [
+    {
+      "Model": "ResNet-50 (CE)",
+      "Folds": 5,
+      "left_right: top-1 is one of the two": 0.7973333333333332,
+      "left_right: top-2 contains both": 0.4496666666666667,
+      "top_bottom: top-1 is one of the two": 0.8163333333333334,
+      "top_bottom: top-2 contains both": 0.506
+    },
+    {
+      "Model": "DenseNet-121 (CE)",
+      "Folds": 5,
+      "left_right: top-1 is one of the two": 0.8630000000000001,
+      "left_right: top-2 contains both": 0.5043333333333334,
+      "top_bottom: top-1 is one of the two": 0.8843333333333334,
+      "top_bottom: top-2 contains both": 0.6086666666666666
+    },
+    {
+      "Model": "ConvNeXt-T (CE)",
+      "Folds": 5,
+      "left_right: top-1 is one of the two": 0.8793333333333333,
+      "left_right: top-2 contains both": 0.49733333333333335,
+      "top_bottom: top-1 is one of the two": 0.8776666666666667,
+      "top_bottom: top-2 contains both": 0.554
+    },
+    {
+      "Model": "ProtoNet (\u03bb=0)",
+      "Folds": 5,
+      "left_right: top-1 is one of the two": 0.8713333333333333,
+      "left_right: top-2 contains both": 0.5703333333333334,
+      "top_bottom: top-1 is one of the two": 0.8859999999999999,
+      "top_bottom: top-2 contains both": 0.6443333333333333
+    },
+    {
+      "Model": "Ours",
+      "Folds": 5,
+      "left_right: top-1 is one of the two": 0.8960000000000001,
+      "left_right: top-2 contains both": 0.6346666666666667,
+      "top_bottom: top-1 is one of the two": 0.9086666666666666,
+      "top_bottom: top-2 contains both": 0.688
+    }
+  ],
+  "xai": [
+    {
+      "Model": "CE ResNet-50",
+      "Saliency": "Grad-CAM",
+      "Deletion AUC \u2193": 0.2771042287349701,
+      "Insertion AUC \u2191": 0.7715278267860413,
+      "Sanity \u03c1 (randomised) \u2193": 0.2559652584110716
+    },
+    {
+      "Model": "CE ResNet-50",
+      "Saliency": "Grad-CAM++",
+      "Deletion AUC \u2193": 0.2794813811779022,
+      "Insertion AUC \u2191": 0.7721869349479675,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "CE ResNet-50",
+      "Saliency": "Random map",
+      "Deletion AUC \u2193": 0.3561408817768097,
+      "Insertion AUC \u2191": 0.40822339057922363,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "CE ResNet-50",
+      "Saliency": "Centre prior",
+      "Deletion AUC \u2193": 0.3003242015838623,
+      "Insertion AUC \u2191": 0.6825853586196899,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "CE DenseNet-121",
+      "Saliency": "Grad-CAM",
+      "Deletion AUC \u2193": 0.5088645219802856,
+      "Insertion AUC \u2191": 0.8461549282073975,
+      "Sanity \u03c1 (randomised) \u2193": 0.3796677257433681
+    },
+    {
+      "Model": "CE DenseNet-121",
+      "Saliency": "Grad-CAM++",
+      "Deletion AUC \u2193": 0.5162510275840759,
+      "Insertion AUC \u2191": 0.8428913950920105,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "CE DenseNet-121",
+      "Saliency": "Random map",
+      "Deletion AUC \u2193": 0.6167897582054138,
+      "Insertion AUC \u2191": 0.6576302647590637,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "CE DenseNet-121",
+      "Saliency": "Centre prior",
+      "Deletion AUC \u2193": 0.3668951094150543,
+      "Insertion AUC \u2191": 0.7925906181335449,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "ProtoNet ResNet-50",
+      "Saliency": "Grad-CAM",
+      "Deletion AUC \u2193": 0.5949870347976685,
+      "Insertion AUC \u2191": 0.7368029952049255,
+      "Sanity \u03c1 (randomised) \u2193": 0.029420300349414667
+    },
+    {
+      "Model": "ProtoNet ResNet-50",
+      "Saliency": "Grad-CAM++",
+      "Deletion AUC \u2193": 0.5793107748031616,
+      "Insertion AUC \u2191": 0.7050145268440247,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "ProtoNet ResNet-50",
+      "Saliency": "Random map",
+      "Deletion AUC \u2193": 0.5435778498649597,
+      "Insertion AUC \u2191": 0.5805823802947998,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "ProtoNet ResNet-50",
+      "Saliency": "Centre prior",
+      "Deletion AUC \u2193": 0.43707382678985596,
+      "Insertion AUC \u2191": 0.7077032923698425,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "Ours ResNet-50",
+      "Saliency": "Grad-CAM",
+      "Deletion AUC \u2193": 0.42980507016181946,
+      "Insertion AUC \u2191": 0.6262380480766296,
+      "Sanity \u03c1 (randomised) \u2193": 0.043152183600432444
+    },
+    {
+      "Model": "Ours ResNet-50",
+      "Saliency": "Grad-CAM++",
+      "Deletion AUC \u2193": 0.2882317006587982,
+      "Insertion AUC \u2191": 0.6473320126533508,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "Ours ResNet-50",
+      "Saliency": "Random map",
+      "Deletion AUC \u2193": 0.3430209755897522,
+      "Insertion AUC \u2191": 0.40883317589759827,
+      "Sanity \u03c1 (randomised) \u2193": null
+    },
+    {
+      "Model": "Ours ResNet-50",
+      "Saliency": "Centre prior",
+      "Deletion AUC \u2193": 0.24118709564208984,
+      "Insertion AUC \u2191": 0.5448285341262817,
+      "Sanity \u03c1 (randomised) \u2193": null
+    }
+  ],
+  "embedding": [
+    {
+      "Embedding": "ImageNet features (frozen)",
+      "Dim": 2048,
+      "Silhouette (cosine) \u2191": -0.0531141459941864,
+      "Davies\u2013Bouldin \u2193": 4.294326180730006,
+      "1-NN acc. (other groups) \u2191": 0.6011904761904762
+    },
+    {
+      "Embedding": "CE ResNet-50 (penultimate)",
+      "Dim": 2048,
+      "Silhouette (cosine) \u2191": 0.18988558650016785,
+      "Davies\u2013Bouldin \u2193": 2.1542324096357635,
+      "1-NN acc. (other groups) \u2191": 0.8095238095238095
+    },
+    {
+      "Embedding": "ProtoNet (\u03bb=0)",
+      "Dim": 128,
+      "Silhouette (cosine) \u2191": -0.022076977416872978,
+      "Davies\u2013Bouldin \u2193": 1.9120718655179245,
+      "1-NN acc. (other groups) \u2191": 0.7202380952380952
+    },
+    {
+      "Embedding": "Ours (ProtoNet + SupCon)",
+      "Dim": 128,
+      "Silhouette (cosine) \u2191": 0.1486760526895523,
+      "Davies\u2013Bouldin \u2193": 2.18424534235344,
+      "1-NN acc. (other groups) \u2191": 0.7410714285714286
+    }
+  ],
+  "efficiency": [
+    {
+      "model": "MobileNetV3-L",
+      "params_M": 4.210999,
+      "GFLOPs": 0.43063744,
+      "cpu_latency_ms_b1": 22.72859629999857,
+      "gpu_latency_ms_b1_fp32": 5.892273700001169,
+      "gpu_latency_ms_b1_amp": 8.334832059999826,
+      "gpu_throughput_img_s_b64_amp": 2189.556255257517
+    },
+    {
+      "model": "ResNet-50",
+      "params_M": 23.522375,
+      "GFLOPs": 8.174301184,
+      "cpu_latency_ms_b1": 68.97379600000022,
+      "gpu_latency_ms_b1_fp32": 5.582648659997176,
+      "gpu_latency_ms_b1_amp": 7.7093237200006115,
+      "gpu_throughput_img_s_b64_amp": 790.4948244272744
+    },
+    {
+      "model": "DenseNet-121",
+      "params_M": 6.961031,
+      "GFLOPs": 5.666289664,
+      "cpu_latency_ms_b1": 74.52410609998878,
+      "gpu_latency_ms_b1_fp32": 13.96570075999989,
+      "gpu_latency_ms_b1_amp": 19.31977058000029,
+      "gpu_throughput_img_s_b64_amp": 702.451031762703
+    },
+    {
+      "model": "EfficientNet-B4",
+      "params_M": 17.561167,
+      "GFLOPs": 3.003861952,
+      "cpu_latency_ms_b1": 72.39805399999568,
+      "gpu_latency_ms_b1_fp32": 15.288693080001394,
+      "gpu_latency_ms_b1_amp": 22.18736779999745,
+      "gpu_throughput_img_s_b64_amp": 589.209830388894
+    },
+    {
+      "model": "ConvNeXt-T",
+      "params_M": 27.825511,
+      "GFLOPs": 8.90953728,
+      "cpu_latency_ms_b1": 68.6509021999882,
+      "gpu_latency_ms_b1_fp32": 6.329649700001028,
+      "gpu_latency_ms_b1_amp": 8.322348239998973,
+      "gpu_throughput_img_s_b64_amp": 649.4147355682436
+    },
+    {
+      "model": "Swin-T",
+      "params_M": 27.524737,
+      "GFLOPs": 8.979608064,
+      "cpu_latency_ms_b1": 100.8053522999944,
+      "gpu_latency_ms_b1_fp32": 11.919173279998176,
+      "gpu_latency_ms_b1_amp": 15.242546440003936,
+      "gpu_throughput_img_s_b64_amp": 452.17215832057377
+    },
+    {
+      "model": "VGG-19",
+      "params_M": 139.598919,
+      "GFLOPs": 39.255990272,
+      "cpu_latency_ms_b1": 229.81260159999687,
+      "gpu_latency_ms_b1_fp32": 11.864876939998794,
+      "gpu_latency_ms_b1_amp": 8.557863139999426,
+      "gpu_throughput_img_s_b64_amp": 308.36019927993675
+    },
+    {
+      "model": "ViT-B/16",
+      "params_M": 85.804039,
+      "GFLOPs": 22.540724736,
+      "cpu_latency_ms_b1": 188.5674303000087,
+      "gpu_latency_ms_b1_fp32": 15.961830080000253,
+      "gpu_latency_ms_b1_amp": 8.57471462000376,
+      "gpu_throughput_img_s_b64_amp": 297.347159703688
+    },
+    {
+      "model": "Ours (ResNet-50 + 128-d head)",
+      "params_M": 24.622784,
+      "GFLOPs": 8.176500736,
+      "cpu_latency_ms_b1": 72.47128340000017,
+      "gpu_latency_ms_b1_fp32": 5.547643879999669,
+      "gpu_latency_ms_b1_amp": 7.898524639999778,
+      "gpu_throughput_img_s_b64_amp": 725.9629770429432
+    },
+    {
+      "model": "yolo11s-cls",
+      "params_M": 6.724008,
+      "GFLOPs": 1.471374592,
+      "cpu_latency_ms_b1": 21.614857300005497,
+      "gpu_latency_ms_b1_fp32": 5.718128999997134,
+      "gpu_latency_ms_b1_amp": 6.4418752799974754,
+      "gpu_throughput_img_s_b64_amp": 2868.023562372025
+    },
+    {
+      "model": "yolov8s-cls",
+      "params_M": 6.361736,
+      "GFLOPs": 1.527107584,
+      "cpu_latency_ms_b1": 17.997614099999737,
+      "gpu_latency_ms_b1_fp32": 3.3394326799998453,
+      "gpu_latency_ms_b1_amp": 4.226397560000805,
+      "gpu_throughput_img_s_b64_amp": 3169.859313472085
+    }
+  ]
+}

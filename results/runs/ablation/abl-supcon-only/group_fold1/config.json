@@ -1,0 +1,17 @@
+{
+  "cfg": {
+    "kind": "proto",
+    "lam": 1.0,
+    "tau": 0.1,
+    "mode": "gfsl",
+    "w_cls": 0.0,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 1,
+  "plan": "ablation"
+}

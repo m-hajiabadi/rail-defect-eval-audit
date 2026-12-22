@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "model": "MobileNetV3-L",
+      "params_M": 4.210999,
+      "GFLOPs": 0.43063744,
+      "cpu_latency_ms_b1": 22.72859629999857,
+      "gpu_latency_ms_b1_fp32": 5.892273700001169,
+      "gpu_latency_ms_b1_amp": 8.334832059999826,
+      "gpu_throughput_img_s_b64_amp": 2189.5562552575166
+    },
+    {
+      "model": "ResNet-50",
+      "params_M": 23.522375,
+      "GFLOPs": 8.174301184,
+      "cpu_latency_ms_b1": 68.97379600000022,
+      "gpu_latency_ms_b1_fp32": 5.582648659997176,
+      "gpu_latency_ms_b1_amp": 7.7093237200006115,
+      "gpu_throughput_img_s_b64_amp": 790.4948244272744
+    },
+    {
+      "model": "DenseNet-121",
+      "params_M": 6.961031,
+      "GFLOPs": 5.666289664,
+      "cpu_latency_ms_b1": 74.52410609998878,
+      "gpu_latency_ms_b1_fp32": 13.96570075999989,
+      "gpu_latency_ms_b1_amp": 19.319770580000295,
+      "gpu_throughput_img_s_b64_amp": 702.451031762703
+    },
+    {
+      "model": "EfficientNet-B4",
+      "params_M": 17.561167,
+      "GFLOPs": 3.003861952,
+      "cpu_latency_ms_b1": 72.39805399999568,
+      "gpu_latency_ms_b1_fp32": 15.288693080001394,
+      "gpu_latency_ms_b1_amp": 22.187367799997446,
+      "gpu_throughput_img_s_b64_amp": 589.209830388894
+    },
+    {
+      "model": "ConvNeXt-T",
+      "params_M": 27.825511,
+      "GFLOPs": 8.90953728,
+      "cpu_latency_ms_b1": 68.6509021999882,
+      "gpu_latency_ms_b1_fp32": 6.329649700001028,
+      "gpu_latency_ms_b1_amp": 8.322348239998973,
+      "gpu_throughput_img_s_b64_amp": 649.4147355682436
+    },
+    {
+      "model": "Swin-T",
+      "params_M": 27.524737,
+      "GFLOPs": 8.979608064,
+      "cpu_latency_ms_b1": 100.80535229999441,
+      "gpu_latency_ms_b1_fp32": 11.919173279998176,
+      "gpu_latency_ms_b1_amp": 15.242546440003935,
+      "gpu_throughput_img_s_b64_amp": 452.17215832057377
+    },
+    {
+      "model": "VGG-19",
+      "params_M": 139.598919,
+      "GFLOPs": 39.255990272,
+      "cpu_latency_ms_b1": 229.81260159999692,
+      "gpu_latency_ms_b1_fp32": 11.864876939998794,
+      "gpu_latency_ms_b1_amp": 8.557863139999426,
+      "gpu_throughput_img_s_b64_amp": 308.36019927993675
+    },
+    {
+      "model": "ViT-B/16",
+      "params_M": 85.804039,
+      "GFLOPs": 22.540724736,
+      "cpu_latency_ms_b1": 188.5674303000087,
+      "gpu_latency_ms_b1_fp32": 15.961830080000253,
+      "gpu_latency_ms_b1_amp": 8.57471462000376,
+      "gpu_throughput_img_s_b64_amp": 297.347159703688
+    },
+    {
+      "model": "Ours (ResNet-50 + 128-d head)",
+      "params_M": 24.622784,
+      "GFLOPs": 8.176500736,
+      "cpu_latency_ms_b1": 72.47128340000017,
+      "gpu_latency_ms_b1_fp32": 5.547643879999669,
+      "gpu_latency_ms_b1_amp": 7.898524639999778,
+      "gpu_throughput_img_s_b64_amp": 725.9629770429432
+    },
+    {
+      "model": "yolo11s-cls",
+      "params_M": 6.724008,
+      "GFLOPs": 1.471374592,
+      "cpu_latency_ms_b1": 21.614857300005497,
+      "gpu_latency_ms_b1_fp32": 5.718128999997134,
+      "gpu_latency_ms_b1_amp": 6.4418752799974754,
+      "gpu_throughput_img_s_b64_amp": 2868.023562372025
+    },
+    {
+      "model": "yolov8s-cls",
+      "params_M": 6.361736,
+      "GFLOPs": 1.527107584,
+      "cpu_latency_ms_b1": 17.997614099999737,
+      "gpu_latency_ms_b1_fp32": 3.3394326799998453,
+      "gpu_latency_ms_b1_amp": 4.226397560000805,
+      "gpu_throughput_img_s_b64_amp": 3169.859313472085
+    }
+  ],
+  "env": {
+    "python": "3.13.15",
+    "platform": "Linux-6.18.48+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "cpu_count": 4,
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "gpu": "Tesla T4",
+    "sklearn": "1.6.1"
+  },
+  "img_size": 224
+}

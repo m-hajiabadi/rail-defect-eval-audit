@@ -1,0 +1,10 @@
+
+===== 2026-10-18 09:31:58 /usr/bin/python3 -m railfsl xai --data_dir /kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset --work_dir /kaggle/working/rail_fsl_work --img_size 224 --novel auto --cache_dir /tmp/rail_cache (gpu 0) =====
+[09:32:00] railfsl 1.2.2 xai | data=/kaggle/input/datasets/mortezahajiabadi/rail-dataset/Railway Track Surface Faults Dataset | work=/kaggle/working/rail_fsl_work | device=cuda
+[09:32:13]   explaining 53 test images (correct for all 4 models)
+[09:32:44]   CE ResNet-50: deletion AUC (lower=better) GradCAM 0.277 / random 0.356; insertion AUC (higher=better) GradCAM 0.772 / random 0.408; sanity rho 0.26
+[09:33:20]   CE DenseNet-121: deletion AUC (lower=better) GradCAM 0.509 / random 0.617; insertion AUC (higher=better) GradCAM 0.846 / random 0.658; sanity rho 0.38
+[09:33:55]   ProtoNet ResNet-50: deletion AUC (lower=better) GradCAM 0.595 / random 0.544; insertion AUC (higher=better) GradCAM 0.737 / random 0.581; sanity rho 0.03
+[09:34:31]   Ours ResNet-50: deletion AUC (lower=better) GradCAM 0.430 / random 0.343; insertion AUC (higher=better) GradCAM 0.626 / random 0.409; sanity rho 0.04
+[09:34:38] XAI done -> /kaggle/working/rail_fsl_work/analysis/xai
+[09:34:38] done in 2m38s

@@ -1,0 +1,16 @@
+{
+  "cfg": {
+    "kind": "proto",
+    "lam": 0.1,
+    "tau": 0.1,
+    "mode": "full",
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "video",
+  "fold": 1,
+  "plan": "lovo"
+}

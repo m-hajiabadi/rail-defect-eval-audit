@@ -1,0 +1,19 @@
+{
+  "cfg": {
+    "kind": "sup",
+    "model": "convnext_tiny",
+    "extras": [
+      "robustness",
+      "mixed"
+    ],
+    "ckpt_folds": [],
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "protocol": "group",
+  "fold": 1,
+  "plan": "sup_main"
+}

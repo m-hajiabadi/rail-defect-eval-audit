@@ -1,0 +1,195 @@
+{
+  "config": {
+    "kind": "sup",
+    "model": "efficientnet_b4",
+    "pretrained": true,
+    "loss": "wce",
+    "sampler": "random",
+    "epochs": 20,
+    "min_steps": 0,
+    "batch_size": 32,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "weight_decay": 0.01,
+    "warmup_frac": 0.05,
+    "aug": "std",
+    "grad_clip": 5.0,
+    "train_classes": null,
+    "kshot": null,
+    "novel_kshot": null,
+    "extras": [
+      "robustness"
+    ],
+    "extras_folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "ckpt_folds": [],
+    "post": null,
+    "gfsl_K": [
+      1,
+      3,
+      5
+    ],
+    "draws": 10,
+    "ep_N": 3,
+    "ep_K": [
+      1,
+      3,
+      5
+    ],
+    "ep_Q": 5,
+    "n_episodes": 1000,
+    "seed": 0,
+    "novel": [
+      "Joints",
+      "Shellings",
+      "Spallings"
+    ]
+  },
+  "fold": 4,
+  "n_train": 3445,
+  "best_epoch": 7,
+  "best_val": 0.42772117507216845,
+  "train_time_s": 500.7244110107422,
+  "n_params": 17561167,
+  "out_classes": [
+    "Cracks",
+    "Flakings",
+    "Grooves",
+    "Joints",
+    "Shellings",
+    "Spallings",
+    "Squats"
+  ],
+  "test": {
+    "n": 756,
+    "classes_present": [
+      "Flakings",
+      "Shellings",
+      "Spallings",
+      "Squats"
+    ],
+    "accuracy": 0.6402116402116402,
+    "balanced_accuracy": 0.47279529561444844,
+    "macro_precision": 0.4740657139677948,
+    "macro_recall": 0.47279529561444844,
+    "macro_f1": 0.4604024770691437,
+    "weighted_f1": 0.6890014680138138,
+    "mcc": 0.4486393090271984,
+    "per_class": {
+      "Cracks": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Flakings": {
+        "precision": 0.7481203007518797,
+        "recall": 0.6885813148788927,
+        "f1": 0.7171171171171171,
+        "support": 289
+      },
+      "Grooves": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Joints": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Shellings": {
+        "precision": 0.23255813953488372,
+        "recall": 0.43478260869565216,
+        "f1": 0.30303030303030304,
+        "support": 23
+      },
+      "Spallings": {
+        "precision": 0.03571428571428571,
+        "recall": 0.08,
+        "f1": 0.04938271604938271,
+        "support": 50
+      },
+      "Squats": {
+        "precision": 0.8798701298701299,
+        "recall": 0.6878172588832487,
+        "f1": 0.7720797720797721,
+        "support": 394
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        199,
+        0,
+        2,
+        9,
+        52,
+        11
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        10,
+        3,
+        0
+      ],
+      [
+        1,
+        6,
+        0,
+        1,
+        12,
+        4,
+        26
+      ],
+      [
+        6,
+        51,
+        0,
+        1,
+        12,
+        53,
+        271
+      ]
+    ],
+    "macro_auprc": 0.5341113470368696,
+    "top2_accuracy": 0.8240740740740741
+  }
+}
